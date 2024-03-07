@@ -1,5 +1,5 @@
 Prova de documentació.
-~~~
+~~~json
 {
 	"name": "Configuracio",
 	"title": "Configuració",
