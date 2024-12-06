@@ -31,9 +31,10 @@ Les configuracions les estructurarem de la següent manera:
 
 ```json
 {
-    //mostrarem exemples de JSON les estructures de les dades a configurar i que cal mantenir aquella dada estruturada dins del DATA del objecte del catàleg que estiguem condigurant
+   "definition" : "mostrarem exemples de JSON les estructures de les dades a configurar i que cal mantenir aquella dada estruturada dins del DATA del objecte del catàleg que estiguem configurant"
     
 }
+```
 
 - Descripció dels camps més rellevants de la configuració i d'aquells que poden prendre uns valors predeterminats d'una llista.
 - Wireframe exemple de pantalla que es condigurarà per donar cobertura a la configuració
