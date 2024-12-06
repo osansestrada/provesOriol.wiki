@@ -24,33 +24,16 @@ En aquest document, trobaràs una descripció detallada de les configuracions ne
 
 ## Estructura de les Configuracions
 
-Les configuracions es defineixen utilitzant el format JSON. A continuació, es mostra un exemple de com es veu una configuració típica:
+Les configuracions les estructurarem de la següent manera:
+
+- Breu descripció del objectiu de la configuració
+- Un exemple JSON de la configuració que ens permeti entendre la complexitat 
 
 ```json
 {
-    "id": 10000,
-    "name": "safataEntradaFormularisActivity",
-    "title": "Safata d'entrada de formularis",
-    "description": "Safata d'entrada de formularis",
-    "type": "Activity",
-    "activityType": "comunicacioCiutada",
-    "grade": "required",
-    "showInPendingActivitiesList": false,
-    "showInListOnlyInProgress": true,
-    "parentId": [9000],
-    "orderMenu": 5002,
-    "avisos": [
-        {
-            "tipus": "Entrada de documentació",
-            "descripcio": "S'ha rebut un formulari a la safata d'entrada de formularis",
-            "esdeveniment": "Recepció de un formulari a la safata d'entrada de formularis",
-            "destinatari": null
-        }
-    ],
-    "config": {
-        "activitySubtype": "formularis-gsit",
-        "fullAutoCommit": true,
-        "partialAutoCommit": false,
-        "entity": "documentSafata"
-    }
+    //mostrarem exemples de JSON les estructures de les dades a configurar i que cal mantenir aquella dada estruturada dins del DATA del objecte del catàleg que estiguem condigurant
+    
 }
+
+- Descripció dels camps més rellevants de la configuració i d'aquells que poden prendre uns valors predeterminats d'una llista.
+- Wireframe exemple de pantalla que es condigurarà per donar cobertura a la configuració
