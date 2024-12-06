@@ -1,9 +1,6 @@
-# Catàleg lligat al Orquestrador
-
 Aquest document descriu tot el catàleg de configuracions de l'orquestrador per les seves diferents funcionalitats dins del catàleg de configuracions
 
-
-## Terminis i avisos
+# Terminis i avisos
 
 Dins d'una activitat tenim la capacitat de configurar uns terminis i uns avisos lligats als terminis. En l'exemple del Sancionador veiem configurats dos terminis i dos avisos associats a cadascun dels terminis. Un primer avís indicant que el termini està a punt de vèncer i un altre en que indica que el termini està vençut.
 
@@ -98,12 +95,12 @@ Estructuralment un avís conté uns camps que són sempre els mateixos i de tipu
 //Revisar amb l'equip de configuració per a que redactin tots els camps amb el seu significat.
 
 
-## Conditional
+# Conditional
 
 Els condicionals ens serveixen per decidir un cop es completa una activitat per quin camí seguir. Hi ha condicions que són manuals i el usuaris és a qui se li mostren els dos camins i ha d'escollir un mentre que hi ha condicions que són automàtiques en base a unes dades de negoci.
 Actualment els conditionals conformen el seu propi Type: "Conditional" i no tenen un activitytype
 
-### Conditional Manual
+## Conditional Manual
 
 Actualment el condicional manual està lligat directament a la tasca i caldria reconduir-ho per tal de que algunes condicions es puguin customitzar.
 
@@ -125,7 +122,7 @@ Actualment el condicional manual està lligat directament a la tasca i caldria r
 
 Com veiem en l'exemple de tasca tipus condicional, el que caldria incloure en el config és simplement l'atribut "options" que indica el ID de les tasques sobre les que caldria realitzar escollir. Aquest ID li permet saber al sistema quin es el NOM de la tasca que se li mostrarà al usuari per tal de que pugui escollir una o una altra.
 
-### Conditional AUTO
+## Conditional AUTO
 
 La configuració de les tasques AUTO admeten la següent configuració:
 
@@ -170,7 +167,7 @@ En aquest cas, l'estructura que caldria incloure en la configuració és la seg�
 }
 ```
 
-## Temps d'espera
+# Temps d'espera
 
 La tasca de temps d'espera és del Type: "Activity" amb l'ActivitySubtype = "termini". És una tasca que permet que el fluxe s'aturi fins que passin aquells dies autotramitant-se en cas de que aquells dies hagin finalitzat. //Revisar si en alguns casos la configuració és que els apareix la tasca pendent d'ells i l'han de tramitar.
 Dins del config de la tasca trobem aquests camps de configuració
