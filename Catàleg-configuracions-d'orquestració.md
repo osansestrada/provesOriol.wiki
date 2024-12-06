@@ -102,7 +102,7 @@ Estructuralment un avís conté uns camps que són sempre els mateixos i de tipu
 
 Els condicionals ens serveixen per decidir un cop es completa una activitat per quin camí seguir. Hi ha condicions que són manuals i el usuaris és a qui se li mostren els dos camins i ha d'escollir un mentre que hi ha condicions que són automàtiques en base a unes dades de negoci
 
-# Conditional Manual
+### Conditional Manual
 
 Actualment el condicional manual està lligat directament a la tasca i caldria reconduir-ho per tal de que algunes condicions es puguin customitzar.
 
@@ -124,7 +124,7 @@ Actualment el condicional manual està lligat directament a la tasca i caldria r
 
 Com veiem en l'exemple de tasca tipus condicional, el que caldria incloure en el config és simplement l'atribut "options" que indica el ID de les tasques sobre les que caldria realitzar escollir. Aquest ID li permet saber al sistema quin es el NOM de la tasca que se li mostrarà al usuari per tal de que pugui escollir una o una altra.
 
-# Conditional AUTO
+### Conditional AUTO
 
 La configuració de les tasques AUTO admeten la següent configuració:
 
