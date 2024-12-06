@@ -100,7 +100,8 @@ Estructuralment un avís conté uns camps que són sempre els mateixos i de tipu
 
 ## Conditional
 
-Els condicionals ens serveixen per decidir un cop es completa una activitat per quin camí seguir. Hi ha condicions que són manuals i el usuaris és a qui se li mostren els dos camins i ha d'escollir un mentre que hi ha condicions que són automàtiques en base a unes dades de negoci
+Els condicionals ens serveixen per decidir un cop es completa una activitat per quin camí seguir. Hi ha condicions que són manuals i el usuaris és a qui se li mostren els dos camins i ha d'escollir un mentre que hi ha condicions que són automàtiques en base a unes dades de negoci.
+Actualment els conditionals conformen el seu propi Type: "Conditional" i no tenen un activitytype
 
 ### Conditional Manual
 
@@ -168,3 +169,19 @@ En aquest cas, l'estructura que caldria incloure en la configuració és la seg�
       }
 }
 ```
+
+## Temps d'espera
+
+La tasca de temps d'espera és del Type: "Activity" amb l'ActivitySubtype = "termini". És una tasca que permet que el fluxe s'aturi fins que passin aquells dies autotramitant-se en cas de que aquells dies hagin finalitzat. //Revisar si en alguns casos la configuració és que els apareix la tasca pendent d'ells i l'han de tramitar.
+Dins del config de la tasca trobem aquests camps de configuració
+
+```json
+{
+  "fieldName": "propostaResolucio$notificacio$dataPractica", /Nom de camps de tipus data que s'usarà per calcular els dies a esperar a partir d'aquella data
+  "fieldTitle": "Pràctica de la notificació de la proposta de resolució", /Missatge que volem que aparegui a la pantalla
+  "waitingDays": 25, /Numèric amb el nombre de dies a esperar i per tant que la tasca no es posarà pendent d'usuari fins llavors.
+  "allowIgnore": true /Booleà que indica si es pot tramitar abans de complir el termini o no.
+  "autoProcess": true, /Indica si la tasca s'ha d'autoprocessar al expirar el termini. //Actualment el camp està a nivell de tasca i no dins de la config i per tant si usem el codi actual no trobarà la dada.
+}
+```
+
