@@ -128,44 +128,43 @@ Com veiem en l'exemple de tasca tipus condicional, el que caldria incloure en el
 
 La configuració de les tasques AUTO admeten la següent configuració:
 
+
 ```json
-{
-      "id": 509,
+{ 
+      "id": 511,
       "type": "Conditional",
       "parentId": [
-        490
+        75
       ],
       "grade": "required",
       "options": [
-        510,
-        57
+        74,
+        40
       ],
       "forceFindParent": true,
-      "forceNoCloseParent": true,
       "config": {
-        "name": "pagament$infraccio$ingresAutoliquidacio$estat",
-        "condition": "equals",
-        "valueToCompare": "PAID_OUT",
-        "chosen": 57
+        "name": "alegacions$#$documents",
+        "condition": "size_major_equals",
+        "valueToCompare": 1,
+        "chosen": 74
       }
     }
+
+
 ```
 
 En aquest cas, l'estructura que caldria incloure en la configuració és la següent:
 
 ```json
 {     
-     "options": [
-        510,
-        57
-      ],
-      "forceFindParent": true,
-      "forceNoCloseParent": true,
+     "options": [74,40 **/indica la llista tasques possible**],
+      "forceFindParent": true, **/Preguntar minsait el significat pero pot valdre true o false**
+      "forceNoCloseParent": true, **/Preguntar minsait el significat pero pot valdre true o false**
       "config": {
-        "name": "pagament$infraccio$ingresAutoliquidacio$estat",
-        "condition": "equals",
-        "valueToCompare": "PAID_OUT",
-        "chosen": 57
+        "name": "pagament$infraccio$ingresAutoliquidacio$estat", **/Atribut de la base de dades sobre el que es fa el càlcul**
+        "condition": "equals", /pot prendre valors de "equals", "major", "minor" o "size_major_equals" que s'usa per comparar amb una llista quants elements té.
+        "valueToCompare": "PAID_OUT", /valor amb el que comparar
+        "chosen": 57                  /Tasca escollida en cas de que la condició sigui TRUE.
       }
 }
 ```
