@@ -16,18 +16,39 @@ Per gestionar la seva definició cada instancia de subfamilia usarà el METAMODE
 
 ## Contingut
 
-- Configuracions d'oquestrador
-- Configuracions d'estructures de dades i pantalles
-- Configuracions de pantalles sense estructura de dades
-- Configuracions de dades de referencia
-- Configuracions d'àmbits
-- Configuracions de policies de seguretat
-- Configuracions de famílies
-- Configuracions de Subfamilies
+### Subfamília
+Descriurem la configuració d'una subfamília i com accedim als diferents catàlegs.
+
+### Catàlegs BASE
+Definirem aquí els catàlegs necessaris per a que existeixi una subfamília
+
+- Catàleg Família
+- Catàleg Workflows (Menú Tramitació)
+- Catàleg Menú Informacional
+- Catàleg Menú Activitats addicionals
+- Catàleg Vistes
+- Catàleg Agrupació àmbits
+- Catàleg agrupació rols
+- Catàleg Policy seguretat accés instancies subfamilia
+- Catàleg Lots
+- Catàleg Customitzacions
+
+### Catàlegs Extensions CORE
+Definirem aquí els catàlegs CORE que sense ells no podem avançar
+
+- Catàleg Logic Apps
+- Catàleg Policies seguretat
+- Catàleg Forms i Entitats de dades
+- Catàleg Extensions
+
+### Catàlegs altres extensions
+La resta d'extensions són opcionals i el seu ús dependrà del negoci de la subfamilia
+
 - Configuracions de Notificacions
 - Configuracions de Pagaments
 - Configuracions de Gestió d'ingressos
 - Configuracions de Documents
+- Noves extensions
 
 
 ## Introducció
