@@ -12,7 +12,7 @@ Ens centrarem en la part del objecte dins del DATA, les dades d'objecte fora del
    "menuTramitacio" : {},
    "menuInformacional" : {},
    "menuVistes": {},
-   "menuAddicionals : {},
+   "menuAddicionals" : {},
    "securityPolicy": {},
    "search": {},
    "searchSimple: {}
