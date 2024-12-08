@@ -1,8 +1,6 @@
-# SUBFAMILIA
-
 Definirem l'estructura de DADES d'una Subfamília i les relacions amb la resta de catàlegs.
 
-## Objecte de dades complert
+# Objecte de dades complert
 L'objecte complert de dades el descriurem aquí i indicarem per a què s'usa cadascuna de les dades en les seccions posteriors.
 Ens centrarem en la part del objecte dins del DATA, les dades d'objecte fora del DATA el revisarem en una altra secció en que descriurem l'estructura de dades del objecte genèric.
 
@@ -21,7 +19,7 @@ Ens centrarem en la part del objecte dins del DATA, les dades d'objecte fora del
 
 
 ```
-## "objectData"
+# "objectData"
 
 
 
