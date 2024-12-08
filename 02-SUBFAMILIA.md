@@ -1,39 +1,34 @@
 # SUBFAMILIA
 
-## Què és Markdown?
+Definirem l'estructura de DADES d'una Subfamília i les relacions amb la resta de catàlegs.
 
-Markdown és guay.
+## Objecte de dades complert
+L'objecte complert de dades el descriurem aquí i indicarem per a què s'usa cadascuna de les dades en les seccions posteriors.
+Ens centrarem en la part del objecte dins del DATA, les dades d'objecte fora del DATA el revisarem en una altra secció en que descriurem l'estructura de dades del objecte genèric.
+
+```json
+
+
+
+```
+
+### Catàleg Família
+### Catàleg Workflows (Menú Tramitació)
+### Catàleg Menú Informacional
+### Catàleg Menú Activitats addicionals
+### Catàleg Vistes
+### Catàleg Agrupació àmbits
+### Catàleg agrupació rols
+### Catàleg Policy seguretat accés instancies subfamilia
+### Catàleg Lots
+### Catàleg search (cerca avançada)
+### Catàleg searchsimple (cerca simple)
+### Catàleg Customitzacions
+### Catàleg Altres Extensions (dades genèriques no lligades a Tasques)?? 
+
+
 
 ## Exemple de JSON
 
 Aquí tens un exemple de JSON estructurat per saber com funciona aquesta part:
 
-```json
-{
-    "id": 10000,
-    "name": "safataEntradaFormularisActivity",
-    "title": "Safata d'entrada de formularis",
-    "description": "Safata d'entrada de formularis",
-    "type": "Activity",
-    "activityType": "comunicacioCiutada",
-    "grade": "required",
-    "showInPendingActivitiesList": false,
-    "showInListOnlyInProgress": true,
-    "parentId": [9000],
-    "orderMenu": 5002,
-    "avisos": [
-        {
-            "tipus": "Entrada de documentació",
-            "descripcio": "S'ha rebut un formulari a la safata d'entrada de formularis",
-            "esdeveniment": "Recepció de un formulari a la safata d'entrada de formularis",
-            "destinatari": null
-        }
-    ],
-    "config": {
-        "activitySubtype": "formularis-gsit",
-        "fullAutoCommit": true,
-        "partialAutoCommit": false,
-        "entity": "documentSafata"
-    }
-}
-```
