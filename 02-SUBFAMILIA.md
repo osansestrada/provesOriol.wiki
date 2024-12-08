@@ -15,7 +15,7 @@ Ens centrarem en la part del objecte dins del DATA, les dades d'objecte fora del
    "menuAddicionals" : {},
    "securityPolicy": {},
    "search": {},
-   "searchSimple: {}
+   "searchSimple": {}
 
 }
 
