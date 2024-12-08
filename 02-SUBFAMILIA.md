@@ -7,10 +7,23 @@ L'objecte complert de dades el descriurem aquí i indicarem per a què s'usa cad
 Ens centrarem en la part del objecte dins del DATA, les dades d'objecte fora del DATA el revisarem en una altra secció en que descriurem l'estructura de dades del objecte genèric.
 
 ```json
+{
+   "objectData" : {},
+   "menuTramitacio" : {},
+   "menuInformacional" : {},
+   "menuVistes": {},
+   "menuAddicionals : {},
+   "securityPolicy": {},
+   "search": {},
+   "searchSimple: {}
 
+}
 
 
 ```
+## "objectData"
+
+
 
 ### Catàleg Família
 ### Catàleg Workflows (Menú Tramitació)
