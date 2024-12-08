@@ -1,19 +1,19 @@
-#Catàleg Família
+# Catàleg Família
 
-#Catàleg Workflows (Menú Tramitació)
+# Catàleg Workflows (Menú Tramitació)
 
-#Catàleg Menú Informacional
+# Catàleg Menú Informacional
 
-#Catàleg Menú Activitats addicionals
+# Catàleg Menú Activitats addicionals
 
-#Catàleg Vistes
+# Catàleg Vistes
 
-#Catàleg Agrupació àmbits
+# Catàleg Agrupació àmbits
 
-#Catàleg agrupació rols
+# Catàleg agrupació rols
 
-#Catàleg Policy seguretat accés instancies subfamilia
+# Catàleg Policy seguretat accés instancies subfamilia
 
-#Catàleg Lots
+# Catàleg Lots
 
 #Catàleg Customitzacions
