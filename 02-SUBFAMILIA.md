@@ -6,6 +6,8 @@ Ens centrarem en la part del objecte dins del DATA, les dades d'objecte fora del
 
 ```json
 {
+"data:"
+  {
    "objectData" : {},
    "menuTramitacio" : {},
    "menuInformacional" : {},
@@ -14,9 +16,8 @@ Ens centrarem en la part del objecte dins del DATA, les dades d'objecte fora del
    "securityPolicy": {},
    "search": {},
    "searchSimple": {}
-
+  }
 }
-
 
 ```
 # "objectData"
