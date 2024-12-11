@@ -53,6 +53,7 @@ La resta d'extensions són opcionals i el seu ús dependrà del negoci de la sub
 ## Estructura objecte (Expedients, registres i catàlegs)
 Tots els objectes que guardarem dins de l'**arbre de dades** es guardaran seguint l'estructura d'objecte que definim a continuació
 
+### Estructura base
 ```json
 {
    "_id" : "Es el id únic de la BBDD per aquesta instancia d'objecte",
@@ -61,26 +62,46 @@ Tots els objectes que guardarem dins de l'**arbre de dades** es guardaran seguin
    "objectPath": "string: És el path del objecte la BBDD i el calcula el arbre de dades"
    "objectPathS3" : "string: És el path del objecte al S3 en cas de que l'acabem guardant al S3"
    "controlData" : {
-                    "lastUpdate" : "date: darrera modificació",
-                    "creationUser": "usuaris creador",
-                    "updateUser": "usuari darrera modificació"
+                    "creationDate" : "date: creació objecte es posa auto per l'arbre",
+                    "lastUpdate" : "date: darrera modificació que posa auto l'arbre amb les dades que li arriben",
+                    "creationUser": "usuaris creador que posa auto l'arbre amb les dades que li arriben",
+                    "updateUser": "usuari darrera modificació que posa l'arbre amb les dades que li arriben informades al API"
                    }
    "state" : "string catalogat: és l'estat tècnic per saber si l'objecte està actiu o arxivat i no apareix en les cerques",
    "status": "string catalogat: és l'estat funcional de l'objecte, en el cas dels catàlegs pot estar en curs o publicat o descatalogat",
    "version" : {},
    "security" : {},
-   "tags": ["string llista lliure de tags que farem cercables"]
-
-  {
-   "objectData" : {},
-   "menuTramitacio" : {},
-   "menuInformacional" : {},
-   "menuVistes": {},
-   "menuAddicionals" : {},
-   "securityPolicy": {},
+   "tags": ["string llista lliure de tags que farem cercables"],
    "search": {},
    "searchSimple": {}
-  }
+  
 }
 
 ```
+
+### security
+
+```json
+{
+"security" : {
+              "family":"codi de la familia",
+              "subfamily": "codi de la subfamilia",
+              "scopes" : ["llista dels codis dels àmbits assignats"],
+              "users" : ["llista dels users assignats"]
+              },
+
+}
+```
+
+### search
+```json
+```
+
+### searchSimple
+```json
+```
+
+### searchSimple
+```json
+```
+
