@@ -94,10 +94,115 @@ Tots els objectes que guardarem dins de l'**arbre de dades** es guardaran seguin
 ```
 
 ### search
+El search actual es així: 
 ```json
+"forms": [
+			{
+				"name": "dadesGenerals",
+				"title": "Dades generals",
+				"description": "Dades generals",
+				"position": 1,
+				"typeComponent": "section",
+				"size": "sm",
+				"multiple": true,
+				"attributes": [
+					{
+						"label": "Subfamilia",
+						"typeComponent": "select",
+						"name": "subfamilia",
+						"referenceData": "subFamilia",
+						"referenceType": "endpoint",
+						"nameClass": "l",
+						"position": 1,
+						"disabled": false,
+						"subfamily": false
+					},
+					{
+						"label": "Subprocés",
+						"typeComponent": "select",
+						"name": "materiaSancionadora",
+						"referenceData": "subProces",
+						"referenceType": "endpoint",
+						"nameClass": "l",
+						"position": 2,
+						"disabled": false,
+						"subfamily": false
+					},
+					{
+						"label": "Codi expedient",
+						"typeComponent": "input",
+						"name": "codExpedient",
+						"nameClass": "l",
+						"position": 3,
+						"disabled": false,
+						"subfamily": false
+					},
+					{
+						"label": "Estat",
+						"typeComponent": "select",
+						"name": "estatExpedient",
+						"referenceData": "estatExpedient",
+						"nameClass": "l",
+						"position": 4,
+						"disabled": false,
+						"subfamily": false
+					},
+					{
+						"label": "Expedients assignats",
+						"typeComponent": "boolean",
+						"name": "expedientAssignat",
+						"nameClass": "l",
+						"position": 5,
+						"disabled": false,
+						"subfamily": false
+					},
+					{
+						"label": "Data alta d'expedient",
+						"typeComponent": "datepicker-range",
+						"name": "dataAltaExpedientSancionador",
+						"nameClass": "l",
+						"position": 6,
+						"disabled": false,
+						"placeholder": "dd/mm/yyyy",
+						"subfamily": false
+					},
+					{
+						"label": "Data caducitat de l’expedient",
+						"typeComponent": "datepicker-range",
+						"name": "caducitatExpedientSancionador",
+						"nameClass": "l",
+						"position": 7,
+						"disabled": false,
+						"placeholder": "dd/mm/yyyy",
+						"subfamily": false
+					},
+					{
+						"label": "Expedient prioritari",
+						"typeComponent": "boolean",
+						"name": "expedientPrioritari",
+						"nameClass": "l",
+						"position": 8,
+						"disabled": false,
+						"subfamily": false
+					},
+					{
+						"label": "Data d’última modificació",
+						"typeComponent": "datepicker-range",
+						"name": "dataDarreraModificacio",
+						"nameClass": "l",
+						"position": 9,
+						"disabled": false,
+						"placeholder": "dd/mm/yyyy",
+						"subfamily": false
+					}
+				]
+			},
+
 ```
 
 ### searchSimple
+El search simple actual és així: 
+
 ```json
 ```
 
