@@ -79,7 +79,7 @@ Tots els objectes que guardarem dins de l'**arbre de dades** es guardaran seguin
    "searchSimple": {}
   
 }
-
+```
 ### version
 pendent decidir.
 ```json
