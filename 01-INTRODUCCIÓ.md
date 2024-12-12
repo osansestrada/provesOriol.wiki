@@ -94,11 +94,16 @@ Tots els objectes que guardarem dins de l'**arbre de dades** es guardaran seguin
 ```
 
 ### search
+
+És la definició dels camps cercables des de la cerca avançada. La cerca avançada permet definir agrupacions d'atributs (forms) a cercar des de la cerca avançada sobre les que es generaran els índexs per fer la cerca més eficient.
+
 El search actual es així: 
+
 ```json
 {
 
-"forms": [
+"search": { 
+           "forms": [
 			{
 				"name": "dadesGenerals",
 				"title": "Dades generals",
@@ -139,18 +144,36 @@ El search actual es així:
 						"disabled": false,
 						"subfamily": false
 					}
-          }
+          }              }
      ]
 
 ```
 
 ### searchSimple
+És la definició dels camps cercables del cercador simple. Cada subfamilia hauria de poder escollir el conjunt de dades que vol que siguin cercables des d'aquell cercador.
+
 El search simple actual és així: 
 
 ```json
+
+"searchSimple": [
+		"codExpedient",
+		"titolExpedient",
+		"infractor$00001$numIdentificacio",
+		"infractor$00001$numIdentificacioNIF",
+		"infractor$00001$numIdentificacioCIF",
+		"infractor$00001$numIdentificacioJuridico"
+	],
 ```
 
-### searchSimple
+### views
+
+Les extensions poden definir de les accions/operacions que s'han fet sobre un 
+
+Actualment views és així: 
+
 ```json
+
+
 ```
 
