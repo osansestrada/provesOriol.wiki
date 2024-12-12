@@ -71,11 +71,19 @@ Tots els objectes que guardarem dins de l'**arbre de dades** es guardaran seguin
    "status": "string catalogat: és l'estat funcional de l'objecte, en el cas dels catàlegs pot estar en curs o publicat o descatalogat",
    "version" : {},
    "security" : {},
+   "workflow" : {},
+   "informational" : {},
+   "views" : {},
    "tags": ["string llista lliure de tags que farem cercables"],
    "search": {},
    "searchSimple": {}
   
 }
+
+### version
+pendent decidir.
+```json
+ "version" : {},
 
 ```
 
@@ -92,7 +100,48 @@ Tots els objectes que guardarem dins de l'**arbre de dades** es guardaran seguin
 
 }
 ```
+### Workflow
 
+Actualment es diu "nodes" i conté tota la descripció del workflow. 
+Caldrà substituir-ho per un objecte que inclogui l'apuntador al Workflow de LogiApps
+
+```json
+{
+ 
+
+}
+```
+
+### views
+
+Les extensions poden definir de les accions/operacions que s'han fet sobre un objecte (expedient/registre/configuració) per donar la visió de totes les opracions per exemple de totes les notificacions enviades per un expedient, o la vista de tots els pagaments dins un expedient.
+
+Actualment views és així. Actualment és una llista de vistes que entenem que l'extensió se la sap invocar. Caldrà definir un estàndard per la seva invocació que inclogui el nom de l'extensió i la vista de l'extensió donat que una extensió podria tenir diverses vistes.
+
+```json
+{
+"views": [
+		{
+			"id": 2001,
+			"name": "activitatsALaCarpeta",
+			"title": "Activitats a la Carpeta",
+			"description": "Activitats a la Carpeta",
+			"type": "View",
+			"activityType": "activitatCarpeta",
+			"orderMenu": 101
+		},
+		{
+			"id": 2002,
+			"name": "ingrés",
+			"title": "Ingrès",
+			"description": "Ingrès",
+			"type": "View",
+			"activityType": "paymentsVistaIngres",
+			"orderMenu": 102
+		}
+      ]
+}
+```
 ### search
 
 És la definició dels camps cercables des de la cerca avançada. La cerca avançada permet definir agrupacions d'atributs (forms) a cercar des de la cerca avançada sobre les que es generaran els índexs per fer la cerca més eficient.
@@ -152,7 +201,7 @@ El search actual es així:
 ### searchSimple
 És la definició dels camps cercables del cercador simple. Cada subfamilia hauria de poder escollir el conjunt de dades que vol que siguin cercables des d'aquell cercador.
 
-El search simple actual és així: 
+El search simple actual és així, bàsicament la llista dels atributs sobre els que es farà la cerca: 
 
 ```json
 
@@ -166,14 +215,5 @@ El search simple actual és així:
 	],
 ```
 
-### views
 
-Les extensions poden definir de les accions/operacions que s'han fet sobre un 
-
-Actualment views és així: 
-
-```json
-
-
-```
 
