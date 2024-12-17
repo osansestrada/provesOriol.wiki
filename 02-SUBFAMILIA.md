@@ -49,7 +49,7 @@ Es proposa aquest objecte que apunta al objecte de catàleg que conté el workfl
  "subfamily": "WORKF",
  "configID": "CONF_WORKFL_00024",
  "Vmajor": 5,
- "Vminor": X
+ "Vminor": "X"
 }
 
 
