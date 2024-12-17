@@ -22,8 +22,25 @@ Ens centrarem en la part del objecte dins del DATA, les dades d'objecte fora del
 
 ```
 # "objectData"
+Són les dades que tal qual es graben al crear-se la instancia d'objecte. Tot el que hi hagi dins de objectData es s'enviarà a l'arbre de dades tal qual estigui definit. Les principals dades que conformen objectData són:
 
-### Workflow
+```json
+{
+  "security": {
+               "family" : "",
+               "subfamily" : "",
+               "scopes" : [""], /opcional, vindrà informada només si es vol inicialitzar uns àmbits sempre que es creï
+               "users" : [""]   /opcional si es vol que es creï l'objecte amb un usuari assignat concret sempre
+              },
+   "tags" : [""],   /Tags inicials opcional
+   "status": "",    /status inicial en que s'ha de crear l'objecte
+   "state": "",    /state inicial en que s'ha de crear inicialment l'objecte
+
+}
+
+
+```j
+# Workflow
 
 Actualment es diu "nodes" i conté tota la descripció del workflow. 
 Caldrà substituir-ho per un objecte que inclogui l'apuntador al Workflow de LogiApps
@@ -35,7 +52,7 @@ Caldrà substituir-ho per un objecte que inclogui l'apuntador al Workflow de Log
 }
 ```
 
-### views
+# views
 
 Les extensions poden definir de les accions/operacions que s'han fet sobre un objecte (expedient/registre/configuració) per donar la visió de totes les opracions per exemple de totes les notificacions enviades per un expedient, o la vista de tots els pagaments dins un expedient.
 
