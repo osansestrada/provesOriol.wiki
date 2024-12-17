@@ -39,14 +39,20 @@ Són les dades que tal qual es graben al crear-se la instancia d'objecte. Tot el
 }
 ```
 
-# Workflow
+# "menuTramitacio" --> Workflow
 
-Actualment es diu "nodes" i conté tota la descripció del workflow. 
-Caldrà substituir-ho per un objecte que inclogui l'apuntador al Workflow de LogiApps
+Es proposa aquest objecte que apunta al objecte de catàleg que conté el workflow de LogicApps
 
 ```json
 {
- 
+ "family": "CONF",
+ "subfamily": "WORKF",
+ "configID: "CONF_WORKFL_00024,
+ "Vmajor": 5,
+ "Vminor": X
+}
+
+
 
 }
 ```
