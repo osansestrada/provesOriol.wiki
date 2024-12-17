@@ -47,7 +47,7 @@ Es proposa aquest objecte que apunta al objecte de catàleg que conté el workfl
 {
  "family": "CONF",
  "subfamily": "WORKF",
- "configID: "CONF_WORKFL_00024,
+ "configID: "CONF_WORKFL_00024",
  "Vmajor": 5,
  "Vminor": X
 }
