@@ -29,12 +29,12 @@ Són les dades que tal qual es graben al crear-se la instancia d'objecte. Tot el
   "security": {
                "family" : "",
                "subfamily" : "",
-               "scopes" : [""], *opcional, vindrà informada només si es vol inicialitzar uns àmbits sempre que es creï
-               "users" : [""]   opcional si es vol que es creï l'objecte amb un usuari assignat concret sempre
+               "scopes" : [""], "opcional, vindrà informada només si es vol inicialitzar uns àmbits sempre que es creï"
+               "users" : [""]   "opcional si es vol que es creï l'objecte amb un usuari assignat concret sempre"
               },
-   "tags" : [""],   [Tags inicials opcional
-   "status": "",    "status inicial en que s'ha de crear l'objecte"
-   "state": "",    /state inicial en que s'ha de crear inicialment l'objecte
+   "tags" : [""],   "Tags inicials opcional"
+   "state": "",    "Estat tècnic que només serveix per saber si la instancia està operativa o arxivada i per tant no cercable [actiu/arxivat]"
+   "status": "",   "opcional -> Estat Funcional cercable que dependrà del workflow i per tant depenent de cada Familia"
 
 }
 ```
