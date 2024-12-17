@@ -39,6 +39,11 @@ Són les dades que tal qual es graben al crear-se la instancia d'objecte. Tot el
 
 }
 ```
+# "patternFunctionalId"
+És la definició de como se calcular el FunctionalID. pendiente definir la nomenclatura y esa tiene que basarse en datos que tenga el expediente en el momento de la creació o de su cálculo.
+
+Por ejemplo: "<Codi_Productor >_<AAAA>_EXP_<ID_específic (màxim de 30 caràcters alfanumèrics)>"
+
 
 # "menuTramitacio" --> Workflow
 
