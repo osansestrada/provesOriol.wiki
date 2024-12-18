@@ -81,7 +81,7 @@ Tots els objectes que guardarem dins de l'**arbre de dades** es guardaran seguin
    "status": "string catalogat: és l'estat funcional de l'objecte, en el cas dels catàlegs pot estar en curs o publicat o descatalogat",
    "tags": ["string llista lliure de tags que farem cercables"],
    "data" : {"objecte amb totes les dades particulars estructurades segons catàleg per aquella instancia d'aquella Familia/subfamilia"},
-   "specificMetadata" : {"objecte amb totes les dades particulars de metadades que es vulguin afegir per donar context al objecte"}
+   "specificMetadata" : {"objecte amb totes les dades particulars de metadades que es vulguin afegir per donar context al objecte"},
    "search": {segurament a eliminar},
    "searchSimple": {segurament a eliminar}
   
