@@ -22,7 +22,7 @@ Ens centrarem en la part del objecte dins del DATA, les dades d'objecte fora del
 }
 
 ```
-# "objectData"
+## "objectData"
 Són les dades que tal qual es graben al crear-se la instancia d'objecte. Tot el que hi hagi dins de objectData es s'enviarà a l'arbre de dades tal qual estigui definit. Les principals dades que conformen objectData són:
 
 ```json
@@ -39,13 +39,13 @@ Són les dades que tal qual es graben al crear-se la instancia d'objecte. Tot el
 
 }
 ```
-# "patternFunctionalId"
+## "patternFunctionalId"
 És la definició de como se calcular el FunctionalID. pendiente definir la nomenclatura y esa tiene que basarse en datos que tenga el expediente en el momento de la creació o de su cálculo.
 
 Por ejemplo: "<Codi_Productor >_<AAAA>_EXP_<ID_específic (màxim de 30 caràcters alfanumèrics)>"
 
 
-# "menuTramitacio" --> Workflow
+## "menuTramitacio" --> Workflow
 
 Es proposa aquest objecte que apunta al objecte de catàleg que conté el workflow de LogicApps
 
@@ -63,7 +63,7 @@ Es proposa aquest objecte que apunta al objecte de catàleg que conté el workfl
 }
 ```
 
-# views
+## views
 
 Les extensions poden definir de les accions/operacions que s'han fet sobre un objecte (expedient/registre/configuració) per donar la visió de totes les opracions per exemple de totes les notificacions enviades per un expedient, o la vista de tots els pagaments dins un expedient.
 
@@ -93,7 +93,7 @@ Actualment views és així. Actualment és una llista de vistes que entenem que 
       ]
 }
 ```
-### search
+## search
 
 És la definició dels camps cercables des de la cerca avançada. La cerca avançada permet definir agrupacions d'atributs (forms) a cercar des de la cerca avançada sobre les que es generaran els índexs per fer la cerca més eficient.
 
@@ -149,7 +149,7 @@ El search actual es així:
 
 ```
 
-### searchSimple
+## searchSimple
 És la definició dels camps cercables del cercador simple. Cada subfamilia hauria de poder escollir el conjunt de dades que vol que siguin cercables des d'aquell cercador.
 
 El search simple actual és així, bàsicament la llista dels atributs sobre els que es farà la cerca: 
