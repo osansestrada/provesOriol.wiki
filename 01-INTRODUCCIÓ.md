@@ -79,7 +79,14 @@ Tots els objectes (Expedients, registres, catàlegs...) que guardarem dins de l'
                     "lastUpdate" : "date: darrera modificació que posa auto l'arbre amb les dades que li arriben",
                     "creationUser": "usuaris creador que posa auto l'arbre amb les dades que li arriben",
                     "updateUser": "usuari darrera modificació que posa l'arbre amb les dades que li arriben informades al API"
-                   }
+                   },
+   "originator" : { // añado este campo necesario para saber de que configuración se crea el objeto
+
+                    "family": "codi Familia del objeto creador"
+                    "subfamily": "codi subfamilia creadora"
+                    "functionalId" : "id únic de la instancia creadora",
+                    "version" : "versió major i major exacta en el moment de la creació",
+                   },
    "state" : "string catalogat: és l'estat tècnic per saber si l'objecte està actiu o arxivat i no apareix en les cerques",
    "status": "string catalogat: és l'estat funcional de l'objecte, en el cas dels catàlegs pot estar en curs o publicat o descatalogat",
    "tags": ["string llista lliure de tags que farem cercables"],
