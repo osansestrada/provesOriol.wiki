@@ -50,6 +50,46 @@ La resta d'extensions són opcionals i el seu ús dependrà del negoci de la sub
 - Configuracions de Documents
 - Noves extensions
 
+## Estructura objecte (Expedients, registres i catàlegs)
+Tots els objectes que guardarem dins de l'**arbre de dades** es guardaran seguint l'estructura d'objecte que definim a continuació
 
+### Estructura base
+```json
+{
+   "_id" : "Es el id únic de la BBDD per aquesta instancia d'objecte",
+   "functionalId": "string: Es el ID funcional que segueix un patró de creació definit",
+   "externalId": "string: Opcional, És el ID extern únic sobre el que es vol que es comprovi que no existeix un altre igual"
+   "security" : {
+              "family":"codi de la familia",
+              "subfamily": "codi de la subfamilia",
+              "scopes" : ["llista dels codis dels àmbits assignats"],
+              "users" : ["llista dels users assignats"]
+              },
+   "versio" : {
+              "major": "número de la versió",
+              "minor": "número de la versió"
+              },
+   "objectPath": "string: És el path del objecte la BBDD i el calcula el arbre de dades"
+   "objectPathS3" : "string: És el path del objecte al S3 en cas de que l'acabem guardant al S3"
+   "controlData" : {
+                    "creationDate" : "date: creació objecte es posa auto per l'arbre",
+                    "lastUpdate" : "date: darrera modificació que posa auto l'arbre amb les dades que li arriben",
+                    "creationUser": "usuaris creador que posa auto l'arbre amb les dades que li arriben",
+                    "updateUser": "usuari darrera modificació que posa l'arbre amb les dades que li arriben informades al API"
+                   }
+   "state" : "string catalogat: és l'estat tècnic per saber si l'objecte està actiu o arxivat i no apareix en les cerques",
+   "status": "string catalogat: és l'estat funcional de l'objecte, en el cas dels catàlegs pot estar en curs o publicat o descatalogat",
+   "tags": ["string llista lliure de tags que farem cercables"],
+   "data" : {"objecte amb totes les dades particulars estructurades segons catàleg per aquella instancia d'aquella Familia/subfamilia"},
+   "specificMetadata" : {"objecte amb totes les dades particulars de metadades que es vulguin afegir per donar context al objecte"},
+   "search": {segurament a eliminar},
+   "searchSimple": {segurament a eliminar}
+  
+}
+```
+
+El "data" és per tant el lloc on aquella instancia d'aquell objecte agafa sentit, per exemple, si la instancia pertany a la Familia Registres i la subfamilia Grups d'Interès, en el data veurem la informació particular del grup d'interès com pot ser el Titula del grup, el nom del grup, els àmbits en que està interessat... etc.
+
+L'atribut specificMetada incorporarà dades de metadada específiques d'aquell objecte, en el cas dels expedients hi solem incloure la metadada relacionada amb gestió documental.
 
 
