@@ -58,12 +58,25 @@ Es proposa aquest objecte que apunta al objecte de catàleg que conté el workfl
  "Vminor": "X"
 }
 
-
-
-}
 ```
 
-## views
+## "menuInformacional"
+
+A nivell d'objecte el menú informacional serà una referencia als objectes de catàleg de tipus Menú.
+
+```json
+
+{
+ "family": "CONF",
+ "subfamily": "INFORM",
+ "configID": "CONF_INFORM_00024",
+ "Vmajor": 5,
+ "Vminor": "X"
+}
+
+```
+
+## menuVistes
 
 Les extensions poden definir de les accions/operacions que s'han fet sobre un objecte (expedient/registre/configuració) per donar la visió de totes les opracions per exemple de totes les notificacions enviades per un expedient, o la vista de tots els pagaments dins un expedient.
 
@@ -93,6 +106,10 @@ Actualment views és així. Actualment és una llista de vistes que entenem que 
       ]
 }
 ```
+
+## "menuAddicionals" : {}
+
+
 ## search
 
 És la definició dels camps cercables des de la cerca avançada. La cerca avançada permet definir agrupacions d'atributs (forms) a cercar des de la cerca avançada sobre les que es generaran els índexs per fer la cerca més eficient.
