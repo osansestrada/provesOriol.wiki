@@ -19,7 +19,7 @@ Per gestionar la seva definició cada instancia de subfamilia usarà el METAMODE
 
 Descriurem la configuració d'una subfamília i com accedim als diferents catàlegs.
 
-**[Catàlegs Base]**(https://github.com/osansestrada/provesOriol/wiki/03-CAT%C3%80LEGS-BASE#cat%C3%A0leg-fam%C3%ADlia)
+**[Catàlegs Base]**
 
 Definirem aquí els catàlegs necessaris per a que existeixi una subfamília
 
