@@ -1,8 +1,7 @@
-# Benvingut al Catàleg de Configuracions
 
 Aquest document descriu tot el catàleg de configuracions, incloent les dades que cal definir en format JSON i el significat de cadascuna d'elles indicant també la pantalla que dissenyarem per donar cobertura a la dada de configuració.
 
-## La subfamília com l'epicentre
+# La subfamília com l'epicentre
 
 La subfamília és l'epicentre al voltant del qual s'estructuren els catàlegs. El gràfic següent ens mostra les relacions de la subfamília amb la resta de catàlegs ja que justament la subfamilia és el centre de l'arquitectura i fa ús dels catàlegs per definir-se.
 Per gestionar la seva definició cada instancia de subfamilia usarà el METAMODEL de construcció de subfamílies que més s'ajusti a la seva necessitat. De Metamodels de construcció de subfamilies podem tenir de diferents classes:
@@ -50,8 +49,8 @@ La resta d'extensions són opcionals i el seu ús dependrà del negoci de la sub
 - Configuracions de Documents
 - Noves extensions
 
-## Estructura objecte (Expedients, registres i catàlegs)
-Tots els objectes que guardarem dins de l'**arbre de dades** es guardaran seguint l'estructura d'objecte que definim a continuació
+# Estructura objecte 
+Tots els objectes (Expedients, registres, catàlegs...) que guardarem dins de l'**arbre de dades** es guardaran seguint l'estructura d'objecte que definim a continuació.
 
 ### Estructura base
 ```json
