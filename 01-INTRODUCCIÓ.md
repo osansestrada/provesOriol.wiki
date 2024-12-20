@@ -16,9 +16,11 @@ Per gestionar la seva definició cada instancia de subfamilia usarà el METAMODE
 ## Contingut
 
 **Subfamília**
+
 Descriurem la configuració d'una subfamília i com accedim als diferents catàlegs.
 
 **[Catàlegs Base]**(https://github.com/osansestrada/provesOriol/wiki/03-CAT%C3%80LEGS-BASE#cat%C3%A0leg-fam%C3%ADlia)
+
 Definirem aquí els catàlegs necessaris per a que existeixi una subfamília
 
 - Catàleg Família
@@ -33,6 +35,7 @@ Definirem aquí els catàlegs necessaris per a que existeixi una subfamília
 - Catàleg Customitzacions
 
 **Catàlegs Extensions CORE**
+
 Definirem aquí els catàlegs CORE que sense ells no podem avançar
 
 - Catàleg Logic Apps
@@ -40,7 +43,8 @@ Definirem aquí els catàlegs CORE que sense ells no podem avançar
 - Catàleg Forms i Entitats de dades
 - Catàleg Extensions
 
-** Catàlegs altres extensions**
+**Catàlegs altres extensions**
+
 La resta d'extensions són opcionals i el seu ús dependrà del negoci de la subfamilia
 
 - Configuracions de Notificacions
@@ -49,7 +53,7 @@ La resta d'extensions són opcionals i el seu ús dependrà del negoci de la sub
 - Configuracions de Documents
 - Noves extensions
 
-# Estructura objecte 
+# Definició d'Objecte
 Tots els objectes (Expedients, registres, catàlegs...) que guardarem dins de l'**arbre de dades** es guardaran seguint l'estructura d'objecte que definim a continuació.
 
 **Estructura base**
