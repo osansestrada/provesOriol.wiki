@@ -1,8 +1,27 @@
 ### Catàleg Família
+
+Dins del catàleg de Familia necessitem definir bàsicament:
+
+* El títol que volem que apareguin l'aplicació de la família
+* Opcionalment podríem decidir si volem que aparegui o no els diferents menús de les extensions (menú càrrega/descàrrega, menú reinjeccions, menú lots...)
+* Opcionalment podríem definir per defecte els Workflows que volem que apareguin a les subfamilies que es creïn sota aquesta família. o fins i tot restringir-ho.
+* Opcionalment podem definir un menú informacional per defecte, un cercador per defecte, unes vistes per defecte, unes activitats addicionals per defecte, una policy de seguretat per defecte....es a dir una configuració de subfamilia per defecte que pugui simplificar la creació d'una subfamilia nova basada en aquesta.
+
+
+
 ### Catàleg Workflows (Menú Tramitació)
+
+Bàsicamwnr és un enllaç al logicApp
+
+
+
+
 ### Catàleg Menú Informacional
 
-Actualment el flux informacional és com un flux de tramitació format per activitats de gestió de dades.
+Actualment el menú informacional és com un flux de tramitació (veure sota) format per activitats de gestió de dades.
+Caldrà definir el nou format d'Informacional que tindrà cada subfamilia.
+
+Una idea seria que tinguessim agrupacions d'activitats de gestió de dades dins d'aquest workflow per tal de que es pugui crear un workflow d'aquestes agrupacions com les actuales Fases i activitats de tramitació. D'aquesta manera es podrien aprofitar la manera de pintar i configurar els workflows.
 
 ```json
 {
