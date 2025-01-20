@@ -27,14 +27,14 @@ Són les dades que tal qual es graben al crear-se la instancia d'objecte. Tot el
 
 ```json
 {
-  "security": {
-               "family" : "",
-               "subfamily" : "",
-               "scopes" : [""], "opcional, vindrà informada només si es vol inicialitzar uns àmbits sempre que es creï"
-               "users" : [""]   "opcional si es vol que es creï l'objecte amb un usuari assignat concret sempre"
-              },
+  
+   "family" : "",
+   "subfamily" : "",
+   "scopes" : [""], "opcional, vindrà informada només si es vol inicialitzar uns àmbits sempre que es creï"
+   "users" : [""]   "opcional si es vol que es creï l'objecte amb un usuari assignat concret sempre"
+ 
    "tags" : [""],   "Tags inicials opcional"
-   "state": "",    "Estat tècnic que només serveix per saber si la instancia està operativa o arxivada i per tant no cercable [actiu/arxivat]"
+   "state": "",    "Estat tècnic que només serveix per saber si la instancia està operativa o arxivada i per tant no cercable [enProces/actiu/arxivat]"
    "status": "",   "opcional -> Estat Funcional cercable que dependrà del workflow i per tant depenent de cada Familia"
 
 }
@@ -77,11 +77,11 @@ A nivell d'objecte el menú informacional serà una referencia als objectes de c
 ```
 
 ## menuVistes
-
+Objecto pendiente de definir
 
 
 ## "menuAddicionals" : {}
-
+Objecto pendiente de definir
 
 ## search
 
