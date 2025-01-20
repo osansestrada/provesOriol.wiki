@@ -83,6 +83,14 @@ Objecto pendiente de definir
 ## "menuAddicionals" : {}
 Objecto pendiente de definir
 
+## securityPolicy
+Objecto pendiente de definir
+
+
+## "customitzacions" : {}
+Objecto pendiente de definir
+
+
 ## search
 
 És la definició dels camps cercables des de la cerca avançada. La cerca avançada permet definir agrupacions d'atributs (forms) a cercar des de la cerca avançada sobre les que es generaran els índexs per fer la cerca més eficient.
