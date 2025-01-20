@@ -59,32 +59,39 @@ Tots els objectes (Expedients, registres, catàlegs...) que guardarem dins de l'
 **Estructura base**
 ```json
 {
+    // Camps relacionats amb la identificació de l'objecte//
    "_id" : "Es el id únic de la BBDD per aquesta instancia d'objecte",
    "functionalId": "string: Es el ID funcional que segueix un patró de creació definit",
    "externalId": "string: Opcional, És el ID extern únic sobre el que es vol que es comprovi que no existeix un altre igual",
    "name": "descripció curta del objecte",
    "description": " descripció llarga i explicativa del objecte",
+
+   // Camps relacionats amb la segmentació de l'objecte//
+   "family":"codi de la familia",
+   "subfamily": "codi de la subfamilia",
+   "scopes" : ["llista dels codis dels àmbits assignats"],
+   "users" : ["llista dels users assignats"],
    
-   "security" : {
-              "family":"codi de la familia",
-              "subfamily": "codi de la subfamilia",
-              "scopes" : ["llista dels codis dels àmbits assignats"],
-              "users" : ["llista dels users assignats"]
-              },
+   // Camps relacionats amb la versió de l'objecte (pendents de definir)//
    "versio" : {
               "major": "número de la versió",
               "minor": "número de la versió",
               "isCurrent": "true/false: per objectes que usen el versionat indicarà si és la versió principal posant true"
               },
     
+   // Camps relacionats amb l'ubicació de l'objecte en un altre repositori (arxivat)//
    "objectPath": "string: És el path del objecte la BBDD i el calcula el arbre de dades"
    "objectPathS3" : "string: És el path del objecte al S3 en cas de que l'acabem guardant al S3"
+
+   // Camps relacionats amb el CRUD de l'objecte//
    "controlData" : {
                     "creationDate" : "date: creació objecte es posa auto per l'arbre",
                     "lastUpdate" : "date: darrera modificació que posa auto l'arbre amb les dades que li arriben",
                     "creationUser": "usuaris creador que posa auto l'arbre amb les dades que li arriben",
                     "updateUser": "usuari darrera modificació que posa l'arbre amb les dades que li arriben informades al API"
                    },
+
+   // Camp amb la informació de la subfamilia i versió que va originar l'objecte (pendent implementar)//
    "originator" : { // añado este campo necesario para saber de que configuración se crea el objeto
 
                     "family": "codi Familia del objeto creador"
@@ -92,14 +99,35 @@ Tots els objectes (Expedients, registres, catàlegs...) que guardarem dins de l'
                     "functionalId" : "id únic de la instancia creadora",
                     "version" : "versió major i major exacta en el moment de la creació",
                    },
+
+   // Campos comunes varias funcionalidades//
    "state" : "string catalogat: és l'estat tècnic per saber si l'objecte està actiu o arxivat i no apareix en les cerques ("enCurs, actiu, arxivat"),
    "status": "string catalogat: és l'estat funcional de l'objecte, en el cas dels catàlegs pot estar en curs o publicat o descatalogat",
    "tags": ["string llista lliure de tags que farem cercables"],
+   "processingMode": "Auto/Manual",
+   "relationshipExpedients": "creo que lo usa la funcionalidad de expedientes relacionados",
+   "exportDate": "creo que lo usa la funcionalidad de exportar expedientes para saber cuando se exportó por última vez",
+   "exportDateSocrata": "creo que lo usa la funcionalidad de exportar expedientes a Socrata para saber cuando lo exportó",   
+
+   //Conté com DATA les dades particulars de l'objecte i com specificMetada un espai per dades més de definició de l'objecte en el cas dels expedients les dades de Aresta//
    "data" : {"objecte amb totes les dades particulars estructurades segons catàleg per aquella instancia d'aquella Familia/subfamilia"},
    "specificMetadata" : {"objecte amb totes les dades particulars de metadades que es vulguin afegir per donar context al objecte"},
+
+   //Valorar si els search i searchSimple s'eliminen amb el nou sistema de cerca//
    "search": {segurament a eliminar},
    "searchSimple": {segurament a eliminar}
   
+
+   //INFO que hem vist que existeix actualment d'altres processos COMUNS i que entenem que caldria mantenir//
+   "identificador": "suele llevar el ID principal, un NIF o algo representativo de ese objecto, en Sanciones el ID del infractor",
+   "procedure": "????? Preguntar a Minsait si se usa para algo",
+   "versionHistory": "????? Preguntar a Minsait si se usa para algo",
+   "security": {atributo complejo con permisos por ROLES asociados al objeto en cuestión. Revisar, creo que esto debe estar en tareas pero no aquí},
+   "date": "????? Preguntar a Minsait",
+   "dateFinalized": "????? Preguntar a Minsait",
+   "dateUpdated": "????? Preguntar a Minsait",
+   "documents": "????? Preguntar a Minsait. Creo que siempre está a nulo, no es el documents de dentro del MODEL"
+
 }
 ```
 
