@@ -29,12 +29,12 @@ Són les dades que tal qual es graben al crear-se la instancia d'objecte. Tot el
 ```json
 {
   
-   "family" : "",
-   "subfamily" : "",
+   "family" : "és el functionaId del catàleg de families associat a la familia que es vol generar",
+   "subfamily" : "és el funcionalId del catàleg de subfamilies associat a la subfamilia que es vol generar",
    "scopes" : [""], "opcional, vindrà informada només si es vol inicialitzar uns àmbits sempre que es creï"
-   "users" : [""]   "opcional si es vol que es creï l'objecte amb un usuari assignat concret sempre"
+   "users" : [""]   "opcional, si es vol que es creï l'objecte amb un usuari assignat concret sempre"
  
-   "tags" : [""],   "Tags inicials opcional"
+   "tags" : [""],   "opcional, Tags inicials amb que es vulgui inicialitzar l'objecte en la seva creació"
    "state": "",    "Estat tècnic que només serveix per saber si la instancia està operativa o arxivada i per tant no cercable [enProces/actiu/arxivat]"
    "status": "",   "opcional -> Estat Funcional cercable que dependrà del workflow i per tant depenent de cada Familia"
 
