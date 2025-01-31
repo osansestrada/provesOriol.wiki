@@ -85,8 +85,179 @@ Objecto pendiente de definir
 Objecto pendiente de definir
 
 ## securityPolicy
-Objecto pendiente de definir
+Objecto pendiente de definir. Idealment és una Referencia a una securityPolicy i per tant tindrà aquesta pinta.
 
+```json
+
+{
+ "family": "CONF",
+ "subfamily": "SECPOL",
+ "configID": "CONF_SECPOL_XXXXX",
+ "Vmajor": 5,
+ "Vminor": "X"
+}
+
+```
+
+Actualment el comtingut d'una security policy en el multifamilia té aquesta pinta on per CADA ROL es defineixen els permisos d'aplicacions i d'expedient associats. Els permisos d'aplicació i d'expedient són fixos, una llista fixa de permisos que només Plataforma pot anar afegint. Podria ser simplement una taula de referencia de Permisos d'aplicació que mantingui Plataforma.
+
+```json
+	
+"security": {
+		"scopeGroups": [
+			"senseAmbits"
+		],
+		"permisPerRol": {
+			"instructor": [
+				"edicio",
+				"avisos",
+				"tramitacio",
+				"consulta"
+			],
+			"GECATSanc": [
+				"consulta"
+			],
+			"tecnic": [
+				"consulta"
+			],
+			"tramitadorSancions": [
+				"edicio",
+				"avisos",
+				"tramitacio",
+				"consulta"
+			],
+			"assessorJuridicRecursos": [
+				"edicio",
+				"avisos",
+				"tramitacio",
+				"consulta"
+			],
+			"consulta": [
+				"edicio",
+				"avisos",
+				"consulta"
+			],
+			"REXtotalS": [
+				"crearExpedient",
+				"auditoria",
+				"assignacioAmbitsExpedient",
+				"assignacioUsuarisExpedient",
+				"canviarModeTramitacioExpedient",
+				"vistaTramitacio",
+				"vistaInformacional",
+				"edicioInformacional",
+				"activitatsRellanzar",
+				"activitatsReiniciar",
+				"menuTramitacio"
+			],
+			"REXcreacioS": [
+				"crearExpedient"
+			],
+			"auditoriaS": [
+				"auditoria"
+			],
+			"REXaccionsS": [
+				"assignacioAmbitsExpedient",
+				"assignacioUsuarisExpedient",
+				"canviarModeTramitacioExpedient"
+			],
+			"REXtramitacioS": [
+				"vistaTramitacio"
+			],
+			"REXinformacionalS": [
+				"vistaInformacional"
+			],
+			"REXedicionInformacionalS": [
+				"edicioInformacional"
+			],
+			"REXreintentarS": [
+				"activitatsRellanzar",
+				"activitatsReiniciar"
+			],
+			"REXmenutramitacioS": [
+				"menuTramitacio"
+			],
+			"GECATSans": [
+				"vistaTramitacio",
+				"vistaInformacional"
+			]
+		},
+		"rolsPerPermis": {
+			"consulta": [
+				"GECATSanc",
+				"instructor",
+				"tramitadorSancions",
+				"assessorJuridicRecursos",
+				"consulta"
+			],
+			"tramitacio": [
+				"instructor",
+				"tramitadorSancions",
+				"assessorJuridicRecursos"
+			],
+			"edicio": [
+				"instructor",
+				"tramitadorSancions",
+				"assessorJuridicRecursos",
+				"consulta"
+			],
+			"avisos": [
+				"instructor",
+				"tramitadorSancions",
+				"assessorJuridicRecursos",
+				"consulta"
+			],
+			"crearExpedient": [
+				"REXtotalS",
+				"REXcreacioS"
+			],
+			"auditoria": [
+				"REXtotalS",
+				"auditoriaS"
+			],
+			"assignacioAmbitsExpedient": [
+				"REXtotalS",
+				"REXaccionsS"
+			],
+			"assignacioUsuarisExpedient": [
+				"REXtotalS",
+				"REXaccionsS"
+			],
+			"canviarModeTramitacioExpedient": [
+				"REXtotalS",
+				"REXaccionsS"
+			],
+			"vistaTramitacio": [
+				"REXtotalS",
+				"REXtramitacioS",
+				"GECATSans"
+			],
+			"vistaInformacional": [
+				"REXtotalS",
+				"REXinformacionalS",
+				"GECATSans"
+			],
+			"edicioInformacional": [
+				"REXtotalS",
+				"REXedicionInformacionalS"
+			],
+			"activitatsRellanzar": [
+				"REXtotalS",
+				"REXreintentarS"
+			],
+			"activitatsReiniciar": [
+				"REXtotalS",
+				"REXreintentarS"
+			],
+			"menuTramitacio": [
+				"REXtotalS",
+				"REXmenutramitacioS"
+			]
+		}
+	},
+
+
+```
 
 ## "customitzacions" : {}
 Objecto pendiente de definir
