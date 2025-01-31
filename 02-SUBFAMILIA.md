@@ -18,7 +18,7 @@ Ens centrarem en la part del objecte dins del DATA, les dades d'objecte fora del
    "customitzacions": {},
    "search": {},
    "searchSimple": {},
-   "atributosCabecera" {}
+   "commonData" {}
   }
 }
 
@@ -165,11 +165,23 @@ El search simple actual és així, bàsicament la llista dels atributs sobre els
 	],
 ```
 
-##   "atributosCabecera" {}
+##   "commonData" {}
 
 Són els atributs que apareixen aquí en la capçalera i que cada subfamília pot configurar.
 
 ![image](https://github.com/user-attachments/assets/861f66e7-a344-4994-ba9e-87be56fdac67)
+
+"commonData" : [{
+
+       "name": "dataInfraccio",
+       "label": "Data infracció",
+       "component": "datepicker",
+       "placeholder": "dd/mm/yyyy",
+	"size": "s",
+	"position": 5
+   }
+      
+
 
 A nivell de dades actualment s'estan guardant aquí dins del configuration :
 
