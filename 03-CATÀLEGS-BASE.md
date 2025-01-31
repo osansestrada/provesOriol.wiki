@@ -20,7 +20,7 @@ dins del DATA hem de posar el configFamili ja que si tenim un únic catàleg gen
                                        "titol" : "es el label que ha d'aparèixer",
                                        "path":  "es el path de la URL"
                                        },
-                                     {},]
+                                     {}]
 
             }
 
