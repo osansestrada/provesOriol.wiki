@@ -171,16 +171,19 @@ Són els atributs que apareixen aquí en la capçalera i que cada subfamília po
 
 ![image](https://github.com/user-attachments/assets/861f66e7-a344-4994-ba9e-87be56fdac67)
 
+```json
+
 "commonData" : [{
 
-       "name": "dataInfraccio",
-       "label": "Data infracció",
+       "name": "codi de 'atribut, per exemple data.sancio.estat",
+       "label": "Label que volem que aparegui davant del valor",
        "component": "datepicker",
        "placeholder": "dd/mm/yyyy",
-	"size": "s",
-	"position": 5
+       "size": "s",
+       "position": 5
    }
-      
+]
+```  
 
 
 A nivell de dades actualment s'estan guardant aquí dins del configuration :
