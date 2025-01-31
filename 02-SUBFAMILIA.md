@@ -17,7 +17,8 @@ Ens centrarem en la part del objecte dins del DATA, les dades d'objecte fora del
    "securityPolicy": {},
    "customitzacions": {},
    "search": {},
-   "searchSimple": {}
+   "searchSimple": {},
+   "atributosCabecera" {}
   }
 }
 
@@ -164,6 +165,74 @@ El search simple actual és així, bàsicament la llista dels atributs sobre els
 	],
 ```
 
+##   "atributosCabecera" {}
+
+Són els atributs que apareixen aquí en la capçalera i que cada subfamília pot configurar.
+
+![image](https://github.com/user-attachments/assets/861f66e7-a344-4994-ba9e-87be56fdac67)
+
+A nivell de dades actualment s'estan guardant aquí dins del configuration :
+
+```json
+	"commonData": [
+		{
+			"attributeId": 27,
+			"name": "codExpedient",
+			"label": "Codi expedient sancionador",
+			"size": "s",
+			"component": "input",
+			"position": 1,
+			"disabled": true
+		},
+		{
+			"attributeId": 1,
+			"name": "titolExpedient",
+			"label": "Títol expedient",
+			"size": "m",
+			"component": "input",
+			"position": 2,
+			"disabled": true
+		},
+		{
+			"attributeId": 999,
+			"name": "status",
+			"label": "Estat",
+			"size": "s",
+			"component": "input",
+			"position": 3,
+			"disabled": true
+		},
+		{
+			"attributeId": 10000,
+			"name": "materiaSancionadoraCabecera",
+			"label": "Matèria sancionadora",
+			"size": "s",
+			"component": "input",
+			"position": 4,
+			"disabled": true
+		},
+		{
+			"attributeId": 65,
+			"name": "dataInfraccio",
+			"label": "Data infracció",
+			"component": "datepicker",
+			"placeholder": "dd/mm/yyyy",
+			"size": "s",
+			"position": 5,
+			"disabled": true
+		},
+		{
+			"attributeId": 1301,
+			"name": "sectorFraus",
+			"label": "Sector fraus",
+			"component": "input",
+			"size": "s",
+			"position": 6,
+			"disabled": false
+		}
+	]
+
+```
 
 ## Exemple de JSON
 
