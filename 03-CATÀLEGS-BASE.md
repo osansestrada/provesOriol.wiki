@@ -7,7 +7,25 @@ Dins del catàleg de Familia necessitem definir bàsicament:
 * Opcionalment podríem definir per defecte els Workflows que volem que apareguin a les subfamilies que es creïn sota aquesta família. o fins i tot restringir-ho.
 * Opcionalment podem definir un menú informacional per defecte, un cercador per defecte, unes vistes per defecte, unes activitats addicionals per defecte, una policy de seguretat per defecte....es a dir una configuració de subfamilia per defecte que pugui simplificar la creació d'una subfamilia nova basada en aquesta.
 
+dins del DATA hem de posar el configFamili ja que si tenim un únic catàleg general d'objectes els necessitem agrupar en entitats 
 
+```json
+{
+  "data": {
+
+          "configFamili" : {
+                  "titol" : "El títol de la Familia que apareixerà a la capçalera",
+                  "color" : "Color corporatiu de la familia amb la llista de colors possibles" 
+                  "menuPrincipal" : [{ "extensio" : "codi de l'extensió",
+                                       "titol" : "es el label que ha d'aparèixer",
+                                       "path":  "es el path de la URL"
+                                       },
+                                     {},]
+
+            }
+
+}
+```
 
 ### Catàleg Workflows (Menú Tramitació)
 
