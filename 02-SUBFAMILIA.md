@@ -78,21 +78,45 @@ A nivell d'objecte el menú informacional serà una referencia als objectes de c
 ```
 
 ## menuVistes
-Objecto pendiente de definir
-
-
-## "menuAddicionals" : {}
-Objecto pendiente de definir
-
-## securityPolicy
-Objecto pendiente de definir. Idealment és una Referencia a una securityPolicy i per tant tindrà aquesta pinta.
+Defineix l'objecte vistes, normalment la família hauria de tenir definir un objecte i per tant aquest es podria configurar associat al codi de la Familia o al codi de la subfamilia si es que es vol definir per la subfamilia en concret. Una subfamilia només pot tenir una configuració. Podriem establir un patró que sigui o bé tinc configurada una referencia a la Familia o bé la tinc a la subfamilia.
 
 ```json
 
 {
  "family": "CONF",
  "subfamily": "SECPOL",
- "configID": "CONF_SECPOL_XXXXX",
+ "configID": "CONF_SECPOL_CODFAM",
+ "Vmajor": 5,
+ "Vminor": "X"
+}
+
+```
+
+## "menuAddicionals" : {}
+Objecto pendiente de definir....proposo una referencia a un menú de tasques o fases adicionals que bàsicament haurà de contenir la info per llençar un flux de LogicApp que no generi expedient. Caldrà saber quina info necessitem tenir per fer aquesta crida a nivell de LogicApp entenc que seria un ID de Wrkflow potser de fases i necessitem un catàleg de FAses de logicApp a banda del catàled de workflows.
+
+```json
+
+{
+ "family": "CONF",
+ "subfamily": "ADICION",
+ "configID": "CONF_ADICION_xxxxx",
+ "Vmajor": 5,
+ "Vminor": "X"
+}
+
+```
+
+
+## securityPolicy
+Objecto pendiente de definir. Idealment és una Referencia a una securityPolicy que defineix qui pot accedir a cada permís a nivell d'aplicació i a nivell de permisos de plataforma i per tant tindrà aquesta pinta.
+
+```json
+
+{
+ "family": "CONF",
+ "subfamily": "SECOBJ",
+ "configID": "CONF_SECOBJ_XXXXXX",
  "Vmajor": 5,
  "Vminor": "X"
 }
