@@ -175,6 +175,7 @@ Si no es fa com catàleg s'incorporaria com una llista dins del objecte subfamil
 
 Per exemple: 
 
+```json
 "data" : {
 
        "ambits":[{"key": "tarragona",
