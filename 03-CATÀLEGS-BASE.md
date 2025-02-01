@@ -173,6 +173,22 @@ Si no es fa com catàleg s'incorporaria com una llista dins del objecte subfamil
 }
 ```
 
+Per exemple: 
+
+"data" : {
+
+       "ambits":[{"key": "tarragona",
+                  "label": "Tarragona"},
+                  {"key": "lleida",
+                  "label": "Lleida"},
+                  {"key": "barcelona",
+                  "label": "Barcelona"},
+                  {"key": "girona",
+                  "label": "Girona"}]
+
+}
+```
+
 ### Catàleg agrupació rols
 
 El catàleg de l'agrupació dels ROLS ens serveix per definir els ROLS que usarà una o varies subfamilies. El fet que varies subfamilies puguin treballar amb la mateixa agrupació de ROLS ens permetrà centralitzar la gestió de permisos per exemple per families molt centralitzades com pot ser TG o Convenia..
