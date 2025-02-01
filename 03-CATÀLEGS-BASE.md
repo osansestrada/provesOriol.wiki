@@ -29,7 +29,7 @@ dins del DATA hem de posar el configFamili ja que si tenim un únic catàleg gen
 
 ### Catàleg Workflows (Menú Tramitació)
 
-A nivell de dades és bàsicament un enllaç al logicApp. Aquesta tasca però no 
+A nivell de dades és bàsicament un enllaç al logicApp. Aquesta tasca però no és de formIO ja que automàticament en la creació d'un catàleg de Workflows hi ha una tasca que crearà el workflow nou i generarà el endpoint automàticament.
 
 ```json
 {
