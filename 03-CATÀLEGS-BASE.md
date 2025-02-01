@@ -156,6 +156,46 @@ Actualment views és així. Actualment és una llista de vistes que entenem que 
 ### Catàleg Agrupació àmbits
 ### Catàleg agrupació rols
 ### Catàleg Policy seguretat accés instancies subfamilia
+
+Una Policy de seguretat és la dupla ROL de la subfamilia i el permís que té. Caldrà per tant lligar la taula de ROLS anterior i la taula d'àmbits
+![image](https://github.com/user-attachments/assets/05c24374-bb4c-45cf-9c24-cb1ccc33c2dd)
+
+El data del objecte security policies conté una llista de rols i la seva agrupació i permisos i la seva agrupació.
+
+```json
+{
+"rolsPerPermis": {
+			"consulta": [
+				"GECATSanc",
+				"instructor",
+				"tramitadorSancions",
+				"assessorJuridicRecursos",
+				"consulta"
+			],
+			"tramitacio": [
+				"instructor",
+				"tramitadorSancions",
+				"assessorJuridicRecursos"
+			],
+			"edicio": [
+				"instructor",
+				"tramitadorSancions",
+				"assessorJuridicRecursos",
+				"consulta"
+			],
+			"avisos": [
+				"instructor",
+				"tramitadorSancions",
+				"assessorJuridicRecursos",
+				"consulta"
+			],
+			"crearExpedient": [
+				"REXtotalS",
+				"REXcreacioS"
+			]
+     }
+}
+```
 ### Catàleg Lots
 ### Catàleg search (cerca avançada)
 ### Catàleg searchsimple (cerca simple)
