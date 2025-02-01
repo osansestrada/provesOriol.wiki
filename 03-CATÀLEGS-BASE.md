@@ -233,7 +233,7 @@ El catàleg de policies de seguretat permet associar ROLS a permisos d'extension
 ![image](https://github.com/user-attachments/assets/d6af02c5-25ba-4695-8eec-56072c3821c3)
 
 
-La pantalla de formIO que gestioni aquestes dades caldrà que acabi guardant dades d'aquest estil de sota. És important que aparegui primer el tipus de tasca associada ja que en funció del tipus de tasca podrà tenir uns permisos o uns altres. Caldrà disposar per tant d'un catàleg d'extensions per recuperar els permisos o mantenir una taula de referencia de Permisos per extensió o fins i tot per acció d'una extensió.
+La pantalla de formIO que gestioni aquestes dades caldrà que acabi guardant dades d'aquest estil de sota. És important que aparegui primer el tipus de tasca associada (Forms, notificació, pagament....) ja que en funció del tipus de tasca podrà tenir uns permisos o uns altres. Al ser aquesta l'única pantalla per gestionar permisos d'aplicació en la pròpia configuració de la pantalla en FormIO podriem gestionar els enum de cada tipologia de dades. També es podria gestionar via una taula de referencia (Extensió/Acció/permís).
 
 ```json
 data: {
