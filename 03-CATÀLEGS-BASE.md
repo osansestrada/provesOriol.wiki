@@ -122,6 +122,9 @@ Una idea seria que tinguessim agrupacions d'activitats de gestió de dades dins 
 
 
 ### Catàleg Menú Activitats addicionals
+
+IMPORTANT: cal saber si es definiran 
+
 ### Catàleg Vistes
 Les extensions poden definir de les accions/operacions que s'han fet sobre un objecte (expedient/registre/configuració) per donar la visió de totes les opracions per exemple de totes les notificacions enviades per un expedient, o la vista de tots els pagaments dins un expedient.
 
@@ -154,48 +157,118 @@ Actualment views és així. Actualment és una llista de vistes que entenem que 
 
 
 ### Catàleg Agrupació àmbits
-### Catàleg agrupació rols
-### Catàleg Policy seguretat accés instancies subfamilia
 
-Una Policy de seguretat és la dupla ROL de la subfamilia i el permís que té. Caldrà per tant lligar la taula de ROLS anterior i la taula d'àmbits
-![image](https://github.com/user-attachments/assets/05c24374-bb4c-45cf-9c24-cb1ccc33c2dd)
+El catàleg d'àmbits ens serveix per definir una agrupació d'àmbits que usarà una o varies subfamilies. Treballarem amb agrupacions territorials comuns així com agrupacions. IMPORTANT: al ser una llista de codis i la seva descripció, caldria valorar si val la pena un catàleg ja que solen ser àmbits força específics i per exemple en el TG no té sentit que sigui comú per la familia.
 
-El data del objecte security policies conté una llista de rols i la seva agrupació i permisos i la seva agrupació.
-
+Si no es fa com catàleg s'incorporaria com una llista dins del objecte subfamilia. De totes maneres, l'objecte tindrà aquesta definició:
 ```json
-{
-"rolsPerPermis": {
-			"consulta": [
-				"GECATSanc",
-				"instructor",
-				"tramitadorSancions",
-				"assessorJuridicRecursos",
-				"consulta"
-			],
-			"tramitacio": [
-				"instructor",
-				"tramitadorSancions",
-				"assessorJuridicRecursos"
-			],
-			"edicio": [
-				"instructor",
-				"tramitadorSancions",
-				"assessorJuridicRecursos",
-				"consulta"
-			],
-			"avisos": [
-				"instructor",
-				"tramitadorSancions",
-				"assessorJuridicRecursos",
-				"consulta"
-			],
-			"crearExpedient": [
-				"REXtotalS",
-				"REXcreacioS"
-			]
-     }
+"data" : {
+
+       "ambits":[{"key": "codiDescriptiu",
+                  "label": "descripció"}]
+
 }
 ```
+
+### Catàleg agrupació rols
+
+El catàleg de l'agrupació dels ROLS ens serveix per definir els ROLS que usarà una o varies subfamilies. El fet que varies subfamilies puguin treballar amb la mateixa agrupació de ROLS ens permetrà centralitzar la gestió de permisos per exemple per families molt centralitzades com pot ser TG o Convenia..
+
+```json
+"data" : {
+
+       "agrupacioRols":[{"key": "codiDescriptiu",
+                  "label": "descripció"}]
+
+}
+```
+### Catàleg Policy seguretat d'Objecte
+(permisos d'aplicació lligats al objecte)(CONF_SECOBJ_XXXXXX)
+
+El catàleg de policies de seguretat permet associar ROLS a permisos d'aplicació. L'usuari haurà d'escollir sobre una agrupació de ROLS i sobre aquesta llista indicar quins permisos tenen. Les policies poden ser compartides, per exemple en Tramitador genèric tindrà definit una única llista de rols d'aplicació i a tots ells els concedirà un conjunt de permisos fix. Cada tràmit que faci servir la configuració del Tramitador genèric tindrà associada per defecte aquesta llista de policies.
+
+![image](https://github.com/user-attachments/assets/05c24374-bb4c-45cf-9c24-cb1ccc33c2dd)
+
+El data del objecte security policies conté una llista de rols i els seus permisos així com els permisos i els seus rols (es farà amb script a formIO)
+
+```json
+data: {
+        "rolsPerPermis": {
+			"consulta": [
+				"ROL1",
+				"ROL2",
+				"ROL3"
+			],
+			"tramitacio": [
+				"ROL1",
+				"ROL2"
+			],
+			"crearExpedient": [
+				"ROL2"
+			]
+     },
+
+     "permisperRol": {
+			"ROL1": [
+				"consulta",
+				"tramitacio"
+			],
+                        "ROL2": [
+				"consulta",
+				"tramitacio",
+                                "crearExpedient"
+			],
+                        "ROL3": [
+				"consulta"
+			],
+}
+```
+NOTA: com els permisos d'aplicació són fixos no caldria una taula sinó simplement cada cop que calgui afegir un permís, afegir-ho al FORMIO de gestió d'aquests permisos amb els ROLS de la subfamilia.
+
+### Catàleg Policy seguretat de tasques
+(permisos d'extensions lligats a tasques)(CONF_SECTSK_XXXXXX)
+
+El catàleg de policies de seguretat permet associar ROLS a permisos d'extensions que associarem a les tasques del workflow. L'usuari haurà d'escollir sobre una agrupació de ROLS que li aplica a la seva subfamilia, quins permisos tindran i que els lligarà a una tasca. Les policies poden ser compartides, per exemple en Tramitador genèric tindrà definit una única llista de rols i a tots ells els concedirà un conjunt de permisos d'extensions fix. Cada tràmit que faci servir la configuració del Tramitador genèric tindrà associada per defecte el mateix workflow  i la mateixa policy de seguretat.
+
+![image](https://github.com/user-attachments/assets/d6af02c5-25ba-4695-8eec-56072c3821c3)
+
+
+La pantalla de formIO que gestioni aquestes dades caldrà que acabi guardant dades d'aquest estil de sota. És important que aparegui primer el tipus de tasca associada ja que en funció del tipus de tasca podrà tenir uns permisos o uns altres. Caldrà disposar per tant d'un catàleg d'extensions per recuperar els permisos o mantenir una taula de referencia de Permisos per extensió o fins i tot per acció d'una extensió.
+
+```json
+data: {
+        "rolsPerPermis": {
+			"consulta": [
+				"ROL1",
+				"ROL2",
+				"ROL3"
+			],
+			"tramitacio": [
+				"ROL1",
+				"ROL2"
+			],
+			"crearExpedient": [
+				"ROL2"
+			]
+     },
+
+     "permisperRol": {
+			"ROL1": [
+				"consulta",
+				"tramitacio"
+			],
+                        "ROL2": [
+				"consulta",
+				"tramitacio",
+                                "crearExpedient"
+			],
+                        "ROL3": [
+				"consulta"
+			],
+}
+```
+NOTA: com els permisos d'aplicació són fixos no caldria una taula sinó simplement cada cop que calgui afegir un permís, afegir-ho al FORMIO de gestió d'aquests permisos amb els ROLS de la subfamilia.
+
 ### Catàleg Lots
 ### Catàleg search (cerca avançada)
 ### Catàleg searchsimple (cerca simple)
