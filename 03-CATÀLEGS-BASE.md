@@ -29,10 +29,13 @@ dins del DATA hem de posar el configFamili ja que si tenim un únic catàleg gen
 
 ### Catàleg Workflows (Menú Tramitació)
 
-Bàsicamwnr és un enllaç al logicApp
+A nivell de dades és bàsicament un enllaç al logicApp. Aquesta tasca però no 
 
-
-
+```json
+{
+ "data" : {"endpoint":"https://logic-tmf-dev-002.azurewebsites.net:443/api/CONF_WORKFL_000000…" }
+}
+```
 
 ### Catàleg Menú Informacional
 
