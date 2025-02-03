@@ -24,7 +24,7 @@ Ens centrarem en la part del objecte dins del DATA, les dades d'objecte fora del
 
 ```
 ## "objectData"
-Són les dades que tal qual es graben al crear-se la instancia d'objecte. Tot el que hi hagi dins de objectData es s'enviarà a l'arbre de dades tal qual estigui definit. Les principals dades que conformen objectData són:
+Són les dades que tal qual es guarden a la BBDD al crear-se la instancia d'objecte. Tot el que hi hagi dins de objectData s'enviarà a l'arbre de dades tal qual estigui definit. Les principals dades que conformen objectData són:
 
 ```json
 {
@@ -41,13 +41,14 @@ Són les dades que tal qual es graben al crear-se la instancia d'objecte. Tot el
 }
 ```
 ## "patternFunctionalId"
-És la definició de como se calcular el FunctionalID. pendiente definir la nomenclatura y esa tiene que basarse en datos que tenga el expediente en el momento de la creació o de su cálculo.
+És la definició de como es calcula el FunctionalID. Pendient definir la nomenclatura y esa tiene que basarse en datos que tenga el expediente en el momento de la creació o de su cálculo.
 
 Por ejemplo: "<Codi_Productor >_<AAAA>_EXP_<ID_específic (màxim de 30 caràcters alfanumèrics)>"
 
 
 ## "menuTramitacio" --> Workflow
 
+Aquest atribut és una Referencia a un workflow. Tot el que es pugui reutilitzar tindrà el seu propi catàleg i els workflows són elements que poden ser usats per múltiples subfamilies. Per exemple, existeix un workflow de convenis que usen totes les subfamilies dins de la Familia de convenis.
 Es proposa aquest objecte que apunta al objecte de catàleg que conté el workflow de LogicApps
 
 ```json
@@ -63,7 +64,7 @@ Es proposa aquest objecte que apunta al objecte de catàleg que conté el workfl
 
 ## "menuInformacional"
 
-A nivell d'objecte el menú informacional serà una referencia als objectes de catàleg de tipus Menú.
+A nivell d'objecte el menú informacional serà una referencia als objectes de catàleg de tipus Menú de pantalles o formularis. Al igual que l'anterior podem tenir múltiples subfamilies que usin el mateix menú de pantalles i per tant el fem reutilitzable.
 
 ```json
 
