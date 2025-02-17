@@ -7,8 +7,12 @@ Ens centrarem en la part del objecte dins del DATA, les dades d'objecte fora del
 ```json
 {
 "data:"
-  {
+{
+  "configSubfamily" : 
+
+   {
    "objectData" : {},
+   "titol" : "",
    "patternFunctionalId": "",
    "menuTramitacio" : {},
    "menuInformacional" : {},
