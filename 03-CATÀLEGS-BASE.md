@@ -168,7 +168,12 @@ Si no es fa com catàleg s'incorporaria com una llista dins del objecte subfamil
 "data" : {
 
        "ambits":[{"key": "codiDescriptiu",
-                  "label": "descripció"}]
+                  "value": "descripció",
+                  "validityStartDate" : 1900-12-31T00:00:00.000+00:00,
+                  "validityEndDateDate" : 2100-12-31T00:00:00.000+00:00,
+                  "status" : "active/inactive"
+
+ }]
 
 }
 ```
@@ -179,13 +184,13 @@ Per exemple:
 "data" : {
 
        "ambits":[{"key": "tarragona",
-                  "label": "Tarragona"},
+                  "value": "Tarragona"}...,
                   {"key": "lleida",
-                  "label": "Lleida"},
+                  "value": "Lleida"}...,
                   {"key": "barcelona",
-                  "label": "Barcelona"},
+                  "value": "Barcelona"}...,
                   {"key": "girona",
-                  "label": "Girona"}]
+                  "value": "Girona"}...]
 
 }
 ```
