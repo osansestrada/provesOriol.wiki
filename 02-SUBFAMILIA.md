@@ -7,9 +7,8 @@ Ens centrarem en la part del objecte dins del DATA, les dades d'objecte fora del
 ```json
 {
 "data:"
-{
-  "configSubfamily" : 
-
+  {
+   "configSubfamily" : 
    {
    "objectData" : {},
    "titol" : "és el títol que apareix en l'aplicació en cas de que el usuari que es connecta només veu aquesta subfamilia",
@@ -22,9 +21,10 @@ Ens centrarem en la part del objecte dins del DATA, les dades d'objecte fora del
    "customitzacions": {},
    "search": {},
    "searchSimple": {},
-   "commonData" {}
+   "commonData": {},
+   "gestioDocumental": {}
   }
-}
+ }
 }
 ```
 ## "objectData"
@@ -449,6 +449,28 @@ A nivell de dades actualment s'estan guardant aquí dins del configuration :
 
 ```
 
+## Gestió documental
+Conjunt d'atributs que aplica només en el cas dels objectes de tipus expedient.
+
+```json
+{
+ "gestioDocumental": {
+        "producerId": "PRE",
+        "producerName": "Departament de la Presidència",
+        "agencyId": "6",
+        "agencyName": "Nom de l'organ",
+        "classificationCode": null
+    }
+}
+     
+     
+
+
+
+ }
+}
+
+```
 ## Exemple de JSON
 
 Aquí tens un exemple de JSON estructurat per saber com funciona aquesta part:
