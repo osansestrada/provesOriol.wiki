@@ -459,7 +459,7 @@ Conjunt d'atributs que aplica només en el cas dels objectes de tipus expedient.
         "producerName": "Departament de la Presidència",
         "agencyId": "6",
         "agencyName": "Nom de l'organ",
-        "classificationCode": null
+        "classificationCode": "Codi de la serie documental"
     }
 }
      
