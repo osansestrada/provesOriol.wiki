@@ -25,7 +25,7 @@ Ens centrarem en la part del objecte dins del DATA, les dades d'objecte fora del
    "commonData" {}
   }
 }
-
+}
 ```
 ## "objectData"
 Són les dades que tal qual es guarden a la BBDD al crear-se la instancia d'objecte. Tot el que hi hagi dins de objectData s'enviarà a l'arbre de dades tal qual estigui definit. Les principals dades que conformen objectData són:
