@@ -164,6 +164,10 @@ Actualment views és així. Actualment és una llista de vistes que entenem que 
 El catàleg d'àmbits ens serveix per definir una agrupació d'àmbits que usarà una o varies subfamilies. Treballarem amb agrupacions territorials comuns així com agrupacions. IMPORTANT: al ser una llista de codis i la seva descripció, caldria valorar si val la pena un catàleg ja que solen ser àmbits força específics i per exemple en el TG no té sentit que sigui comú per la familia.
 
 Si no es fa com catàleg s'incorporaria com una llista dins del objecte subfamilia. De totes maneres, l'objecte tindrà aquesta definició:
+![image](https://github.com/user-attachments/assets/af3f36d1-1817-42b4-8f3b-72f8426ba0ef)
+
+
+
 ```json
 "data" : {
 
