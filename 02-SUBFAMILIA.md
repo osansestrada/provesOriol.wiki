@@ -76,8 +76,8 @@ poso la versió 1.0 ja que crec que aquest element no caldria que tingui version
 ```json
 {
  "family": "CONF",
- "subfamily": "WORKF",
- "configID": "CONF_WORKFL_00024",
+ "subfamily": "ROLEWF",
+ "configID": "CONF_ROLEWF_00001",
  "Vmajor": 1,
  "Vminor": "0"
 }
