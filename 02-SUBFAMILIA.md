@@ -14,6 +14,7 @@ Ens centrarem en la part del objecte dins del DATA, les dades d'objecte fora del
    "titol" : "és el títol que apareix en l'aplicació en cas de que el usuari que es connecta només veu aquesta subfamilia",
    "patternFunctionalId": "",
    "menuTramitacio" : {},
+   "rolsProcediment" : {},
    "menuInformacional" : {},
    "menuVistes": {},
    "menuAddicionals" : {},
@@ -62,6 +63,23 @@ Es proposa aquest objecte que apunta al objecte de catàleg que conté el workfl
  "configID": "CONF_WORKFL_00024",
  "Vmajor": 5,
  "Vminor": "X"
+}
+
+```
+## "rolsProcediment"
+
+És una referencia a l'agrupació de rols de procediment que usa l'aplicació.
+Bàsicament podrà usar una agrupació que sigui la de la Familia o un dels Base de la Familia o bé es creïn el seu propi perquè sigui una subfamilia que té la seva pròpia seguretat a nivell de tasques.
+
+poso la versió 1.0 ja que crec que aquest element no caldria que tingui versionat i que el puguin modificar més lleugerament ja que no té tan impacte ja que el sistema tirarà sempre del que en el seu moment s'hagués creat.
+
+```json
+{
+ "family": "CONF",
+ "subfamily": "WORKF",
+ "configID": "CONF_WORKFL_00024",
+ "Vmajor": 1,
+ "Vminor": "0"
 }
 
 ```
