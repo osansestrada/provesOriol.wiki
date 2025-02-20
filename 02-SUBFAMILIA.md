@@ -12,6 +12,8 @@ Ens centrarem en la part del objecte dins del DATA, les dades d'objecte fora del
    {
    "objectData" : {},
    "titol" : "és el títol que apareix en l'aplicació en cas de que el usuari que es connecta només veu aquesta subfamilia",
+   "publicacio" : {"test" : true,
+                   "pro" : true},
    "patternFunctionalId": "",
    "menuTramitacio" : {},
    "rolsProcediment" : {},
