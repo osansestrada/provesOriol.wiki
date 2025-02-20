@@ -61,8 +61,8 @@ Es proposa aquest objecte que apunta al objecte de catàleg que conté el workfl
  "family": "CONF",
  "subfamily": "WORKF",
  "configID": "CONF_WORKFL_00024",
- "Vmajor": 5,
- "Vminor": "X"
+ "vMajor": 5,
+ "VMinor": "X"
 }
 
 ```
@@ -78,8 +78,8 @@ poso la versió 1.0 ja que crec que aquest element no caldria que tingui version
  "family": "CONF",
  "subfamily": "ROLEWF",
  "configID": "CONF_ROLEWF_00001",
- "Vmajor": 1,
- "Vminor": "0"
+ "vMajor": 5,
+ "VMinor": "X"
 }
 
 ```
@@ -94,8 +94,8 @@ A nivell d'objecte el menú informacional serà una referencia als objectes de c
  "family": "CONF",
  "subfamily": "INFORM",
  "configID": "CONF_INFORM_00024",
- "Vmajor": 5,
- "Vminor": "X"
+ "vMajor": 5,
+ "VMinor": "X"
 }
 
 ```
@@ -109,8 +109,8 @@ Defineix l'objecte vistes, normalment la família hauria de tenir definir un obj
  "family": "CONF",
  "subfamily": "SECPOL",
  "configID": "CONF_SECPOL_CODFAM",
- "Vmajor": 5,
- "Vminor": "X"
+ "vMajor": 5,
+ "VMinor": "X"
 }
 
 ```
@@ -124,8 +124,8 @@ Objecto pendiente de definir....proposo una referencia a un menú de tasques o f
  "family": "CONF",
  "subfamily": "ADICION",
  "configID": "CONF_ADICION_xxxxx",
- "Vmajor": 5,
- "Vminor": "X"
+ "vMajor": 5,
+ "VMinor": "X"
 }
 
 ```
@@ -140,8 +140,8 @@ Objecto pendiente de definir. Idealment és una Referencia a una securityPolicy 
  "family": "CONF",
  "subfamily": "SECOBJ",
  "configID": "CONF_SECOBJ_XXXXXX",
- "Vmajor": 5,
- "Vminor": "X"
+ "vMajor": 5,
+ "VMinor": "X"
 }
 
 ```
