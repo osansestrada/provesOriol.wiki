@@ -86,6 +86,20 @@ poso la versió 1.0 ja que crec que aquest element no caldria que tingui version
 
 ```
 
+## "agrupacioAmbits"
+
+És una referencia a l'agrupació d'àmbits de la subfamilia
+
+```json
+{
+ "family": "CONF",
+ "subfamily": "AMBITS",
+ "configID": "CONF_AMBITS_XXXXXX",
+ "vMajor": 5,
+ "VMinor": "X"
+}
+
+```
 ## "menuInformacional"
 
 A nivell d'objecte el menú informacional serà una referencia als objectes de catàleg de tipus Menú de pantalles o formularis. Al igual que l'anterior podem tenir múltiples subfamilies que usin el mateix menú de pantalles i per tant el fem reutilitzable.
