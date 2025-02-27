@@ -171,12 +171,11 @@ Si no es fa com catàleg s'incorporaria com una llista dins del objecte subfamil
 ```json
 "data" : {
 
-       "agrupacioAmbits":[{"key": "codiDescriptiu",
-                  "value": "descripció",
-                  "validityStartDate" : 1900-12-31T00:00:00.000+00:00,
-                  "validityEndDateDate" : 2100-12-31T00:00:00.000+00:00
-
- }]
+      [{"key": "codiDescriptiu",
+        "value": "descripció",
+        "validityStartDate" : 1900-12-31T00:00:00.000+00:00,
+        "validityEndDateDate" : 2100-12-31T00:00:00.000+00:00
+}]
 
 }
 ```
@@ -184,16 +183,16 @@ Si no es fa com catàleg s'incorporaria com una llista dins del objecte subfamil
 Per exemple: 
 
 ```json
-"data" : {
+"data" :
 
-       "agrupacioAmbits":[{"key": "tarragona",
-                  "value": "Tarragona",
-                  "validityStartDate" : 1900-12-31T00:00:00.000+00:00,
-                  "validityEndDateDate" : 2100-12-31T00:00:00.000+00:00}...,
-                  {"key": "lleida",
-                  "value": "Lleida",
-                  "validityStartDate" : 1900-12-31T00:00:00.000+00:00,
-                  "validityEndDateDate" : 2100-12-31T00:00:00.000+00:00}...,
+       [{"key": "tarragona",
+         "value": "Tarragona",
+         "validityStartDate" : 1900-12-31T00:00:00.000+00:00,
+         "validityEndDateDate" : 2100-12-31T00:00:00.000+00:00}...,
+         {"key": "lleida",
+          "value": "Lleida",
+          "validityStartDate" : 1900-12-31T00:00:00.000+00:00,
+          "validityEndDateDate" : 2100-12-31T00:00:00.000+00:00}...,
 
 }
 ```
@@ -203,12 +202,17 @@ Per exemple:
 El catàleg de l'agrupació dels ROLS ens serveix per definir els ROLS que usarà una o varies subfamilies. El fet que varies subfamilies puguin treballar amb la mateixa agrupació de ROLS ens permetrà centralitzar la gestió de permisos per exemple per families molt centralitzades com pot ser TG o Convenia..
 
 ```json
-"data" : {
-
-       "agrupacioRols":[{"key": "codiDescriptiu",
-                  "label": "descripció"}]
-
-}
+"data" : 
+        [
+         {"key": "instructor",
+         "value": "Instructor",
+         "validityStartDate" : 1900-12-31T00:00:00.000+00:00,
+         "validityEndDateDate" : 2100-12-31T00:00:00.000+00:00},
+         {"key": "consulta",
+          "value": "Consulta",
+          "validityStartDate" : 1900-12-31T00:00:00.000+00:00,
+          "validityEndDateDate" : 2100-12-31T00:00:00.000+00:00}
+      ]
 ```
 ### Catàleg Policy seguretat d'Objecte
 (permisos d'aplicació lligats al objecte)(CONF_SECOBJ_XXXXXX)
