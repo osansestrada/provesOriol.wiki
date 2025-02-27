@@ -171,11 +171,10 @@ Si no es fa com catàleg s'incorporaria com una llista dins del objecte subfamil
 ```json
 "data" : {
 
-       "ambits":[{"key": "codiDescriptiu",
+       "agrupacioAmbits":[{"key": "codiDescriptiu",
                   "value": "descripció",
                   "validityStartDate" : 1900-12-31T00:00:00.000+00:00,
-                  "validityEndDateDate" : 2100-12-31T00:00:00.000+00:00,
-                  "status" : "active/inactive"
+                  "validityEndDateDate" : 2100-12-31T00:00:00.000+00:00
 
  }]
 
@@ -187,14 +186,14 @@ Per exemple:
 ```json
 "data" : {
 
-       "ambits":[{"key": "tarragona",
-                  "value": "Tarragona"}...,
+       "agrupacioAmbits":[{"key": "tarragona",
+                  "value": "Tarragona",
+                  "validityStartDate" : 1900-12-31T00:00:00.000+00:00,
+                  "validityEndDateDate" : 2100-12-31T00:00:00.000+00:00}...,
                   {"key": "lleida",
-                  "value": "Lleida"}...,
-                  {"key": "barcelona",
-                  "value": "Barcelona"}...,
-                  {"key": "girona",
-                  "value": "Girona"}...]
+                  "value": "Lleida",
+                  "validityStartDate" : 1900-12-31T00:00:00.000+00:00,
+                  "validityEndDateDate" : 2100-12-31T00:00:00.000+00:00}...,
 
 }
 ```
