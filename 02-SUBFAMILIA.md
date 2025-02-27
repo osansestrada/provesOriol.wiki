@@ -324,8 +324,37 @@ Actualment el comtingut d'una security policy en el multifamilia té aquesta pin
 ```
 
 ## "customitzacions" : {}
-Objecto pendiente de definir
+Proposta, les customitzacions podrien no ser un catàleg sinó que directament està lligades a la subfamilia ja que veiem difícil tenir un catàleg de customitzacions base aprofitable per N famílies.
 
+TaskPolicie i config són opcionals ja que li deixem customitzar la seguretat o customitzar la 
+
+
+```json
+{
+  [
+   "taskName" : "name únic de la tasca en el flux sobre el que s'aplica la customització"
+   "newLabel" "Informat en cas de que es vulgui posar un nou label a la tasca"
+   "auto" : "AUTO/MANUAL - informat si es vol modificar l'automatisme",
+   "revisar si hi ha més atributs susceptibles de customitzar":"",
+  
+   "customTaskPoliciee" : {
+                         "family": "CONF", --> fix
+                         "subfamily": "SECTSK", --> fix
+                         "configID": "CONF_SECTSK_XXXXXX",
+                         "vMajor": 5,
+                         "VMinor": "X"
+                    },
+
+  "customConfig" : {
+                         "family": "CONF", --> fix
+                         "subfamily": "FORMSS, o carpeta, o el que sigui l'activitat a configurar", 
+                         "configID": "CONF_?????_XXXXXX",
+                         "vMajor": 5,
+                         "VMinor": "X"
+                    },
+   
+  ]
+}
 
 ## search
 
