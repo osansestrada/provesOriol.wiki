@@ -355,7 +355,7 @@ TaskPolicie i config són opcionals ja que li deixem customitzar la seguretat o 
    
   ]
 }
-
+```
 ## search
 
 És la definició dels camps cercables des de la cerca avançada. La cerca avançada permet definir agrupacions d'atributs (forms) a cercar des de la cerca avançada sobre les que es generaran els índexs per fer la cerca més eficient.
