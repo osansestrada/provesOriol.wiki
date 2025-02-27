@@ -163,7 +163,7 @@ Objecto pendiente de definir. Idealment és una Referencia a una securityPolicy 
 
 ```
 
-Actualment el comtingut d'una security policy en el multifamilia té aquesta pinta on per CADA ROL es defineixen els permisos d'aplicacions i d'expedient associats. Els permisos d'aplicació i d'expedient són fixos, una llista fixa de permisos que només Plataforma pot anar afegint. Podria ser simplement una taula de referencia de Permisos d'aplicació que mantingui Plataforma.
+Actualment el contingut d'una security policy en el multifamilia té aquesta pinta on per CADA ROL es defineixen els permisos d'aplicacions i d'expedient associats. Els permisos d'aplicació i d'expedient són fixos, una llista fixa de permisos que només Plataforma pot anar afegint. Podria ser simplement una taula de referencia de Permisos d'aplicació que mantingui Plataforma.
 
 ```json
 	
@@ -324,9 +324,11 @@ Actualment el comtingut d'una security policy en el multifamilia té aquesta pin
 ```
 
 ## "customitzacions" : {}
-Proposta, les customitzacions podrien no ser un catàleg sinó que directament està lligades a la subfamilia ja que veiem difícil tenir un catàleg de customitzacions base aprofitable per N famílies.
+Aquestes són les customitzacions lligades a Workflow. Es podrà identificar la TASCA sobre la que es farà la customització podent modificar la CONFIGURACIÓ o la seguretat lligada a aquella tasca concreta. Idealment no hi hauria d'haver moltes customitzacions i caldria que si es detecten moltes customitzacions el millor seria fer una còpia del flux i gestionar-ne un fluxe nou. 
 
-TaskPolicie i config són opcionals ja que li deixem customitzar la seguretat o customitzar la 
+Proposta, les customitzacions no són un catàleg sinó que directament estan lligades a la subfamilia ja que veiem difícil tenir un catàleg de customitzacions base aprofitable per N subfamilies ja que si customitzes és que vols alguna cosa específica per la teva subfamilia.
+
+En la pantalla, la majoria de camps excepte el taskName són opcionals. Caldrà veure si validem el taskName o és un string que l'hauran de posar bé i provar que funcioni. 
 
 
 ```json
