@@ -26,7 +26,13 @@ Ens centrarem en la part del objecte dins del DATA, les dades d'objecte fora del
    "search": {},
    "searchSimple": {},
    "commonData": {},
-   "gestioDocumental": {}
+   "configExpedients": {
+       "gestioDocumental": {},
+       "notificacions" : {},
+       "carpetes" : {},
+       "formularis" : {}
+
+    }
   }
  }
 }
@@ -523,7 +529,7 @@ A nivell de dades actualment s'estan guardant aquí dins del configuration :
 
 ```
 
-## Gestió documental
+## Gestió documental (dins de config
 Conjunt d'atributs que aplica només en el cas dels objectes de tipus expedient.
 Tenim tres taules de referencia, la de productors, la de òrgans i la dels codis de classificació.
 Codi Productor: https://[analisi.transparenciacatalunya.cat/resource/abb9-zcju.json](https://analisi.transparenciacatalunya.cat/resource/abb9-zcju.json)
@@ -532,12 +538,16 @@ Codi organ (agencyID): ??
 
 ```json
 {
- "gestioDocumental": {
+ "configExpedients":
+    
+    "gestioDocumental": {
+
         "producerId": "PRE",
         "agencyId": "6",
         "classificationCode": "Codi de la serie documental",
         "numDiesArxivat": 30 
     }
+  }
 }
 
 ```
