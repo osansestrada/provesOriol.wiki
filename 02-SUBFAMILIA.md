@@ -26,12 +26,12 @@ Ens centrarem en la part del objecte dins del DATA, les dades d'objecte fora del
    "search": {},
    "searchSimple": {},
    "commonData": {},
-   "configExpedients": {
-       "gestioDocumental": {},
-       "notificacions" : {},
-       "carpetes" : {},
-       "formularis" : {}
-
+   "gestioDocumental": {},
+   "notificacions" : {},
+   "carpetes" : {},
+   "formularis" : {},
+   "ingressos" : {},
+   "despesa" : {},
     }
   }
  }
@@ -537,16 +537,13 @@ Codi Productor: https://[analisi.transparenciacatalunya.cat/resource/abb9-zcju.j
 Codi organ (agencyID): ??
 
 ```json
-{
- "configExpedients":
-    
+{   
     "gestioDocumental": {
 
         "producerId": "PRE",
         "agencyId": "6",
         "classificationCode": "Codi de la serie documental",
         "numDiesArxivat": 30 
-    }
   }
 }
 
