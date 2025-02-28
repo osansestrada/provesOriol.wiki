@@ -161,7 +161,7 @@ Actualment views és així. Actualment és una llista de vistes que entenem que 
 
 ### Catàleg Agrupació àmbits
 
-El catàleg d'àmbits ens serveix per definir una agrupació d'àmbits que usarà una o varies subfamilies. Treballarem amb agrupacions territorials comuns així com agrupacions. 
+El catàleg d'àmbits ens serveix per definir una agrupació d'àmbits que usarà una o varies subfamilies. Treballarem amb agrupacions territorials comuns (Barcelona, lleida, tarragona, girona) així com agrupacions sectorials (oficines SOC, comissaries....). > 
 IMPORTANT: el DATA definit és el mateix que usarem per definir les dades de referencia i així tenim una pantalla que reutilitzarem en diferents contextos.
 
 FORMio ens imposa que per sota el DATA hi hem d'indicar un nom d'entitat. Com ens pot convenir que sigui comú a la resta d'entitats que usen l'estructura li direm "taulaValors"
