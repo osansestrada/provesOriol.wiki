@@ -221,23 +221,123 @@ Indicar que els àmbits s'usen a Seguretat i en d'altres punts de l'aplicació, 
 
 
 
-### Catàleg agrupació rols
+### Catàleg agrupació rols de procediment
 
-El catàleg de l'agrupació dels ROLS ens serveix per definir els ROLS que usarà una o varies subfamilies. El fet que varies subfamilies puguin treballar amb la mateixa agrupació de ROLS ens permetrà centralitzar la gestió de permisos per exemple per families molt centralitzades com pot ser TG o Convenia..
+El catàleg de l'agrupació dels ROLS de procediment ens serveix per definir els ROLS de procediment que usarà una o varies subfamilies. El fet que varies subfamilies puguin treballar amb la mateixa agrupació de ROLS ens permetrà centralitzar la gestió de permisos per exemple per families molt centralitzades com pot ser TG o Convenia.
+
+IMPORTANT: el DATA definit és el mateix que usarem per definir les dades de referencia bàsiques i així tenim una pantalla que reutilitzarem en diferents contextos.
 
 ```json
-"data" : 
+
+"data" : { 
+
+      "taulaValors" :
+
         [
-         {"key": "instructor",
-         "value": "Instructor",
+         {"key": "tramitador",
+         "value": "Tramitador",
          "validityStartDate" : 1900-12-31T00:00:00.000+00:00,
-         "validityEndDateDate" : 2100-12-31T00:00:00.000+00:00},
-         {"key": "consulta",
-          "value": "Consulta",
-          "validityStartDate" : 1900-12-31T00:00:00.000+00:00,
-          "validityEndDateDate" : 2100-12-31T00:00:00.000+00:00}
-      ]
+         "validityEndDate" : 2100-12-31T00:00:00.000+00:00
+         }
+        ]
+}
 ```
+**Punts en els que caldrà modificar codi**
+Indicar que els rols s'usen a Seguretat i en d'altres punts de l'aplicació, aquests punts caldrà que vagin a buscar els àmbits associats a l'agrupació.
+
+Hi ha una part dels rols d'aquesta llista que els traurem dels rols de procediment. L'altra part, els que comencen per REX són ROLS que hem creat per tothom i que no usem a nivell de procediment sinó dins dels expedients per accions com: "permís per assignar àmbits o usuaris", permís per passar a AUTO o Manual, permís per gestió massiva, etc
+
+![image](https://github.com/user-attachments/assets/0ea93550-ba4b-4baa-8701-4591e1a199f2)
+
+### Taula de Referencia simple
+
+La taula de referencia simple és una taula que guarda l'estructura key/value
+
+```json
+
+"data" : { 
+
+      "taulaValors" :
+
+        [
+         {"key": "dada1",
+         "value": "Label dada 1",
+         "validityStartDate" : 1900-12-31T00:00:00.000+00:00,
+         "validityEndDate" : 2100-12-31T00:00:00.000+00:00
+         }
+        ]
+}
+```
+
+### Taula de Referencia json
+
+La taula de referencia json és una taula que guarda l'estructura key/value on value és un JSON amb dades
+Parlar amb desenvolupament per si cal o no saber si és o no JSON un json
+
+```json
+
+"data" : { 
+
+      "taulaValors" :
+
+        [
+         {"key": "dada1",
+         "value": {"dada" : "valor",
+                   "l'estructura no la definim sinó que vindrà precarregada"},
+         "validityStartDate" : 1900-12-31T00:00:00.000+00:00,
+         "validityEndDate" : 2100-12-31T00:00:00.000+00:00
+         }
+        ]
+}
+```
+
+### Taula de Referencia anidada (json o básica)
+
+La taula de referencia anidada és una estructura key/Value però amb filtres. Serveix per casos com per exemple la llista de municipis es poden filtrar per provincies, comarques, etc.
+
+Proposo una estructura amb fins a 10 nivells d'anidament. 
+
+```json
+
+"data" : { 
+
+      "taulaValorsFiltre" :
+
+        [
+         {"key": "dada1",
+         "value": {"dada" : "valor",
+                   "l'estructura no la definim sinó que vindrà precarregada"},
+         "filter": "s'informa ",
+         "
+         "validityStartDate" : 1900-12-31T00:00:00.000+00:00,
+         "validityEndDate" : 2100-12-31T00:00:00.000+00:00
+         }
+        ]
+}
+```
+
+### Permisos
+
+Permisos serà una taula de referencia anidada
+N'hi
+
+```json
+
+"data" : { 
+
+      "taulaValors" :
+
+        [
+         {"key": "consulta",
+         "value": "Consulta",
+         "validityStartDate" : 1900-12-31T00:00:00.000+00:00,
+         "validityEndDate" : 2100-12-31T00:00:00.000+00:00
+         }
+        ]
+}
+```
+
+
 ### Catàleg Policy seguretat d'Objecte
 (permisos d'aplicació lligats al objecte)(CONF_SECOBJ_XXXXXX)
 
@@ -245,7 +345,9 @@ El catàleg de policies de seguretat permet associar ROLS a permisos d'aplicaci�
 
 ![image](https://github.com/user-attachments/assets/05c24374-bb4c-45cf-9c24-cb1ccc33c2dd)
 
-El data del objecte security policies conté una llista de rols i els seus permisos així com els permisos i els seus rols (es farà amb script a formIO)
+El data del objecte security policies conté una llista de rols i els seus permisos així com els permisos i els seus rols (es farà amb script a formIO).
+
+Els ROLS que estan aquí definits són les keys dels rols de procediment i per tant la pantalla que gestioni això primer s'haurà de preguntar quina és l'agrupació de ROLS a usar per crear aquest permís.
 
 ```json
 data: {
