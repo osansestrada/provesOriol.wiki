@@ -161,41 +161,65 @@ Actualment views és així. Actualment és una llista de vistes que entenem que 
 
 ### Catàleg Agrupació àmbits
 
-El catàleg d'àmbits ens serveix per definir una agrupació d'àmbits que usarà una o varies subfamilies. Treballarem amb agrupacions territorials comuns així com agrupacions. IMPORTANT: al ser una llista de codis i la seva descripció, caldria valorar si val la pena un catàleg ja que solen ser àmbits força específics i per exemple en el TG no té sentit que sigui comú per la familia.
+El catàleg d'àmbits ens serveix per definir una agrupació d'àmbits que usarà una o varies subfamilies. Treballarem amb agrupacions territorials comuns així com agrupacions. 
+IMPORTANT: el DATA definit és el mateix que usarem per definir les dades de referencia i així tenim una pantalla que reutilitzarem en diferents contextos.
 
-Si no es fa com catàleg s'incorporaria com una llista dins del objecte subfamilia. De totes maneres, l'objecte tindrà aquesta definició:
-![image](https://github.com/user-attachments/assets/af3f36d1-1817-42b4-8f3b-72f8426ba0ef)
+FORMio ens imposa que per sota el DATA hi hem d'indicar un nom d'entitat. Com ens pot convenir que sigui comú a la resta d'entitats que usen l'estructura li direm "taulaValors"
 
+La "validityStartDate" i la validityEndDate ens indiquen si l'àmbit està actiu o inactiu. El comportament a nivell de codi hauria de ser:
 
+Pel cas de les pantalles en que escollim un valor, hauríem de poder escollir només aquells àmbits actius a dia d'avui mentre que en les cerques hauríem de poder cercar per qualsevol àmbit però visualment hauríem de saber que aquell àmbit està ja inactiu. Al igual que amb les dades que tinguin aquest àmbit escollit ens caldrà saber si es troba o no actiu visualment. Això aplicarà a totes les dades que usin aquesta estructura de dades. 
 
 ```json
-"data" : {
+"data" : { 
 
-      [{"key": "codiDescriptiu",
-        "value": "descripció",
-        "validityStartDate" : 1900-12-31T00:00:00.000+00:00,
-        "validityEndDateDate" : 2100-12-31T00:00:00.000+00:00
-}]
+      "taulaValors" :
 
+        [
+         {"key": "codiDescriptiu",
+         "value": "descripció",
+         "validityStartDate" : 1900-12-31T00:00:00.000+00:00,
+         "validityEndDate" : 2100-12-31T00:00:00.000+00:00
+         }
+        ]
 }
 ```
 
 Per exemple: 
 
 ```json
+
 "data" :
 
-       [{"key": "tarragona",
+      "taulaValors" :
+
+          [{"key": "tarragona",
          "value": "Tarragona",
          "validityStartDate" : 1900-12-31T00:00:00.000+00:00,
-         "validityEndDateDate" : 2100-12-31T00:00:00.000+00:00}...,
+         "validityEndDateDate" : 2100-12-31T00:00:00.000+00:00},
          {"key": "lleida",
           "value": "Lleida",
           "validityStartDate" : 1900-12-31T00:00:00.000+00:00,
-          "validityEndDateDate" : 2100-12-31T00:00:00.000+00:00}...,
+          "validityEndDateDate" : 2100-12-31T00:00:00.000+00:00}
 
 }
 ```
+
+**Punts en els que caldrà modificar codi**
+Indicar que els àmbits s'usen a Seguretat i en d'altres punts de l'aplicació, aquests punts caldrà que vagin a buscar els àmbits associats a l'agrupació.
+
+* A la gestió d'usuaris i grups s'usa els àmbits un cop escollida la subfamilia:
+
+![image](https://github.com/user-attachments/assets/b2dafabf-81f6-4388-bdf0-07f4dc63d1db)
+
+![image](https://github.com/user-attachments/assets/0902fd96-eb44-46ed-9897-b708aa9b2025)
+
+
+* Accés a canviar àmbits dins d'un expedient:
+![image](https://github.com/user-attachments/assets/7abde577-60c6-446b-831d-e6d2337cbf8d)
+
+
+
 
 ### Catàleg agrupació rols
 
