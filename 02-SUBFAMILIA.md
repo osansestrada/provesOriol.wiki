@@ -28,10 +28,10 @@ Ens centrarem en la part del objecte dins del DATA, les dades d'objecte fora del
    "commonData": {},
    "gestioDocumental": {},
    "notificacions" : {},
-   "carpetes" : {},
-   "formularis" : {},
+   "carpetaCiutadana" : {},
+   "formularisCiutada" : {},
    "ingressos" : {},
-   "despesa" : {},
+   "despesa" : {}
     }
   }
  }
