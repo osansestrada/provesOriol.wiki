@@ -29,13 +29,18 @@ dins del DATA hem de posar el configFamili ja que si tenim un únic catàleg gen
 
 ### Catàleg Workflows (Menú Tramitació)
 
-A nivell de dades és bàsicament un enllaç al logicApp. Aquesta tasca però no és de formIO ja que automàticament en la creació d'un catàleg de Workflows hi ha una tasca que crearà el workflow nou i generarà el endpoint automàticament.
+A nivell de dades és bàsicament un enllaç al logicApp. Aquesta tasca però no és de formIO ja que automàticament en la creació d'un catàleg de Workflows hi ha una tasca que crearà el workflow nou i generarà el endpoint automàticament i un cop acabat de disenyar i publicat guardarà el JSON de configuració a logicApp del flux.
 
 ```json
 {
- "data" : {"endpoint":"https://logic-tmf-dev-002.azurewebsites.net:443/api/CONF_WORKFL_000000…" }
+ "data" : {
+            "endpoint":"https://logic-tmf-dev-002.azurewebsites.net:443/api/CONF_WORKFL_000000…",
+            "logiAppFlux" : "esquema json del flux de la logicAPP"
+          }
 }
 ```
+
+
 
 ### Catàleg Menú Informacional
 
