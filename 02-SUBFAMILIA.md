@@ -32,7 +32,7 @@ Ens centrarem en la part del objecte dins del DATA, les dades d'objecte fora del
 }
 ```
 ## "objectData"
-Són les dades que tal qual es guarden a la BBDD al crear-se la instancia d'objecte. Tot el que hi hagi dins de objectData s'enviarà a l'arbre de dades tal qual estigui definit. Les principals dades que conformen objectData són:
+Són les dades que tal qual es guarden a la BBDD al crear-se la instancia d'objecte. Tot el que hi hagi dins de objectData s'enviarà a l'arbre de dades tal qual estigui definit. Les principals dades que conformen objectData són aquestes però podem afegir les que vulguem per exemple he posat un exemple d'afegir unes dades del DATA:
 
 ```json
 {
@@ -44,7 +44,8 @@ Són les dades que tal qual es guarden a la BBDD al crear-se la instancia d'obje
  
    "tags" : [""],   "opcional, Tags inicials amb que es vulgui inicialitzar l'objecte en la seva creació"
    "state": "",    "Estat tècnic que només serveix per saber si la instancia està operativa o arxivada i per tant no cercable [enProces/actiu/arxivat]"
-   "status": "",   "opcional -> Estat Funcional cercable que dependrà del workflow i per tant depenent de cada Familia"
+   "status": "",   "opcional -> Estat Funcional cercable que dependrà del workflow i per tant depenent de cada Familia",
+   "data": {"dato1":"value1", "dato2":"value2"}
 
 }
 ```
