@@ -126,7 +126,7 @@ Una idea seria que tinguessim agrupacions d'activitats de gestió de dades dins 
 
 ### Catàleg Menú Activitats addicionals
 
-IMPORTANT: cal saber si es definiran 
+Pendent definir.
 
 ### Catàleg Vistes
 Les extensions poden definir de les accions/operacions que s'han fet sobre un objecte (expedient/registre/configuració) per donar la visió de totes les opracions per exemple de totes les notificacions enviades per un expedient, o la vista de tots els pagaments dins un expedient.
@@ -272,7 +272,7 @@ La taula de referencia simple és una taula que guarda l'estructura key/value
 ### Taula de Referencia json
 
 La taula de referencia json és una taula que guarda l'estructura key/value on value és un JSON amb dades
-Parlar amb desenvolupament per si cal o no saber si és o no JSON un json
+Parlar amb desenvolupament per si cal o no saber si és o no un JSON el VALUE.
 
 ```json
 
