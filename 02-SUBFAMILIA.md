@@ -53,6 +53,13 @@ Són les dades que tal qual es guarden a la BBDD al crear-se la instancia d'obje
 
 Por ejemplo: "<Codi_Productor >_<AAAA>_EXP_<ID_específic (màxim de 30 caràcters alfanumèrics)>"
 
+Cal proporcionar una semàntica per poder fer configurar codis. Es a dir:
+
+•	que entre {} pugui incloure una dada del objecte que estigui creant per exemple el codi productor, o la familia, o la subfamília. Per tant entre {} si poso una dada del JSON de dades de l’objecte o de la configuració de la subfamilia. Caldria definir d'on puc treure la info, d'un lloc o de l'altre o dels dos llocs.
+•	que SEQ10 signifiqui seqüencial de 10 xifres, SEQ8 de vuit xifres....
+•	que [] signifiqui info de DATES per exemple [ANY], [DIA], [MES]
+•	que [HASH10] signifiqui un número aleatori de 10dígits per exemple.
+
 
 ## "menuTramitacio" --> Workflow
 
