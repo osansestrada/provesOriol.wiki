@@ -69,15 +69,15 @@ Semàntica pel càlcul del functionalID:
 Exemples actuals:
 
 * Exemple Sancions: EMT_2025_EXP_SANC_PCOMER000020
- Dato en  JSON:
-{{codiproductor/departament, no sé com es diu}_ANY_{family(seria el EXP_SANC}{subfamily}SEQ
+
+  {{codiproductor/departament, no sé com es diu}_ANY_{family(seria el EXP_SANC}{subfamily}SEQ
 
 
 * Convenia té 2 tipus:
 
-1. 1.	El principal {productor}_[ANY]_CONV_{SEQ10}
+1. El principal {productor}_[ANY]_CONV_{SEQ10}
 
-2.	Addendes sobre el principal: {FUNCTIONALID_DEL_CONVENI_PRINCIPAL}_{TIPUS_ADENDA}_{SEQ}
+2. Addendes sobre el principal: {FUNCTIONALID_DEL_CONVENI_PRINCIPAL}_{TIPUS_ADENDA}_{SEQ}
 
 * Nosaltres a CONFIG tenim de moment aquests dos:
 
