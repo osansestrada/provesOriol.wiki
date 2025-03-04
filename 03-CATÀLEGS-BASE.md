@@ -309,11 +309,15 @@ Proposo una estructura amb fins a 10 nivells d'anidament.
       "taulaValorsFiltre" :
 
         [
-         {"key": "dada1",
-         "value": {"dada" : "valor",
-                   "l'estructura no la definim sinó que vindrà precarregada"},
-         "filter": "s'informa ",
-         "
+         {"key": "tarragona",
+         "value": "Ciutat de Tarragona",
+         "filter1": "tarragones",
+         "filter2" : "catalunya",
+         "filter3" : "espanya"
+         "filter4": "",
+         "filter4": "",
+         "....." :"",
+         "filter9!: "", 
          "validityStartDate" : 1900-12-31T00:00:00.000+00:00,
          "validityEndDate" : 2100-12-31T00:00:00.000+00:00
          }
