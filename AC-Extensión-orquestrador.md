@@ -19,7 +19,7 @@ _Nota: Ens referim a tasques o activitats indistintament. Pel sistema és el mat
 
 A banda del que hem definit sobre l'inici, el fi i les fases (scopes) tenim un conjunt de tipologies de tasques que definirem a continuació
 
-## Operacions (actions) d'una extensió 
+## ACTIVITATS d'una extensió 
 
 Aquesta primera tipologia és la més important ja que agrupa a la immensa majoria de les tasques que definirem.
 
@@ -27,10 +27,37 @@ Primer, definirem que és una extensió: una extensió agrupa a un conjunt de fu
 
 Una extensió conté operacions (actions en l'argot Azure) que per posar uns exemples de cada extensió tindríem:
 
-> * > Extensió carpeta ciutadana
-> hola
+* Extensió carpeta ciutadana
+> L'operació d'Apunt carpeta per obrir la carpeta
+> L'operació de missatge a la carperta
+> L'operació de requeriment de documentació
 
+* Extensió notificacions
+> L'operació notificació 
+> L'operació múltiples notificacions
 
+Aquestes operacions les definirem a Azure afegint una tasca de tipus "Activitat" que conté els següents paràmetres a configurar:
+
+ 
+* "name": "dades-especifiques",
+* "type": "Forms",
+* "subtype": "Submit",
+                                "mode": "MANUAL",
+                                "objectFunctionalId": "@triggerBody()?['object']?['functionalId']",
+                                "objectId": "@triggerBody()?['object']?['id']",
+                                "family": "@triggerBody()?['family']",
+                                "subfamily": "@triggerBody()?['subfamily']",
+                                "assigned": "USUARI",
+                                "configurationFamily": "CONF",
+                                "configurationSubfamily": "FORM",
+                                "configurationFunctionalId": "CONF_FORMSS_0000000004",
+                                "configurationSecurityFamily": "CONF",
+                                "configurationSecuritySubfamily": "SECTSK",
+                                "configurationSecurityFunctionalId": "CONF_SECTSK_0000000002",
+                                "callbackUrl": "@listCallbackUrl()",
+                                "ConfigurationVersion": "1.0",
+                                "ConfigurationSecurityVersion": "1.0"
+                            },
 
 # Integraciones con terceros
 
