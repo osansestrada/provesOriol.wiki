@@ -28,7 +28,7 @@ Primer, definirem que és una extensió: una extensió agrupa a un conjunt de fu
 Una extensió conté operacions (actions en l'argot Azure) que per posar uns exemples de cada extensió tindríem:
 
 * Extensió carpeta ciutadana
-* * L'operació d'Apunt carpeta per obrir la carpeta
+> * L'operació d'Apunt carpeta per obrir la carpeta
 * * L'operació de missatge a la carperta
 * * L'operació de requeriment de documentació
 
