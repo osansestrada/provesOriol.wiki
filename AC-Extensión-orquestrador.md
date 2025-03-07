@@ -10,20 +10,26 @@ Exemple de workflow en que es poden diferenciar els següents nodes bàsics:
 * **Fi**. És la darrera tasca del flux que dóna per acabada l'execució del mateix.
 ![image](https://github.com/user-attachments/assets/fd7ef94d-dd21-4137-9398-ee5a2d63516d)
 
-![image](https://github.com/user-attachments/assets/70eab2b6-5e34-457e-b577-60a4284393e7)
 
 IMPORTANT:
 * Els workflows en la mesura del possible haurien de ser curts ja que un cop es llança un workflow ja no es pot modificar el seu flux i pertant tots els expedients en curs en un flux quedaran lligats a la definició d'aquell flux. Una estratègia és dividir un flux llarg en subfluxes que es van cridant a mesura que es necessiten i si es modifica el subflux doncs es 
 
-# Tipologies de tasques
+# Tipologies de tasques o activitats
+_Nota: Ens referim a tasques o activitats indistintament. Pel sistema és el mateix. _
 
-A banda del que hem definit sobre l'inici, el fi i les fases (scopes) tenim un conjunt de tipoligies de tasques que definirem a continuació
+A banda del que hem definit sobre l'inici, el fi i les fases (scopes) tenim un conjunt de tipologies de tasques que definirem a continuació
 
-## Operacions d'una extensió - o activitat
+## Operacions (actions) d'una extensió 
 
-Una extensió agrupa a un conjunt de funcionalitats relacionades amb un negoci en concret, per exemple els pagaments, les notificacions, la tramitació cap a la carpeta del ciutadà són extensions dins de l'arquitectura del multifamilia i l'arquitectura permet crear noves extensions.
+Aquesta primera tipologia és la més important ja que agrupa a la immensa majoria de les tasques que definirem.
 
-Una extensió conté 'Actions, per exemple l'extensió tramitació conté l'operació notificació i l'operació 
+Primer, definirem que és una extensió: una extensió agrupa a un conjunt de funcionalitats relacionades amb un negoci en concret, per exemple els pagaments, les notificacions, la tramitació cap a la carpeta del ciutadà són extensions dins de l'arquitectura del multifamilia i l'arquitectura permet crear noves extensions.
+
+Una extensió conté operacions (actions en l'argot Azure) que per posar uns exemples de cada extensió tindríem:
+
+> * > Extensió carpeta ciutadana
+> hola
+
 
 
 # Integraciones con terceros
