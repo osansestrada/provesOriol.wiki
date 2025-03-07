@@ -28,13 +28,13 @@ Primer, definirem que és una extensió: una extensió agrupa a un conjunt de fu
 Una extensió conté operacions (actions en l'argot Azure) que per posar uns exemples de cada extensió tindríem:
 
 * Extensió carpeta ciutadana
-> L'operació d'Apunt carpeta per obrir la carpeta
-> L'operació de missatge a la carperta
-> L'operació de requeriment de documentació
+* * L'operació d'Apunt carpeta per obrir la carpeta
+* * L'operació de missatge a la carperta
+* * L'operació de requeriment de documentació
 
 * Extensió notificacions
-> L'operació notificació 
-> L'operació múltiples notificacions
+* * L'operació notificació 
+* * L'operació múltiples notificacions
 
 Aquestes operacions les definirem a Azure afegint una tasca de tipus "Activitat" que conté els següents paràmetres a configurar:
 
