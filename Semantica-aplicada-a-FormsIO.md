@@ -1,4 +1,7 @@
 
+Tens tota la raó! Em vaig descuidar de detallar les transformacions per a càlculs aritmètics i avaluacions condicionals. Aquí tens el document Markdown actualitzat amb aquestes addicions:
+
+```markdown
 # Anàlisi de Fórmules i Manipulacions d'Atributs en Definició JSON de "Activitat Ordre Social Sancions" i Implementació en FormsIO
 
 Aquest document analitza les fórmules i manipulacions d'atributs definides en el fitxer JSON d'especificació d'atributs per a la família "Sancions", subfamília "Activitat ordre social". L'objectiu és comprendre la lògica de negoci i les dependències entre els atributs, així com el funcionament de càlculs i transformacions aplicades a les dades i com s'implementarien en un formulari FormsIO.
@@ -7,15 +10,17 @@ Aquest document analitza les fórmules i manipulacions d'atributs definides en e
 
 En el fitxer JSON s'han identificat els següents tipus principals de manipulacions i lògica:
 
-* **Concatenació de camps de text (`concatenate`)**: Combina el contingut de diversos camps de text en un sol camp, usant un separador opcional.
-* **Priorització en llistes (`listPriority`)**: Determina el valor d'un camp a partir de la prioritat dels valors presents en una llista d'altres camps
-* **Enllaç amb dades de referència (`referenceDataBinding`, `binding`)**: Controlen valors depenent de la selecció en un altre camp de dades de referència.
-* **Visibilitat condicional (`visibility`)**: Mostra o oculta camps en funció del valor d'altres camps.
-* **Format de data (`dateFormat`)**: Formateja un camp de data segons un patró específic.
-* **Dependències de requisit (`required`)**: Fer obligatori un camp basat en els valors d'altres camps.
-* **Consolidació (`consolidable`)**: Copia valors d'un camp a un altre camp.
-* **Master-Detail Binding v2 (`masterData-v2` / `master`):** Enllaça atributs a valors d'una taula mestra.
-* **Validació de Patró (`pattern`)**: Validació d'un camp de text en funció d'una expressió regular.
+*   **Concatenació de camps de text (`concatenate`)**: Combina el contingut de diversos camps de text en un sol camp, usant un separador opcional.
+*   **Priorització en llistes (`listPriority`)**: Determina el valor d'un camp a partir de la prioritat dels valors presents en una llista d'altres camps.
+*   **Enllaç amb dades de referència (`referenceDataBinding`, `binding`)**: Controlen valors depenent de la selecció en un altre camp de dades de referència.
+*   **Visibilitat condicional (`visibility`)**: Mostra o oculta camps en funció del valor d'altres camps.
+*   **Format de data (`dateFormat`)**: Formateja un camp de data segons un patró específic.
+*   **Dependències de requisit (`required`)**: Fer obligatori un camp basat en els valors d'altres camps.
+*   **Consolidació (`consolidable`)**: Copia valors d'un camp a un altre camp.
+*   **Master-Detail Binding v2 (`masterData-v2` / `master`):** Enllaça atributs a valors d'una taula mestra.
+*   **Validació de Patró (`pattern`)**: Validació d'un camp de text en funció d'una expressió regular.
+*   **Càlculs aritmètics (`calculation`)**:  Realitza operacions aritmètiques entre camps numèrics, definint el resultat en un altre camp.
+*   **Avaluació condicional (`evaluation`)**:  Assigna un valor a un camp en funció d'una condició basada en altres camps.
 
 ## 2. Implementació en FormsIO
 
@@ -29,7 +34,7 @@ FormsIO no té una funció de concatenació directa predefinida. S'ha d'implemen
 
 **Configuració FormsIO:**
 
-1.  **Camp Objectiu**:  Crea un camp de text on es mostrarà el resultat concatenat.
+1.  **Camp Objectiu**: Crea un camp de text on es mostrarà el resultat concatenat.
 2.  **Expressió Condicional (Calculated Value):** En la pestanya "Calculated Value" del camp objectiu, utilitza JavaScript per concatenar els camps d'origen. L'expressió JavaScript dependrà de la sintaxi acceptada per FormsIO.
 
 **Identificació de Camps:**
@@ -48,7 +53,7 @@ Per al camp `titolExpedient` de l'exemple anterior, la configuració en FormsIO 
     data.infractor['00001'].raoSocial + " " + data.infractor['00001'].primerCognom + " " + data.infractor['00001'].segonCognom + " " + data.infractor['00001'].nom;
     ```
 
-### 2.2. Priorització en llistes (`listPriority`)
+### 2.2 Priorització en llistes (`listPriority`)
 
 **Semàntica en FormsIO:**
 
@@ -57,7 +62,7 @@ Aquesta dependència es pot implementar amb una lògica personalitzada de JavaSc
 **Configuració FormsIO:**
 
 1.  **Camp Objectiu**: Crea un camp on es mostrarà el resultat de la priorització.
-2.  **Expressió Condicional (Calculated Value):**  Utilitza una expressió JavaScript complexa per avaluar els valors de la llista i assignar el valor amb la prioritat més alta.
+2.  **Expressió Condicional (Calculated Value):** Utilitza una expressió JavaScript complexa per avaluar els valors de la llista i assignar el valor amb la prioritat més alta.
 
 **Identificació de Camps:**
 
@@ -83,7 +88,7 @@ Per al camp `gravetatInfraccioCalculada` de l'exemple anterior, la configuració
     }
     ```
 
-### 2.3. Enllaç amb dades de referència (`referenceDataBinding`, `binding`)
+### 2.3 Enllaç amb dades de referència (`referenceDataBinding`, `binding`)
 
 **Semàntica en FormsIO:**
 
@@ -253,21 +258,64 @@ Per al camp `ampliacioDeDades$numeroRegistreEntradaInformacioRequerida` de l'exe
 *   ampliacioDeDades$numeroRegistreEntradaInformacioRequerida
     *   Regex:  `^[0-9]+[\/][0-9]+[\/][0-9]+$`
 
+### 2.10. Càlculs Aritmètics (`calculation`)
+
+**Semàntica en FormsIO:**
+
+S'implementa amb una expressió en JavaScript al Value component
+
+**Configuració FormsIO:**
+
+1. **Components**: Component de Text, per assignar el valor.
+2. **Value**: Incloure una funció Javascript a l'objecte que faci el cálcul
+
+**Identificació de Camps:**
+
+*  Els camps que intervenen a l'operació es troben a `dependencies` -> `calculation` -> `fields`.
+*  L'operació aritmètica a realitzar a `dependencies` -> `calculation` -> `formula`.
+
+**Exemple:**
+
+Per al camp `importReduccioReconeixement` de l'exemple anterior, la configuració en FormsIO seria:
+
+*  importReduccioReconeixement: Value (Javascript): `data.sumatorioInfraccions* data.percBonificiacioReconeixement`
+
+### 2.11 Avaluació Condicional (`evaluation`)
+
+**Semàntica en FormsIO:**
+
+S'implementa amb una expressió condicional (Calculated Value) javascript al Value component
+
+**Configuració FormsIO:**
+
+1. **Components**: Component de Text, per assignar el valor.
+2. **Value**: Incloure una expressió Javascript que avalui la condició i assigni el valor corresponent.
+
+**Identificació de Camps:**
+
+*  El pattern es troba a`dependencies` -> `evaluation` -> `source`.
+*   El camp objectiu és el camp que conté la secció `"decorator"` -> `"evaluation"`.
+
+**Exemple:**
+
+Per al camp `tipusDocument` de l'exemple anterior, la configuració en FormsIO seria:
+
+*  tipusDocument
+*   **Calculated Value:**
+    ```javascript
+    data.infractor['00001'].tipusDocument === '3' || data.infractor['00001'].tipusDocument === '5' || data.infractor['00001'].tipusDocument === '6' || data.infractor['00001'].tipusDocument === '7' || data.infractor['00001'].tipusDocument === '8' ? "Desconegut" : "Identificat"
+    ```
+
 ## 3. Camps que cal anar a buscar a la BBDD
 
 Per als camps que requereixen dades des de la base de dades (llistes de selecció, valors calculats a partir d'una taula mestra, etc.), s'han d'identificar i configurar les seves connexions a les fonts de dades externes a FormsIO. Els atributs del JSON que ajuden a identificar aquests camps són:
 
-*   `referenceData`:  Indica que el camp obté els seus valors d'una llista predefinida (taula lookup). El valor de `referenceData` indica el nom de la taula lookup.
-*   `master`: Indica que el camp està enllaçat a un valor d'una taula mestra.  Els atributs `column` i `table` indiquen la columna i la taula a la qual està enllaçat.
+*   `referenceData`: Indica que el camp obté els seus valors d'una llista predefinida (taula lookup). El valor de `referenceData` indica el nom de la taula lookup.
+*   `master`: Indica que el camp està enllaçat a un valor d'una taula mestra. Els atributs `column` i `table` indiquen la columna i la taula a la qual està enllaçat.
 
 ## 4. Conclusions
 
 La migració de les definicions d'atributs i fórmules des del JSON a FormsIO requereix traduir la lògica existent a les capacitats de configuració i expressió de FormsIO. Algunes transformacions són directes, mentre que altres necessiten implementacions de JavaScript personalitzades. La clau per a una migració exitosa és una comprensió clara de les capacitats de FormsIO i una traducció precisa de la lògica de negoci original.
 ```
 
-**Notes Addicionals:**
-
-*   **Versions de FormsIO:** Aquesta guia assumeix una versió estàndard de FormsIO. Les versions específiques poden tenir variacions en la configuració.
-*   **Proves exhaustives:**  Després d'implementar aquestes transformacions a FormsIO, és crucial realitzar proves exhaustives per assegurar que la lògica de negoci funciona correctament i que les dades són validades i transformades segons el previst.
-
-Aquest document ajudarà en la comprensió i posterior conversió al nou format FormsIO
+Ara aquest document hauria de ser complet i oferir una guia més detallada per a la implementació de les transformacions a FormsIO.
