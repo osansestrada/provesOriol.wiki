@@ -355,6 +355,25 @@ Permet enllaçar a taules mestres les dades a mostrar
 
 Aquest exemple enllaça les dades depenent de l'opció triada en `gravetatInfraccio` a la taula mestra `barems_v2` en la columna `conductaInfractora` tenint en compte els camps involucrats `involvedFields`.
 
+
+2.9. Validació de Patró (pattern)
+Permet definir un patró que el camp de text ha de complir.
+
+Exemple:
+
+```json
+{
+			"id": 121,
+			"type": "text",
+			"name": "ampliacioDeDades$numeroRegistreEntradaInformacioRequerida",
+			"validations": [],
+			"pattern": "^[0-9]+[\/][0-9]+[\/][0-9]+$"
+		}
+```
+Semàntica:
+
+Aquest exemple indica que el camp ampliacioDeDades$numeroRegistreEntradaInformacioRequerida ha de complir el pattern ^[0-9]+[\/][0-9]+[\/][0-9]+$
+
 ## 3.  Conclusions
 
 Aquest fitxer JSON utilitza una varietat de fórmules i dependències per definir la lògica de negoci i les interrelacions entre els atributs del sistema de gestió de sancions ferroviàries. Aquesta estructura permet:
