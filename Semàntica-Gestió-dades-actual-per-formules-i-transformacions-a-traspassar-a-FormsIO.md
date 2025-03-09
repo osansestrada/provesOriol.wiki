@@ -108,7 +108,7 @@ Aquesta manipulació s'utilitza per realitzar càlculs bàsics (suma, resta, mul
 
 El camp `importReduccioReconeixement` es calcula multiplicant el `sumatorioInfraccions` pel `percBonificiacioReconeixement`. Aquest càlcul determina l'import de la reducció per reconeixement de la infracció.
 
-**Semàntica en FormsIO:**
+**\_Semàntica en FormsIO:\_*
 
 S'implementa amb una expressió en JavaScript al Value component
 
@@ -166,7 +166,7 @@ Aquesta manipulació assigna un valor a un camp basant-se en una condició.
 
 En aquest exemple es decideix si l'identificació de l'infractor és desconeguda o identificada en base si els valors del tipus de document de l'infractor són 3,5,6,7 o 8.
 
-**Semàntica en FormsIO:**
+**\_Semàntica en FormsIO:\_**
 
 S'implementa amb una expressió condicional (Calculated Value) javascript al Value component
 
@@ -228,7 +228,7 @@ Aquesta manipulació assigna un valor a un camp depenent de la prioritat dels va
 Aquest exemple indica que el valor "gravetatInfraccioCalculada" vindrà donat pels valors de la llista d'infraccions `infraccionsList=gravetatInfraccio` agafant com a valor per defecte el que tingui la prioritat més alta de la llista `"priority": ["Lleu","Greu","Molt greu"]`
 
 
-**Semàntica en FormsIO:**
+**\_Semàntica en FormsIO:\_**
 
 Aquesta dependència es pot implementar amb una lògica personalitzada de JavaScript a FormsIO.
 
@@ -311,7 +311,7 @@ Aquestes dependències s'utilitzen per enllaçar atributs a dades de referència
 *   `required`: El camp `codiPostal` és obligatori si el camp `pais` és igual a "108" (Espanya).
 *   `disabled`: El camp `municipi` queda deshabilitat.
 
-**Semàntica en FormsIO:**
+**\_Semàntica en FormsIO:\_**
 
 FormsIO proporciona components per carregar dades de referència externament, i implementar dependències entre selectors.
 
@@ -366,7 +366,7 @@ Aquesta dependència controla la visibilitat d'un camp en funció del valor d'al
 
 El camp `prescripcioExpedientSancionadorGreu` només es mostrarà si el valor del camp `gravetatInfraccioCalculada` és igual a "Greu".
 
-**Semàntica en FormsIO:**
+**\_Semàntica en FormsIO:\_**
 
 FormsIO proporciona la funcionalitat de "Conditional" per mostrar o ocultar components basant-se en expressions.
 
@@ -413,7 +413,7 @@ Aquesta dependència formata la data en el format especificat.
 
 La dependència decorator aplica el format `dd/MM/yyyy` a la `dataAltaExpedientSancionador`
 
-**Semàntica en FormsIO:**
+**\_Semàntica en FormsIO:\_**
 
 FormsIO permet formatar les dates mitjançant la configuració del component "Date".
 
@@ -462,7 +462,7 @@ Aquesta dependència fa que un camp sigui obligatori basant-se en les condicions
 
 El camp `numIdentificacioSolicitantPracticaProves` serà obligatori quan el camp `tipusDocumentSolicitantPracticaProves` sigui 2 o 3.
 
-**Semàntica en FormsIO:**
+**\_Semàntica en FormsIO:\_**
 
 FormsIO permet fer que un camp sigui obligatori condicionalment mitjançant la configuració "Required".
 
@@ -513,7 +513,7 @@ Permet consolidar camps en diferents zones (renfe, etc.) i que el valor es vegi 
 
 El camp `tipusViaRenfe` ha d'impactar sobre els camps `infractor$00001$adreca$tipusVia` i `infractor$00001$adreca$tipusViaLabel`
 
-**Semàntica en FormsIO:**
+**\_Semàntica en FormsIO:\_**
 
 Permet copiar el valor d'un camp a un altre. Això es fa amb una regla al Value component
 
@@ -575,7 +575,7 @@ Permet enllaçar a taules mestres les dades a mostrar
 
 Aquest exemple enllaça les dades depenent de l'opció triada en `gravetatInfraccio` a la taula mestra `barems_v2` en la columna `conductaInfractora` tenint en compte els camps involucrats `involvedFields`.
 
-**Semàntica en FormsIO:**
+**\_Semàntica en FormsIO:\_**
 
 Aquesta dependència es pot implementar amb una lògica personalitzada de JavaScript a FormsIO, connectant el selector amb una taula de dades i poblant valors depenent de la selecció.
 
@@ -614,7 +614,7 @@ Semàntica:
 
 Aquest exemple indica que el camp ampliacioDeDades$numeroRegistreEntradaInformacioRequerida ha de complir el pattern ^[0-9]+[\/][0-9]+[\/][0-9]+$
 
-**Semàntica en FormsIO:**
+**\_Semàntica en FormsIO:\_**
 
 FormsIO permet fer validacions per pattern
 
