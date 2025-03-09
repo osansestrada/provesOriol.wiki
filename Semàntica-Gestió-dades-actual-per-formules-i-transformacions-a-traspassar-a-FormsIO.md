@@ -2,6 +2,7 @@
 # Anàlisi de Fórmules i Manipulacions d'Atributs en Definició JSON de "Ferroviari Sancions"
 
 _Nota: aquest document ha estat generat amb IA i pot contenir errors_
+
 Aquest document analitza les fórmules i manipulacions d'atributs definides en el fitxer JSON d'especificació d'atributs per a la família "Sancions", subfamília "Ferroviari". L'objectiu és comprendre la lògica de negoci i les dependències entre els atributs, així com el funcionament de càlculs i transformacions aplicades a les dades.
 
 ## 1.  Tipus de Manipulacions Detectades
