@@ -52,9 +52,7 @@ Aquesta manipulació s'utilitza per construir un camp de text complet a partir d
 
 El camp `titolExpedient` es genera concatenant els camps `raoSocial`, `primerCognom`, `segonCognom` i `nom` de l'infractor. El separador entre els camps és un espai en blanc. Aquesta lògica s'utilitza per generar un títol descriptiu per a l'expedient.
 
-**Semàntica en FormsIO:
-***
-**
+**\_Semàntica en FormsIO:\_**
 
 FormsIO no té una funció de concatenació directa predefinida. S'ha d'implementar mitjançant una expressió condicional en el camp objectiu.
 
