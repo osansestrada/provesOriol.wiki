@@ -1,6 +1,7 @@
 
 # Anàlisi de Fórmules i Manipulacions d'Atributs en Definició JSON de "Activitat Ordre Social Sancions" i Implementació en FormsIO
 
+NOTA: la IA ha construit el document basat en el que sap de FORMSIO i com ha entès els càlculs que fem a atributs.
 Aquest document analitza les fórmules i manipulacions d'atributs definides en el fitxer JSON d'especificació d'atributs per a la família "Sancions", subfamília "Activitat ordre social". L'objectiu és comprendre la lògica de negoci i les dependències entre els atributs, així com el funcionament de càlculs i transformacions aplicades a les dades i com s'implementarien en un formulari FormsIO.
 
 ## 1. Tipus de Manipulacions Detectades
