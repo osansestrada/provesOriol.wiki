@@ -52,6 +52,33 @@ Aquesta manipulació s'utilitza per construir un camp de text complet a partir d
 
 El camp `titolExpedient` es genera concatenant els camps `raoSocial`, `primerCognom`, `segonCognom` i `nom` de l'infractor. El separador entre els camps és un espai en blanc. Aquesta lògica s'utilitza per generar un títol descriptiu per a l'expedient.
 
+**Semàntica en FormsIO:**
+
+FormsIO no té una funció de concatenació directa predefinida. S'ha d'implementar mitjançant una expressió condicional en el camp objectiu.
+
+**Configuració FormsIO:**
+
+1.  **Camp Objectiu**: Crea un camp de text on es mostrarà el resultat concatenat.
+2.  **Expressió Condicional (Calculated Value):** En la pestanya "Calculated Value" del camp objectiu, utilitza JavaScript per concatenar els camps d'origen. L'expressió JavaScript dependrà de la sintaxi acceptada per FormsIO.
+
+**Identificació de Camps:**
+
+*   Els camps d'origen es troben en la secció `"dependencies"` -> `"concatenate"` -> `"list"` de la definició JSON.
+*   El camp objectiu és el camp que conté la secció `"dependencies"` -> `"concatenate"`.
+
+**Exemple:**
+
+Per al camp `titolExpedient` de l'exemple anterior, la configuració en FormsIO seria:
+
+* Camp titolExpedient, tipus text
+
+*   **Calculated Value:**
+    ```javascript
+    data.infractor['00001'].raoSocial + " " + data.infractor['00001'].primerCognom + " " + data.infractor['00001'].segonCognom + " " + data.infractor['00001'].nom;
+    ```
+
+
+
 ### 2.2. Càlculs Aritmètics (`calculation`)
 
 Aquesta manipulació s'utilitza per realitzar càlculs bàsics (suma, resta, multiplicació, divisió) entre camps numèrics.
@@ -80,6 +107,26 @@ Aquesta manipulació s'utilitza per realitzar càlculs bàsics (suma, resta, mul
 **Semàntica:**
 
 El camp `importReduccioReconeixement` es calcula multiplicant el `sumatorioInfraccions` pel `percBonificiacioReconeixement`. Aquest càlcul determina l'import de la reducció per reconeixement de la infracció.
+
+**Semàntica en FormsIO:**
+
+S'implementa amb una expressió en JavaScript al Value component
+
+**Configuració FormsIO:**
+
+1. **Components**: Component de Text, per assignar el valor.
+2. **Value**: Incloure una funció Javascript a l'objecte que faci el cálcul
+
+**Identificació de Camps:**
+
+*  Els camps que intervenen a l'operació es troben a `dependencies` -> `calculation` -> `fields`.
+*  L'operació aritmètica a realitzar a `dependencies` -> `calculation` -> `formula`.
+
+**Exemple:**
+
+Per al camp `importReduccioReconeixement` de l'exemple anterior, la configuració en FormsIO seria:
+
+*  importReduccioReconeixement: Value (Javascript): `data.sumatorioInfraccions* data.percBonificiacioReconeixement`
 
 ### 2.3. Avaluació Condicional (`evaluation`)
 
