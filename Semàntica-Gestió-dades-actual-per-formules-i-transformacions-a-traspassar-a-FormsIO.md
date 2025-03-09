@@ -1,6 +1,4 @@
-Per descomptat! Aquí tens el document Markdown complet, llest per a ser copiat i enganxat a un fitxer `.md` i pujat a GitHub Wiki:
 
-```markdown
 # Anàlisi de Fórmules i Manipulacions d'Atributs en Definició JSON de "Ferroviari Sancions"
 
 Aquest document analitza les fórmules i manipulacions d'atributs definides en el fitxer JSON d'especificació d'atributs per a la família "Sancions", subfamília "Ferroviari". L'objectiu és comprendre la lògica de negoci i les dependències entre els atributs, així com el funcionament de càlculs i transformacions aplicades a les dades.
