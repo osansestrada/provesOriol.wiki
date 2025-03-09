@@ -1,7 +1,4 @@
 
-Tens tota la raó! Em vaig descuidar de detallar les transformacions per a càlculs aritmètics i avaluacions condicionals. Aquí tens el document Markdown actualitzat amb aquestes addicions:
-
-```markdown
 # Anàlisi de Fórmules i Manipulacions d'Atributs en Definició JSON de "Activitat Ordre Social Sancions" i Implementació en FormsIO
 
 Aquest document analitza les fórmules i manipulacions d'atributs definides en el fitxer JSON d'especificació d'atributs per a la família "Sancions", subfamília "Activitat ordre social". L'objectiu és comprendre la lògica de negoci i les dependències entre els atributs, així com el funcionament de càlculs i transformacions aplicades a les dades i com s'implementarien en un formulari FormsIO.
