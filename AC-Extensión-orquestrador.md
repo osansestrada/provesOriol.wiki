@@ -19,7 +19,7 @@ _Nota: Ens referim a tasques o activitats indistintament. Pel sistema és el mat
 
 A banda del que hem definit sobre l'inici, el fi i les fases (scopes) tenim un conjunt de tipologies de tasques que definirem a continuació
 
-## ACTIVITATS d'una extensió 
+## Tasca tipus: ACTIVITATS d'una extensió 
 
 Aquesta primera tipologia és la més important ja que agrupa a la immensa majoria de les tasques que definirem.
 
@@ -43,7 +43,9 @@ Aquestes operacions les definirem a Azure afegint una tasca de tipus "Activitat"
 
 ## Tasca tipus: Subflux
 
-L'objectiu d'aquesta tasca és instanciar un subflux de LogicApps. Tindrà els següents paràmetres de configuració:
+L'objectiu d'aquesta tasca és instanciar un subflux de LogicApps. Tot i que podríem veure aquesta tasca com una activitat de l'extensió orquestrador i de fet veurem que la definició és completament simètrica, preferim que l'usuari vegi l'objecte com un tipus d'objecte diferent a arrastrar ja que a partir d'aquell punt s'instancia un nou flux de LogicApp.
+
+Tindrà els següents paràmetres de configuració:
 
 * name: identifica unívocament la tasca dins del flux
 * type: workfl
@@ -64,9 +66,9 @@ L'objectiu d'aquesta tasca és instanciar un subflux de LogicApps. Tindrà els s
 * Object Subfamily: és la subfamilia a la que pertany el objecte sobre el que es fan els canvis
 
 
-Assgined
-
 ## Tasca tipus: getObjectData
+
+L'objectiu d'aquesta tasca és obtenir dades d'un objecte del catàleg d'objectes amb l'objectiu d'usar les dades obtingudes per condicionals, operacions/transformacions i actualitzacions dels objectes directament des del propi flux sense haver de cridar a cap extensió. Tinguem en compte que aquestes operacions es realitzaran de manera automàtica en el moment que s'instancia aquest tipus de tasca i que no hi haurà cap manualitat.
 
 ## Tasca tipus: updateObjectData
 
@@ -75,3 +77,10 @@ Assgined
 ## Tasca tipus: changeStatus
 
 ## Tasca tipus: changeObject
+
+## Tasca tipus: temps d'espera
+
+L'objectiu d'aquesta tasca és presentar una pantalla de temps d'espera al usuari. Per la simplicitat de la configuració estaria bé que el usuaru pugui escollir entre configurar les dues dades que es demanen (Data inici + temps d'espera) enlloc de pivotar contra una configuració dels catàleg de configuracions però en alguns casos en que es reutilitza bona part de la configuració sí que s'hauria de poder lligar-ho a una instancia del catàleg de configuracions per tal de que un usuari pugui canviar aquesta configuració d'aquesta tasca en concret via una customització.
+
+
+
