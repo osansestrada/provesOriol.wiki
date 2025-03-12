@@ -60,15 +60,30 @@ Tindrà els següents paràmetres de configuració:
 
 ![image](https://github.com/user-attachments/assets/05e0eab8-e31e-41c7-84d7-8cdda9e390e0)
 
-* Object FunctionaID: Al igual que en la tasca anterior tindrem identificats tots els atributs del objecte sobre els que es faràn els canvis.
+* Object FunctionalID: Al igual que en la tasca anterior tindrem identificats tots els atributs del objecte sobre els que es faràn els canvis.
 * Object ID: ID tècnic de seguretat que cal passar a tot objecte per a que pugui fer canvis sobre un objecte de la BBDD.
 * Object Family: és la familia a la que pertany el objecte sobre el que es fan els canvis
 * Object Subfamily: és la subfamilia a la que pertany el objecte sobre el que es fan els canvis
 
+## Tasca tipus: Flux
+
+Aquesta tasca permet iniciar un nou FLUX independent que crearà un nou Object FunctionalID sota la configuració pròpia de la seva subfamilia. Caldrà indicar les següents dades:
+
+* Object Familia: La familia de lobkec
+* Object subfamilia
 
 ## Tasca tipus: getObjectData
 
 L'objectiu d'aquesta tasca és obtenir dades d'un objecte del catàleg d'objectes amb l'objectiu d'usar les dades obtingudes per condicionals, operacions/transformacions i actualitzacions dels objectes directament des del propi flux sense haver de cridar a cap extensió. Tinguem en compte que aquestes operacions es realitzaran de manera automàtica en el moment que s'instancia aquest tipus de tasca i que no hi haurà cap manualitat.
+
+Les dades d'entrada serà:
+
+* Object FunctionalID: sobre el que es volen fer les consultes
+* Object Family: és la familia a la que pertany el objecte sobre el que es fan els canvis
+* Object Subfamily: és la subfamilia a la que pertany el objecte sobre el que es fan els canvis
+* llista d'atributs que es volen recuperar partint de l'arrel del objecte i per tant caldrà que ens indiquin si l'atribut a recuperar és data.xxxx
+
+Com a resultat l'objecte retorna un JSON amb el contingut de cadascun dels atributs que s'hagin indicat dins de la llista d'atributs anterior.
 
 ## Tasca tipus: updateObjectData
 
@@ -76,11 +91,10 @@ L'objectiu d'aquesta tasca és obtenir dades d'un objecte del catàleg d'objecte
 
 ## Tasca tipus: changeStatus
 
-## Tasca tipus: changeObject
+## Tasca tipus: updateObject
+
+## Tasca tipus: temps d'espera
 
 ## Tasca tipus: temps d'espera
 
 L'objectiu d'aquesta tasca és presentar una pantalla de temps d'espera al usuari. Per la simplicitat de la configuració estaria bé que el usuaru pugui escollir entre configurar les dues dades que es demanen (Data inici + temps d'espera) enlloc de pivotar contra una configuració dels catàleg de configuracions però en alguns casos en que es reutilitza bona part de la configuració sí que s'hauria de poder lligar-ho a una instancia del catàleg de configuracions per tal de que un usuari pugui canviar aquesta configuració d'aquesta tasca en concret via una customització.
-
-
-
