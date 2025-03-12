@@ -39,24 +39,7 @@ Una extensió conté operacions (actions en l'argot Azure) que per posar uns exe
 Aquestes operacions les definirem a Azure afegint una tasca de tipus "Activitat" que conté els següents paràmetres a configurar:
 
  
-* "name": "dades-especifiques",
-* "type": "Forms",
-* "subtype": "Submit",
-* "mode": "MANUAL",
-* "objectFunctionalId": "@triggerBody()?['object']?['functionalId']",
-* "objectId": "@triggerBody()?['object']?['id']",
-* "family": "@triggerBody()?['family']",
-* "subfamily": "@triggerBody()?['subfamily']",
-* "assigned": "USUARI",
-* "configurationFamily": "CONF",
-* "configurationSubfamily": "FORM",
-* "configurationFunctionalId": "CONF_FORMSS_0000000004",
-* "ConfigurationVersion": "1.0",
-* "configurationSecurityFamily": "CONF",
-* "configurationSecuritySubfamily": "SECTSK",
-* "configurationSecurityFunctionalId": "CONF_SECTSK_0000000002",
-* "ConfigurationSecurityVersion": "1.0"
-                            },
+![image](https://github.com/user-attachments/assets/f1daa8af-8dc5-4526-b622-0ce684110ec7)
 
 # Integraciones con terceros
 
