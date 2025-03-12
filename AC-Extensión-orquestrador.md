@@ -41,6 +41,14 @@ Aquestes operacions les definirem a Azure afegint una tasca de tipus "Activitat"
  
 ![image](https://github.com/user-attachments/assets/f1daa8af-8dc5-4526-b622-0ce684110ec7)
 
-# Integraciones con terceros
+## Tasca tipus: Subflux
 
-# API que expone a terceros
+## Tasca tipus: getObjectData
+
+## Tasca tipus: updateObjectData
+
+## Tasca tipus: changeState
+
+## Tasca tipus: changeStatus
+
+## Tasca tipus: changeObject
