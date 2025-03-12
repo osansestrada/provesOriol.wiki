@@ -43,6 +43,29 @@ Aquestes operacions les definirem a Azure afegint una tasca de tipus "Activitat"
 
 ## Tasca tipus: Subflux
 
+L'objectiu d'aquesta tasca és instanciar un subflux de LogicApps. Tindrà els següents paràmetres de configuració:
+
+* name: identifica unívocament la tasca dins del flux
+* type: workfl
+* subtype: subflux
+* ConfigurationFamily: CONF
+* Configuration Subfamily: workfl (pendent decidir si és una configuració dins de workfl de tipus subflux o un catàleg nou)
+* Configuration functionalID: ID únic del objecte de catàleg que defineix la configuració que instanciarem.
+* Configuration Version: versió de la configuració que volem usar.
+* Security Policy: El mateix però per la Policy de seguretat de la tasca tipus fase per saber qui pot veure la fase en cas de Mode Manual.
+
+* Mode: Manual / Auto. En mode Auto significa que la logicApp directament cridarà la nova LogicApp a instanciar mentre que Manual el que farà és crear una tasca de Tipus Subflux a la BBDD de tasques amb les dades de la configuració per tal de ser invocada via el botó de nova Fase (ex Nova Alegació) tal i com es pot veure sota. Si s'inicia en AUTO significa que es començarà a generar instancies de tasques segons el workflow definit en el subflux mentre que si es deixa en AUTO, la creació de les tasques associades quedarà pendent del botó iniciar fase. Dins de la configuració del catàleg de subfases tindrem d'altres atributs com si el subflux és múltiple i el nombre màxim de repeticions i si permet o no repeticions concurrents mentre existeixi tasques d'un subflux actiu.
+
+![image](https://github.com/user-attachments/assets/05e0eab8-e31e-41c7-84d7-8cdda9e390e0)
+
+* Object FunctionaID: Al igual que en la tasca anterior tindrem identificats tots els atributs del objecte sobre els que es faràn els canvis.
+* Object ID: ID tècnic de seguretat que cal passar a tot objecte per a que pugui fer canvis sobre un objecte de la BBDD.
+* Object Family: és la familia a la que pertany el objecte sobre el que es fan els canvis
+* Object Subfamily: és la subfamilia a la que pertany el objecte sobre el que es fan els canvis
+
+
+Assgined
+
 ## Tasca tipus: getObjectData
 
 ## Tasca tipus: updateObjectData
