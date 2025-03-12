@@ -69,8 +69,14 @@ Tindrà els següents paràmetres de configuració:
 
 Aquesta tasca permet iniciar un nou FLUX independent que crearà un nou Object FunctionalID sota la configuració pròpia de la seva subfamilia. Caldrà indicar les següents dades:
 
-* Object Familia: La familia de lobkec
-* Object subfamilia
+* Object Familia: La familia de l'objecte a instanciar
+* Object subfamilia: la subfamilia de l'objecte a instanciar
+* data: és un JSON que contindrà atributs de dades a crear en el moment de la instanciació.
+* ambits: és la llista d'àmbits opcional a assignar l'objecte en la creació
+* manager: és la llista de NIFs a assignar l'objecte en el moment de la creació
+* functionalID_Output: opcional, és la ubicació dins del nostre objectID sobre el que guardarem l'output d'aquesta tasca que ens retornarà el functionalID i el ID tècnic del nou objecte acabat de crear conjuntament amb la seva familia/subfamilia.
+* Indicar si es vol que es generi una traça d'objecte relacionat entre el ObjectID acabat de crear i el ObjectID del flux que l'ha instanciat.
+
 
 ## Tasca tipus: getObjectData
 
