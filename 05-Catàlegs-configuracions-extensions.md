@@ -17,7 +17,7 @@ El model de dades associat a les notificions té dades lligades a la subfamilia 
 ![image](https://github.com/user-attachments/assets/a72242aa-a0ff-451f-a2b0-55c4a08acbd7)
 
 
-**1 Configuració genèrica**
+##1 Configuració genèrica**
 
 No lligada a tasca concreta i que usen totes les notificacions del tràmit. No tenim capacitat per tal de que dins d'un tràmit s'usi ara mateix diferents configuracions genèriques.
 
