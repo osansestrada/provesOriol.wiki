@@ -300,7 +300,7 @@ A la base de dades de configuracions de Notidicacions apareix dades de GSIT...es
 
 # Catàleg extensió Pagaments
 
-# Exemple Configuració lligat a tasca
+## Exemple Configuració lligat a tasca
 
 ```json
 {
