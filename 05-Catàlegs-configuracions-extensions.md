@@ -289,6 +289,12 @@ Finalment, cal definir els LOTS. Aquests actualment estan lligats a la subfamili
 	]
 }
 ```
+## A revisar
+
+A la base de dades de configuracions de Notidicacions apareix dades de GSIT...esbrinar si són necessàries...en tot cas les hauria d'anar a buscar en algun altre punt.
+
+![image](https://github.com/user-attachments/assets/097e4edc-863f-40a6-ae82-5b721cd89902)
+
 
 # Catàleg extensió Carpeta
 
