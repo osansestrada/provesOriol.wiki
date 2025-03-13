@@ -223,9 +223,11 @@ Notificacions amb configuració DOGC i AUTOMATISMES
 
 ```
 
-Finalment, cal definir el LOT: 
+Finalment, cal definir els LOTS. Aquests actualment estan lligats a la subfamilia: 
 
 ```json
+
+{
 	"lote": [
 		{
 			"title": "Lote Notificaciones Interior",
