@@ -57,14 +57,14 @@ Actualment tenim informació de Notificacions en diferents punts de la configura
     "requiredNe": false,
     "pe": false,
     "peExpedient": false,
-    "docTypeEvidencia": 53,
+    "docTypeEvidencia": 53, ---> Transformar a codi de catàleg TDxx-xxx-xxx
     "documents": [
-      19,
+      19, ----> Transformar a name de l'atribut.
       29,
       73
     ],
     "roles": [
-      "Infractor",
+      "Infractor", ----> transformar a name de l'atribut persona i no com ara que és un LABEL.
       "Denunciant"
     ],
     "notificationPath": "denunciant$notificacio",
