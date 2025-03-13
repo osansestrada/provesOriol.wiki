@@ -223,6 +223,68 @@ Notificacions amb configuració DOGC i AUTOMATISMES
 
 ```
 
+Finalment, cal definir el LOT: 
+
+```json
+	"lote": [
+		{
+			"title": "Lote Notificaciones Interior",
+			"codigo": "INTANUNCI",
+			"periodicity": "WEEKLY",
+			"numMaxObjects": 1000,
+			"templateId": 5,
+			"statusNotifications": [],
+			"mapFieldToData": [
+				{
+					"data0": "$notificació$id"
+				},
+				{
+					"data1": "$notificació$codExpedient"
+				},
+				{
+					"data2": "$config$dataLote1"
+				},
+				{
+					"data3": "$config$dataLote2"
+				},
+				{
+					"data4": "$config$dataLote3"
+				},
+				{
+					"data5": "$config$dataLote4"
+				},
+				{
+					"data6": "$notificació$validitat"
+				}
+			],
+			"labelData": [
+				{
+					"data0": "Identificador"
+				},
+				{
+					"data1": "Código expediente"
+				},
+				{
+					"data2": "Nº Identificación"
+				},
+				{
+					"data3": "Fecha"
+				},
+				{
+					"data4": "Actividad (ca)"
+				},
+				{
+					"data5": " Actividad (es)"
+				},
+				{
+					"data6": "Indicador de Lliurament Correcte"
+				}
+			]
+		}
+	]
+}
+```
+
 # Catàleg extensió Carpeta
 
 # Catàleg extensió Pagaments
