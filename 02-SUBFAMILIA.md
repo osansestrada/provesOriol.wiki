@@ -565,6 +565,8 @@ Codi organ (agencyID): ??
         "classificationCode": "Codi de la serie documental",
         "numDiesArxivat": 30 
   }
+
+----> Afegir el temps de caducitat espaiDOC i el codiOrganismePICA per consums PICA a aplicar a tot els serveis.
 }
 
 ```
