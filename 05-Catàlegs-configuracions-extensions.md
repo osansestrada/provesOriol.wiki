@@ -13,9 +13,11 @@ A continuació mostrem els diferents catàlegs existents i les dades que ens cal
 
 # Catàleg extensió Notificacions
 
-El catàleg de Notificacions té les següents operacions:
+El model de dades associat a les notificions té dades lligades a la subfamilia i dades lligades a la tasca:
+![image](https://github.com/user-attachments/assets/a72242aa-a0ff-451f-a2b0-55c4a08acbd7)
 
-## Configuració comú
+
+## 1 Configuració genèrica
 
 No lligada a tasca concreta i que usen totes les notificacions del tràmit. No tenim capacitat per tal de que dins d'un tràmit s'usi ara mateix diferents configuracions genèriques.
 
@@ -43,7 +45,7 @@ No lligada a tasca concreta i que usen totes les notificacions del tràmit. No t
 
 }
 ```
-## Configuració lligada a tasca
+## 2 Catàleg Configuració lligada a tasca
 
 Aquesta configuració no és depenent de tràmit en qüestió i és normal que una mateixa configuració pugui ser aprofitada de manera comú per diferents subfamilies que solen estar acoblades a procediment i a nivell de dades de negoci tot i que els documents a escollir podrien ser diferents.
 
@@ -222,6 +224,7 @@ Notificacions amb configuració DOGC i AUTOMATISMES
   },
 
 ```
+## 3 Configuració Lots publicació BOE o DOGC
 
 Finalment, cal definir els LOTS. Aquests actualment estan lligats a la subfamilia: 
 
