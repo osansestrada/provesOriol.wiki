@@ -15,8 +15,8 @@ L'extensió genèrica generarà un desplegable BASE a partir del qual el propiet
 * * Botó guardar local i arbre
 * * Botó logica propia
 * Les operacions base que incorporem dins dels fluxes
- * getconfigData
- * getObjectDataArbre
+  * getconfigData
+  * getObjectDataArbre
 * * upadateObjectDataArbre
 * * getObjectDataIntern
 * * upadateObjectDataIntern
