@@ -15,18 +15,20 @@ L'extensió genèrica generarà un desplegable BASE a partir del qual el propiet
 * * Botó guardar local i arbre
 * * Botó logica propia
 * Les operacions base que incorporem dins dels fluxes
-* * getconfigData
+ * getconfigData
+ * getObjectDataArbre
+* * upadateObjectDataArbre
 * * getObjectDataIntern
 * * upadateObjectDataIntern
-* * getObjectDataArbre
-* * upadateObjectDataArbre
 * * publishAvis
 * * publishAudit
-* * 
+* * Cambio estaodoOrquestado, USER y contexto
+* La base de dades interna
 
 # URL d'accés explicació paràmetres
 
-Com tota extensió 
+Com tota extensió haurà de publicar sota una URL comú que admet uns paràmetres comuns.
 
+# URL d'accés explicació paràmetres
 **Estructura base**
 ```json
