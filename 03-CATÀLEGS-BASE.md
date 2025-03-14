@@ -224,6 +224,44 @@ Indicar que els àmbits s'usen a Seguretat i en d'altres punts de l'aplicació, 
 ![image](https://github.com/user-attachments/assets/7abde577-60c6-446b-831d-e6d2337cbf8d)
 
 
+* Com es guarden els àmbits als expedients:
+Actualment els àmbits es guarden així a nivell de l'expedient i es guarda també una dada que es diu: 
+"ambitsRolConsultaFlat": "TG proves Base01·_senseAmbits_#arxiuGenerica#consultaGenerica#tramitadorGenerica#",
+
+
+```json
+{ "grupsAmbitsAssignats": [
+        {
+            "actiu": true,
+            "name": "senseAmbits",
+            "description": "Sense àmbit",
+            "ambits": [
+                {
+                    "name": "senseAmbits",
+                    "description": "Sense àmbit",
+                    "type": "Territorial"
+                }
+            ],
+            "created": "08/07/2024",
+            "propagated": "08/07/2024"
+        }
+    ],
+
+```
+
+Això s'haurà de desfer per passar a guardar simplement:
+
+```json
+{ "scopes": [  
+              {"key": "scope1",
+               "value": "Scope numero 1"
+              },
+              {"key": "scope2",
+               "value": "Scope numero 2"
+              }
+}
+
+```
 
 
 ### Catàleg agrupació rols de procediment
