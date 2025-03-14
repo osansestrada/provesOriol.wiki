@@ -29,6 +29,17 @@ L'extensió genèrica generarà un desplegable BASE a partir del qual el propiet
 
 Com tota extensió haurà de publicar sota una URL comú que admet uns paràmetres comuns.
 
-# URL d'accés explicació paràmetres
+# Pantalla aplicación Hello World
+
+Lo que esperaba:
+
+
+
+
+
+
+
+
+
 **Estructura base**
 ```json
