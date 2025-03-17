@@ -31,7 +31,19 @@ Com tota extensió haurà de publicar sota una URL comú que admet uns paràmetr
 
 # Pantalla aplicación Hello World
 
-Lo que esperaba:
+La pantalla tindrà els botons bàsics de tota extensió i un botó específic.
+
+* Botons bàsics:
+  * identificar plantilla. És el botó que permet veure el ID de la configuració i de la tasca del flux
+  * desar. És el botó que llença el flux de LogicApp de guardar. És l'extensió qui decideix si el guardar persisteix les dades al arbre o només a l'espai propi de l'extensió. El flux que proposarem al desar l'activitat ja no es pot anul.lar. 
+  * Tramitar. És el botó que llença el flux de tramitar en LogicApp. És l'extensió qui s'encarrega de decidir què cal fer en aquest flux però caldria que enviés al orquestrador que l'activitat s'ha tramitat. 
+  * Cancel.lar. Actualment cancel.lar tan sols provoca sortir de l'activitat sense guardar les modificacions que hi hagi, no cancel.la l'activitat.
+  * Anul.lar. Només s'activa per les activitats addicionals no iniciades. Un cop una activitat està en procés, no s'hauria de poder anul.lar i per tant l'activitat l'hauria de deshabilitar. Si al orquestrador se li envia una anul.lació de l'activitat 
+  * Botó lógica específica de l'activitat s'ha creat com exemple de crida a un workflow responsable d'implementar la lògica específica de la mateixa.
+
+
+![image](https://github.com/user-attachments/assets/7443e477-07c2-44d4-8516-2307c2dc4648)
+
 
 
 
