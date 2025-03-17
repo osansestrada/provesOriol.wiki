@@ -388,7 +388,7 @@ N'hi
 ### Catàleg Política seguretat d'Objecte
 (permisos d'aplicació lligats al objecte)(CONF_SECOBJ_XXXXXX)
 
-El catàleg de polítiques de seguretat permet associar ROLS a permisos d'aplicació. L'usuari haurà d'escollir sobre una agrupació de ROLS i sobre aquesta llista indicar quins permisos tenen. Les policies poden ser compartides, per exemple en Tramitador genèric tindrà definit una única llista de rols d'aplicació i a tots ells els concedirà un conjunt de permisos fix. Cada tràmit que faci servir la configuració del Tramitador genèric tindrà associada per defecte aquesta llista de policies.
+El catàleg de polítiques de seguretat permet associar ROLS a permisos d'aplicació. L'usuari haurà d'escollir sobre una agrupació de ROLS i sobre aquesta llista indicar quins permisos tenen. Les polítiques poden ser compartides, per exemple en Tramitador genèric tindrà definit una única llista de rols d'aplicació i a tots ells els concedirà un conjunt de permisos fix. Cada tràmit que faci servir la configuració del Tramitador genèric tindrà associada per defecte aquesta llista de polítiques.
 
 ![image](https://github.com/user-attachments/assets/05c24374-bb4c-45cf-9c24-cb1ccc33c2dd)
 
