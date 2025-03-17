@@ -6,7 +6,8 @@ L'extensió genèrica generarà un desplegable BASE a partir del qual el propiet
 * la pantalla base receptora de la URL que inclou:
   * Botó guardar.
   * Botó tramitar
-  * Botó canelar
+  * Botó cancel.ar
+  * Botó anul.ar
   * Botó lògica pròpia
 * Els fluxes logicApp receptors de:
   * crida Start per recuperar la configuració i les dades en cas de que s'hagi ja instanciat l'activitat prèviament i existeixi l'activitat iniciada.
