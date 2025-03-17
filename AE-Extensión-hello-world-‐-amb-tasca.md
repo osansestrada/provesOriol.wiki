@@ -69,9 +69,11 @@ Pendent Yanet: crear un solo flujo logicAPp que tiene un switch para saber qué 
 
 Pendent Yanet: proproner la BBDD y la manera de provisionar la BBDD propia de la extensión que sea lo más sencillo de provisionar.
 
-# Creació del catég interno de configuració de l'extensió.
+# Creació del catàleg interno de configuració de l'extensió.
 
-Durant el procés de creació de l'extensió ens cal un mecanisme pel qual l'extensió publiqui el seu propi catàleg de configuració. Nova subfamilia META de configuracions d'aquesta extensió. Es proporcionarà un META ja creat amb la possibilitat de que puguin customitzar la pantalla de dades específiques del seu propi catàleg. En el nostre cas d'exemple, la pantalla crearà una configuració en que simplement li permetrem configuruar el missatge per defecte que li sortirà en la instanciació de l'activitat i l'atribut sobre el que es guardarà en l'arbre de dades.
+Durant el procés de creació de tota extensió ens cal un mecanisme pel qual l'extensió publiqui el seu propi catàleg de configuració (Nova subfamilia META de configuracions d'aquesta extensió). 
+
+Es proporcionarà un META ja creat amb la possibilitat de que puguin customitzar la pantalla de dades específiques del seu propi catàleg. En el nostre cas d'exemple, la pantalla crearà una configuració en que simplement li permetrem configuruar el missatge per defecte que li sortirà en la instanciació de l'activitat i l'atribut sobre el que es guardarà en l'arbre de dades.
 
 # Aspectes fora de l'abast d'aquest projecte
 
