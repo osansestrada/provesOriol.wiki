@@ -65,6 +65,7 @@ La pantalla tindrà els botons bàsics de tota extensió i un botó específic.
 Pendent Yanet: crear un solo flujo logicAPp que tiene un switch para saber qué operación me está llamando (guardar, tramitar, anular, cancel.lar, lógica propia) o implementar un flujo para cada tipo de operación.
 
 
+# BBDD interna extensió
 
-**Estructura base**
-```json
+Pendent Yanet: proproner la BBDD y la manera de provisionar la BBDD propia de la extensión que sea lo más sencillo de provisionar.
+
