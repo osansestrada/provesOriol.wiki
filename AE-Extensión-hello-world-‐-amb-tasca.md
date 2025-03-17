@@ -47,7 +47,17 @@ La pantalla tindrà els botons bàsics de tota extensió i un botó específic.
 
 
 
+# Operacions base dins de LogicApp
 
+* Les operacions base que incorporem dins dels fluxes
+  * getconfigData: recupera les dades de la configuració rebuda
+  * getObjectDataArbre
+  * upadateObjectDataArbre
+  * getObjectDataIntern
+  * upadateObjectDataIntern
+  * publishAvis
+  * publishAudit
+  * Cambio estaodoOrquestado, USER y contexto
 
 
 
