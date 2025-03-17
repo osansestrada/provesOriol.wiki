@@ -49,18 +49,20 @@ La pantalla tindrà els botons bàsics de tota extensió i un botó específic.
 
 # Operacions base dins de LogicApp
 
-* Les operacions base que incorporem dins dels fluxes
+* Les operacions base que qualsevol extensió tindrà disponible alhora de generar el seu workflow són: 
   * getconfigData: recupera les dades de la configuració rebuda
-  * getObjectDataArbre
-  * upadateObjectDataArbre
-  * getObjectDataIntern
-  * upadateObjectDataIntern
-  * publishAvis
-  * publishAudit
-  * Cambio estaodoOrquestado, USER y contexto
+  * getObjectDataArbre : recuperar dades de l'arbre de dades.
+  * upadateObjectDataArbre: actualitza dades a l'abre dedades
+  * getObjectDataIntern: recupera dades de la BBDD pròpia de l'extensió.
+  * upadateObjectDataIntern: actualitza dades de la BBDD pròpia de l'extensió.
+  * publishAvis: envía un avís al servei d'avisos del TMF
+  * publishAudit: envia una traça d'auditoria funcional.
+  * Cambio estaodoOrquestado, USER y contexto: comunica amb l'orquestrador per l'ID de tasca enviant un canvi d'estat, un canvi de USER o canvis en les dades de context.
 
 
+# Fluxes disponibles
 
+Pendent Yanet: crear un solo flujo logicAPp que tiene un switch para saber qué operación me está llamando (guardar, tramitar, anular, cancel.lar, lógica propia) o implementar un flujo para cada tipo de operación.
 
 
 
