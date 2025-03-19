@@ -19,7 +19,7 @@ Els Estat funcionals dels catàlegs tan a nivell de creació com de canvis de ve
 * Publicat --> S'ha enviat a Producció per a que sigui usat.
 * Descatalogat ---> S'ha enviat a PRODUCCIÓ per a que aparegui descatalogat.
 
-Com els catàlegs treballen amb versions hi ha una dada genèrica que indica si la versió és l'actual o no.
+Com els catàlegs treballen amb versions hi ha una dada genèrica que indica si la versió és l'actual o no (isCurrent: true/false).
 
 Recordatori estats tècnics que apliquen a tots els objectes:
 
