@@ -26,6 +26,9 @@ Ens centrarem en la part del objecte dins del DATA, les dades d'objecte fora del
    "search": {},
    "searchSimple": {},
    "commonData": {},
+
+//Fins aquí les dades comuns a tota subfamilia. A sota només aplica a Expedients i registres que usen altres extensions
+
    "gestioDocumental": {},
    "notificacions" : {},
    "carpetaCiutadana" : {},
