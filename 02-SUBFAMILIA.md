@@ -11,21 +11,21 @@ Ens centrarem en la part del objecte dins del DATA, les dades d'objecte fora del
    "configSubfamily" : 
    {
    "objectData" : {},
-   "titol" : "és el títol que apareix en l'aplicació en cas de que el usuari que es connecta només veu aquesta subfamilia",
-   "publicacio" : {"test" : true,
-                   "pro" : true},
-   "patternFunctionalId": "",
-   "menuTramitacio" : {},
-   "rolsProcediment" : {},
-   "agrupacioAmbits" : {},
-   "menuInformacional" : {},
-   "menuVistes": {},
-   "menuAddicionals" : {},
+   "title" : "és el títol que apareix en l'aplicació en cas de que el usuari que es connecta només veu aquesta subfamilia",
+   "fileMode": "Toma 3 possibles valores, Manual| Auto con alta Auto | Auto con alta Manual",
+   "status" : "pendiente definir que significa, si son los posibles estados que puede tomar debe ser un catálogo a parte, no una lista aquí."
+   "functionalIdPattern": "",
+   "processingMenu" : {},
+   "roleGrouping" : {},
+   "scopeGrouping" : {},
+   "infoMenu" : ["lo pongo como una lista de infoMenús para que uno pueda tener definidos una lista genèrica y otra personalizada"],
+   "viewMenu": {},
+   "additionalMenu" : {},
    "securityPolicy": {},
    "customitzacions": {},
    "search": {},
    "searchSimple": {},
-   "commonData": {},
+   "header": {},
 
 //Fins aquí les dades comuns a tota subfamilia. A sota només aplica a Expedients i registres que usen altres extensions
 
@@ -57,7 +57,7 @@ Són les dades que tal qual es guarden a la BBDD al crear-se la instancia d'obje
 
 }
 ```
-## "patternFunctionalId"
+## "functionalIdPattern"
 És la definició de como es calcula el FunctionalID. 
 
 Per exemple: "<Codi_Productor >_<AAAA>_EXP_<ID_específic (màxim de 30 caràcters alfanumèrics)>"
@@ -91,7 +91,7 @@ Exemples actuals:
 
 
 
-## "menuTramitacio" --> Workflow
+## "processingMenu" --> Workflow
 
 Aquest atribut és una Referencia a un workflow. Tot el que es pugui reutilitzar tindrà el seu propi catàleg i els workflows són elements que poden ser usats per múltiples subfamilies. Per exemple, existeix un workflow de convenis que usen totes les subfamilies dins de la Familia de convenis.
 Es proposa aquest objecte que apunta al objecte de catàleg que conté el workflow de LogicApps
@@ -100,9 +100,8 @@ Es proposa aquest objecte que apunta al objecte de catàleg que conté el workfl
 {
  "family": "CONF",
  "subfamily": "WORKF",
- "configID": "CONF_WORKFL_00024",
- "vMajor": 5,
- "VMinor": "X"
+ "functionalId": "CONF_WORKFL_00024",
+ "version": 5.x
 }
 
 ```
@@ -138,23 +137,32 @@ poso la versió 1.0 ja que crec que aquest element no caldria que tingui version
 }
 
 ```
-## "menuInformacional"
+## "infoMenu"
 
 A nivell d'objecte el menú informacional serà una referencia als objectes de catàleg de tipus Menú de pantalles o formularis. Al igual que l'anterior podem tenir múltiples subfamilies que usin el mateix menú de pantalles i per tant el fem reutilitzable.
+Lo hago múltiple para el caso del TG que pueda definir unas pantallas corporativas que todos tenga visibilidad y puedan añadir esas a todo el mundo y una vista específica con las pantallas específicas de mi caso de uso.
 
 ```json
 
-{
- "family": "CONF",
- "subfamily": "INFORM",
- "configID": "CONF_INFORM_00024",
- "vMajor": 5,
- "VMinor": "X"
-}
+[
+ {
+  "family": "CONF",
+  "subfamily": "INFORM",
+  "functionalId": "CONF_INFORM_00024",
+  "version": 5.x
+ },
+
+ {
+  "family": "CONF",
+  "subfamily": "INFORM",
+  "functionalId": "CONF_INFORM_00025",
+  "version": 5.x
+ }
 
 ```
 
-## menuVistes
+## viewMenu
+
 Defineix l'objecte vistes, normalment la família hauria de tenir definir un objecte i per tant aquest es podria configurar associat al codi de la Familia o al codi de la subfamilia si es que es vol definir per la subfamilia en concret. Una subfamilia només pot tenir una configuració. Podriem establir un patró que sigui o bé tinc configurada una referencia a la Familia o bé la tinc a la subfamilia.
 
 ```json
@@ -162,14 +170,14 @@ Defineix l'objecte vistes, normalment la família hauria de tenir definir un obj
 {
  "family": "CONF",
  "subfamily": "SECPOL",
- "configID": "CONF_SECPOL_CODFAM",
- "vMajor": 5,
- "VMinor": "X"
+ "functionalId": "CONF_SECPOL_CODFAM",
+ "version": 5.x
 }
 
 ```
 
-## "menuAddicionals" : {}
+## "additionalMenu" : {}
+
 Objecto pendiente de definir....proposo una referencia a un menú de tasques o fases adicionals que bàsicament haurà de contenir la info per llençar un flux de LogicApp que no generi expedient. Caldrà saber quina info necessitem tenir per fer aquesta crida a nivell de LogicApp entenc que seria un ID de Wrkflow potser de fases i necessitem un catàleg de FAses de logicApp a banda del catàled de workflows.
 
 ```json
@@ -178,8 +186,7 @@ Objecto pendiente de definir....proposo una referencia a un menú de tasques o f
  "family": "CONF",
  "subfamily": "ADICION",
  "configID": "CONF_ADICION_xxxxx",
- "vMajor": 5,
- "VMinor": "X"
+ "version": 5.x
 }
 
 ```
@@ -468,7 +475,7 @@ El search simple actual és així, bàsicament la llista dels atributs sobre els
 	],
 ```
 
-##   "commonData" {}
+##   "header" {}
 
 Són els atributs que apareixen aquí en la capçalera i que cada subfamília pot configurar.
 
@@ -476,79 +483,69 @@ Són els atributs que apareixen aquí en la capçalera i que cada subfamília po
 
 ```json
 
-"commonData" : [{
+"commonData" : [
+				{
+					"label": null,
+					"name": "functionalId",
+					"type": "text",
+					"format": null
+				},
+				{
+					"label": null,
+					"name": "name",
+					"type": "text",
+					"format": null
+				},
+				{
+					"label": "Estat",
+					"name": "status",
+					"type": "text",
+					"format": null
+				},
+				{
+					"label": "Data de creació",
+					"name": "createdAt",
+					"type": "date",
+					"format": "dd/MM/yyyy"
+				}
+			]
+		}
 
-       "name": "codi de 'atribut, per exemple data.sancio.estat",
-       "label": "Label que volem que aparegui davant del valor",
-       "component": "datepicker",
-       "placeholder": "dd/mm/yyyy",
-       "size": "s",
-       "position": 5
-   }
-]
 ```  
 
 
 A nivell de dades actualment s'estan guardant aquí dins del configuration :
 
 ```json
-	"commonData": [
-		{
-			"attributeId": 27,
-			"name": "codExpedient",
-			"label": "Codi expedient sancionador",
-			"size": "s",
-			"component": "input",
-			"position": 1,
-			"disabled": true
-		},
-		{
-			"attributeId": 1,
-			"name": "titolExpedient",
-			"label": "Títol expedient",
-			"size": "m",
-			"component": "input",
-			"position": 2,
-			"disabled": true
-		},
-		{
-			"attributeId": 999,
-			"name": "status",
-			"label": "Estat",
-			"size": "s",
-			"component": "input",
-			"position": 3,
-			"disabled": true
-		},
-		{
-			"attributeId": 10000,
-			"name": "materiaSancionadoraCabecera",
-			"label": "Matèria sancionadora",
-			"size": "s",
-			"component": "input",
-			"position": 4,
-			"disabled": true
-		},
-		{
-			"attributeId": 65,
-			"name": "dataInfraccio",
-			"label": "Data infracció",
-			"component": "datepicker",
-			"placeholder": "dd/mm/yyyy",
-			"size": "s",
-			"position": 5,
-			"disabled": true
-		},
-		{
-			"attributeId": 1301,
-			"name": "sectorFraus",
-			"label": "Sector fraus",
-			"component": "input",
-			"size": "s",
-			"position": 6,
-			"disabled": false
-		}
-	]
+{
+          "header": [
+				{
+					"label": null,
+					"name": "functionalId",
+					"type": "text",
+					"format": null
+				},
+				{
+					"label": null,
+					"name": "name",
+					"type": "text",
+					"format": null
+				},
+				{
+					"label": "Estat",
+					"name": "status",
+					"type": "text",
+					"format": null
+				},
+				{
+					"label": "Data de creació",
+					"name": "createdAt",
+					"type": "date",
+					"format": "dd/MM/yyyy"
+				}
+			]
+
+}
 
 ```
 
