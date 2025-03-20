@@ -51,8 +51,8 @@ Són les dades que tal qual es guarden a la BBDD al crear-se la instancia d'obje
    "users" : [""]   "opcional, si es vol que es creï l'objecte amb un usuari assignat concret sempre"
  
    "tags" : [""],   "opcional, Tags inicials amb que es vulgui inicialitzar l'objecte en la seva creació"
-   "state": "",    "Estat tècnic que només serveix per saber si la instancia està operativa o arxivada i per tant no cercable [enProces/actiu/arxivat]"
-   "status": "",   "opcional -> Estat Funcional cercable que dependrà del workflow i per tant depenent de cada Familia",
+   "status": "",    "Estat tècnic que només serveix per saber si la instancia està operativa o arxivada i per tant no cercable [enProces/actiu/arxivat]"
+   "state": "",   "opcional -> Estat Funcional cercable que dependrà del workflow i per tant depenent de cada Familia",
    "data": {"dato1":"value1", "dato2":"value2"}
 
 }
