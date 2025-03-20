@@ -101,8 +101,8 @@ Tots els objectes (Expedients, registres, catàlegs...) que guardarem dins de l'
                    },
 
    // Campos comunes varias funcionalidades//
-   "state" : "string catalogat: és l'estat tècnic per saber si l'objecte està actiu o arxivat i no apareix en les cerques ("enCurs, actiu, arxivat"),
-   "status": "string catalogat: és l'estat funcional de l'objecte, en el cas dels catàlegs pot estar en curs o publicat o descatalogat",
+   "status" : "string catalogat: és l'estat tècnic per saber si l'objecte està actiu o arxivat i no apareix en les cerques ("enCurs, actiu, arxivat"),
+   "state": "string catalogat: és l'estat funcional de l'objecte, en el cas dels catàlegs pot estar en curs o publicat o descatalogat",
    "tags": ["string llista lliure de tags que farem cercables"],
    "processingMode": "Auto/Manual",
    "relationshipExpedients": "creo que lo usa la funcionalidad de expedientes relacionados",
