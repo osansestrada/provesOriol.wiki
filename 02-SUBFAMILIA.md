@@ -378,9 +378,13 @@ En la pantalla, la majoria de camps excepte el taskName són opcionals. Caldrà 
 ```json
 {
   [
-   "taskName" : "name únic de la tasca en el flux sobre el que s'aplica la customització"
-   "newLabel" "Informat en cas de que es vulgui posar un nou label a la tasca"
+   "taskName" : "name únic de la tasca en el flux sobre el que s'aplica la customització",
+   "newLabel" : "Informat en cas de que es vulgui posar un nou label a la tasca",
+   "type" : "element de la llista de types d'extensions --> Carpeta",
+   "subtype" : "element de la llista de subtypes d'extensions ---> Requeriment doc"
    "auto" : "AUTO/MANUAL - informat si es vol modificar l'automatisme",
+   "multiple": true/false - Indica si la tasca es o no multiple si l'extensió ho permet,
+   "opcional" : true/false - Indica si la tasca es obligatoria o opcional,
    "revisar si hi ha més atributs susceptibles de customitzar":"",
   
    "customTaskPoliciee" : {
