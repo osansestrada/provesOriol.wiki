@@ -517,42 +517,6 @@ Són els atributs que apareixen aquí en la capçalera i que cada subfamília po
 
 ```  
 
-
-A nivell de dades actualment s'estan guardant aquí dins del configuration :
-
-```json
-{
-          "header": [
-				{
-					"label": null,
-					"name": "functionalId",
-					"type": "text",
-					"format": null
-				},
-				{
-					"label": null,
-					"name": "name",
-					"type": "text",
-					"format": null
-				},
-				{
-					"label": "Estat",
-					"name": "status",
-					"type": "text",
-					"format": null
-				},
-				{
-					"label": "Data de creació",
-					"name": "createdAt",
-					"type": "date",
-					"format": "dd/MM/yyyy"
-				}
-			]
-
-}
-
-```
-
 ## Gestió documental (dins de config
 Conjunt d'atributs que aplica només en el cas dels objectes de tipus expedient.
 Tenim tres taules de referencia, la de productors, la de òrgans i la dels codis de classificació.
@@ -567,7 +531,8 @@ Codi organ (agencyID): ??
         "producerId": "PRE",
         "agencyId": "6",
         "classificationCode": "Codi de la serie documental",
-        "numDiesArxivat": 30 
+        "numDiesArxivat": 30,
+        "anysEspaiDoc": 10
   }
 
 ----> Afegir el temps de caducitat espaiDOC i el codiOrganismePICA per consums PICA a aplicar a tot els serveis.
