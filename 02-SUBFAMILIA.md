@@ -532,6 +532,7 @@ Codi organ (agencyID): ??
         "agencyId": "6",
         "classificationCode": "Codi de la serie documental",
         "numDiesArxivat": 30,
+        "codiDirCorp": "1DPED000 codi del departament que s'usa per les crides a PICA de diferents serveis",
         "anysEspaiDoc": 10
   }
 
