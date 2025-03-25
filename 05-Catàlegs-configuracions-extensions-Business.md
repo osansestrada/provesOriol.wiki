@@ -13,9 +13,9 @@ El flux que se sol configurar per tot nou catàleg d'extension és el flux Base 
 
 Els Estat funcionals dels catàlegs tan a nivell de creació com de canvis de versions són :
 
-* En curs ---> El catàleg està en el procés de creació i no volem que es vegi per a ser usat
-* En proves (Publicat PRE) ---> El catàleg és accessible a PRE per a proves però no s'ha desplegat a PRO.
-* Descartat ----> El catàleg s'ha descartat i no és accessible per ser usat.
+* En curs ---> El catàleg està en el procés de creació i no volem que es vegi per a ser usat. No existeix a PRODUCCIÓ.
+* En proves (Publicat PRE) ---> El catàleg és accessible a PRE per a proves però no s'ha desplegat a PRO. 
+* Descartat ----> El catàleg s'ha descartat i no és accessible per ser usat. No ha arribat a PRODUCCIÓ.
 * Publicat --> S'ha enviat a Producció per a que sigui usat.
 * Descatalogat ---> S'ha enviat a PRODUCCIÓ per a que aparegui descatalogat.
 
