@@ -1,6 +1,10 @@
 # Introducció
 
-## Exemple Configuració lligat a tasca
+L'extensió de Pagaments té una configuració bàsica que aplica a la subfamilia i una configuració a nivell de les diferents tasques que podria ser comú a N subfamilies.
+
+Per tant l'esquema de relació és semblant
+
+## Configuració lligada a Tasca tipus Pagament No domiciliat
 
 ```json
 {
@@ -48,6 +52,55 @@
 
 
 ```
+## Configuració lligada a Tasca tipus Pagament DOMICILIAT
+
+```json
+
+    {
+      "_id": {
+        "$numberLong": "37"
+      },
+      "name": "pagamentDomiciliat",
+      "title": "Pagament domiciliat",
+      "description": "Activitats per al pagament domiciliat",
+      "type": "Activity",
+      "config": {
+        "phase": "A",
+        "amountProposed": [
+          "importTotalProposat",
+          "importTotalProposatReconeixement",
+          "importTotalProposatAvancat",
+          "importTotalProposatReconeixementiAvancat"
+        ],
+        "subject": "",
+        "origin": [
+          "SANCIO"
+        ],
+        "subPhase": "AA",
+        "description": "",
+        "amountRequired": "importTotalRequerit",
+        "paymentType": "D",
+        "fullAutoCommit": true,
+        "sendRequeriment": true,
+        "notificationSearchPath": "pagament",
+        "denominacio": "Pagament autoliquidació domiciliat",
+        "relateNotificationLocked": false,
+        "term": 10,
+        "relateNotification": true
+      },
+      "grade": "required",
+      "activityType": "pagament",
+      "avisos": [
+        {
+          "tipus": "Conciliació",
+          "descripcio": "La conciliació del pagament ens indica que el seu estat és %s",
+          "esdeveniment": "Recepció d'un estat final des de GIDECAT"
+        }
+      ]
+    }
+
+```
+
 ## Configuració lligada a Tasca tipus Anulació pagament
 
 
