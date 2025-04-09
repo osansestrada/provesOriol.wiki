@@ -3,6 +3,7 @@
 L'extensió de Pagaments té una configuració bàsica que aplica a la subfamilia i una configuració a nivell de les diferents tasques que podria ser comú a N subfamilies.
 
 Per tant l'esquema de relació és semblant a l'extensió de Notificacions
+![image](https://github.com/user-attachments/assets/5dfd9fc1-6210-4530-a62e-10cc3f2e27a3)
 
 
 # Configuració lligada a subfamília
