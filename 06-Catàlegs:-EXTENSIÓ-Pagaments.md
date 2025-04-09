@@ -99,9 +99,6 @@ NOTA: actualment a nivell de SUBFAMILIA també s'agafen les dades per saber cont
 ```json
 
     {
-      "_id": {
-        "$numberLong": "37"
-      },
       "name": "pagamentDomiciliat",
       "title": "Pagament domiciliat",
       "description": "Activitats per al pagament domiciliat",
