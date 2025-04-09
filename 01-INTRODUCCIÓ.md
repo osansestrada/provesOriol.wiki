@@ -150,14 +150,6 @@ El "data" és per tant el lloc on aquella instancia d'aquell objecte agafa senti
 
 L'atribut specificMetada incorporarà dades de metadada específiques d'aquell objecte, en el cas dels expedients hi solem incloure la metadada relacionada amb gestió documental.
 
-# Definició d'un nou tipus d'objecte de catàleg
-
-Quan es crea una nova extensió o en les pròpies definicions dels objectes bàsics o core de catàlegs, s'ha de crear el METAMODEL de tipus subfamila de configuració que ens vagi definint com seran les instancies d'aquest nou objecte de catàleg. Aquest METAMODEL de subfamilia és una definició que controla el propietari del catàleg i que com diem defineix tan el workflow de creació del mateix com l'estructura de dades que el defineixen. 
-
-El flux que se sol configurar per tot nou catàleg d'extensions serà el flux Base senzill de configuració que té aquesta definició amb una tasca de dades genèriques i una pantalla de dades específiques que en paral·lel es pot anar modificant mentre es passa a PROVES.
-
-![image](https://github.com/user-attachments/assets/2342c589-4807-467c-a596-a763af9da698)
-
 
 ## Cicle de vida d'un catàleg
 
