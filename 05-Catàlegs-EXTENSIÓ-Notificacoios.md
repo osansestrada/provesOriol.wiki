@@ -1,9 +1,5 @@
 # Introducció
 
-
-
-# Catàleg extensió Notificacions
-
 El model de dades associat a les notificions té dades lligades a la subfamilia i dades lligades a la tasca:
 ![image](https://github.com/user-attachments/assets/a72242aa-a0ff-451f-a2b0-55c4a08acbd7)
 
