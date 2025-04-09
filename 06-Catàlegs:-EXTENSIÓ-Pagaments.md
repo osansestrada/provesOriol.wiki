@@ -230,27 +230,4 @@ NOTA: actualment a nivell de SUBFAMILIA també s'agafen les dades per saber cont
   ],
 
 ```
-
-
-
-## Configuració comú
-
-```json
-  "gsitConfig": {
-    "petitioner": "1DPAG000",
-    "procedure": "AGRS06",
-    "version": "202301",
-    "modality": "SANC"
-  },
-  "gidecatConfig": [
-    {
-      "_id": 0,
-      "codeATC": "9117",
-      "incomeConcept": "39003680",
-      "functionalScope": "050",
-      "territorialScope": "CAT",
-      "conceptDesc": "Sanció IF/IN Incendis forestals",
-      "functionalScopeDesc": "Secretaria general",
-      "territorialScopeDesc": "Catalunya",
-    }
   
