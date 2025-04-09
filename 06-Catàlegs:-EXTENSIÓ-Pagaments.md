@@ -2,7 +2,49 @@
 
 L'extensió de Pagaments té una configuració bàsica que aplica a la subfamilia i una configuració a nivell de les diferents tasques que podria ser comú a N subfamilies.
 
-Per tant l'esquema de relació és semblant
+Per tant l'esquema de relació és semblant a l'extensió de Notificacions
+
+
+# Configuració lligada a subfamília
+
+```json
+  "gidecatConfig": [
+    {
+      "_id": 0,
+      "codeATC": "91X7",
+      "incomeConcept": "39003XXX",
+      "functionalScope": "47",
+      "territorialScope": "CAT",
+      "conceptDesc": "Sanció XXXXXX",
+      "functionalScopeDesc": "Ramaderia",
+      "territorialScopeDesc": "Catalunya",
+      "_class": "cat.gencat.ctti.tf.commons.resource.GidecatConfigResource"
+    },
+    {
+      "_id": 1,
+      "codeATC": "91X7",
+      "incomeConcept": "39003XXX",
+      "functionalScope": "47",
+      "territorialScope": "CAT",
+      "conceptDesc": "Sanció VVVVVV",
+      "functionalScopeDesc": "Ramaderia",
+      "territorialScopeDesc": "Catalunya",
+      "_class": "cat.gencat.ctti.tf.commons.resource.GidecatConfigResource"
+    }
+
+```
+NOTA: actualment a nivell de SUBFAMILIA també s'agafen les dades per saber contra quin tràmit GSIT s'ha de gestionar el requeriment de pagament però segurament això hauria de ser una configuració de tasca ja que amb els expedients MUlticarpeta, els requeriments de pagament haurien de poder-se fer contra diferents carpetes.
+
+```json
+"gsitConfig": {
+    "petitioner": "1DPAG000",
+    "procedure": "AGRS05",
+    "version": "202201",
+    "modality": "SANC"
+  }
+```
+
+# Configuració lligada a Tasques
 
 ## Configuració lligada a Tasca tipus Pagament No domiciliat
 
