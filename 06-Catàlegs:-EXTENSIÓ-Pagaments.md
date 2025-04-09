@@ -72,7 +72,7 @@ NOTA: actualment a nivell de SUBFAMILIA també s'agafen les dades per saber cont
         ],
         "subPhase": "AA",
         "description": "",
-        "amountRequired": "importTotalRequerit",
+        "amountRequired": "importTotalRequerit", //o el amopunt Requeired o el proposed estan obsolets.
         "paymentType": "C",
         "fullAutoCommit": true,
         "sendRequeriment": true,
@@ -161,7 +161,7 @@ NOTA: actualment a nivell de SUBFAMILIA també s'agafen les dades per saber cont
         "subPhase": "LRESOLUCIO",
         "description": "",
         "amountRequired": "sumatorioInfraccionsLectura",
-        "infraccions": [
+        "infraccions": [ //revisar què fa això ja que sembla molt lligat a SANCIONS.
           "Lleu",
           "Greu",
           "Molt Greu"
@@ -192,7 +192,7 @@ NOTA: actualment a nivell de SUBFAMILIA també s'agafen les dades per saber cont
 
 ```json
 
-{
+{ //revisar perquè la configuració és tan complexa per anul.lar un pagament
       "name": "anulacioPagament",
       "title": "Anul-lació del pagament",
       "description": "Anul-lació del pagament",
