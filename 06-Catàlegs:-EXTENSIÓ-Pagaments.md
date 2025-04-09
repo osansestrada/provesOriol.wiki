@@ -50,8 +50,14 @@ NOTA: actualment a nivell de SUBFAMILIA també s'agafen les dades per saber cont
 ## Configuració lligada a Tasca tipus Pagament No domiciliat
 
 ```json
-{
- {
+    {
+      "_id": {
+        "$numberLong": "38"
+      },
+      "name": "pagamentNoDomiciliat",
+      "title": "Pagament no domiciliat",
+      "description": "Pagament no domiciliat",
+      "type": "Activity",
       "config": {
         "phase": "A",
         "amountProposed": [
@@ -60,43 +66,36 @@ NOTA: actualment a nivell de SUBFAMILIA també s'agafen les dades per saber cont
           "importTotalProposatAvancat",
           "importTotalProposatReconeixementiAvancat"
         ],
-        "subject": "Pagament amb reducció",
+        "subject": "",
         "origin": [
           "SANCIO"
         ],
         "subPhase": "AA",
         "description": "",
         "amountRequired": "importTotalRequerit",
-        "codIngres": {
-          "campoReferencia": "materiaSancionadoraCabecera",
-          "valorCalculado": {
-            "Incendis": "0"
-          }
-        },
-        "notificationSearchPath": "pagament",
         "paymentType": "C",
         "fullAutoCommit": true,
         "sendRequeriment": true,
+        "notificationSearchPath": "pagament",
         "denominacio": "Pagament autoliquidació no domiciliat",
         "notification": "pagament$notificacioCartaPagamentAutoliquidacio",
         "relateNotificationLocked": false,
         "term": 10,
-        "relateNotification": true,
-        "entity": "pagament"
+        "relateNotification": true
       },
+      "grade": "required",
+      "activityType": "pagament",
       "avisos": [
         {
           "tipus": "Conciliació",
           "descripcio": "La conciliació del pagament ens indica que el seu estat és %s",
           "esdeveniment": "Recepció d'un estat final des de GIDECAT"
         }
-      ]  
-}
-
+      ]
+    }
 
 ```
-## Configuració lligada a Tasca tipus Pagament DOMICILIAT
-
+## Configuració lligada a Tasca tipus Pagament Domiciliat
 ```json
 
     {
