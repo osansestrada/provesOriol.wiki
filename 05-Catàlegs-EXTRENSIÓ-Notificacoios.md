@@ -1,34 +1,6 @@
 # Introducció
 
-Quan es crea una nova extensió s'ha de crear un nou catàleg per permetre donar d'alta les instancies de configuracions que admet l'extensió per les diferents operacions que posa a disposició l'activitat.
 
-Per tant, caldrà crear el METAMODEL de la subfamila de configuració de les noves extensions que es vagin definint. Aquest catàleg és un contracte que gestiona l'extensió i l'extensió n'és el propietari i per tant qui el pot modificar en tot moment.
-
-El flux que se sol configurar per tot nou catàleg d'extension és el flux Base senzill de configuració que té aquesta definició amb una tasca de dades genèriques i una pantalla de dades específiques que en paral·lel es pot anar modificant mentre es passa a PROVES.
-
-![image](https://github.com/user-attachments/assets/2342c589-4807-467c-a596-a763af9da698)
-
-
-## Cicle de vida d'un catàleg
-
-Els Estat funcionals dels catàlegs tan a nivell de creació com de canvis de versions són :
-
-* En curs ---> El catàleg està en el procés de creació i no volem que es vegi per a ser usat. No existeix a PRODUCCIÓ.
-* En proves (Publicat PRE) ---> El catàleg és accessible a PRE per a proves però no s'ha desplegat a PRO. 
-* Descartat ----> El catàleg s'ha descartat i no és accessible per ser usat. No ha arribat a PRODUCCIÓ.
-* Publicat --> S'ha enviat a Producció per a que sigui usat.
-* Descatalogat ---> S'ha enviat a PRODUCCIÓ per a que aparegui descatalogat.
-
-Com els catàlegs treballen amb versions hi ha una dada genèrica que indica si la versió és l'actual o no (isCurrent: true/false).
-
-Recordatori estats tècnics que apliquen a tots els objectes:
-
-* Actiu ---> L'objecte és visible en les cerques.
-* Arxivat ---> L'objecte s'arxiva i no és visible en les cerques habituals...hauria d'arrastrar totes les versions si n'hi ha i el procés hauria d'acabar en un ESBORRAT físic de l'objecte.
-
-NOTA IMPORTANT: els fluxes de catàlegs corporatius tenen en compte aquests estats en el flux. És important que si no s'usen els fluxos corporatius qui dissenyi aquests fluxes tingui en compte els estats pels quals el sistema actua sobre uns estats concrets.
-
-A continuació mostrem els diferents catàlegs existents i les dades que ens caldrà definir en una o més pantalles del formsIO
 
 # Catàleg extensió Notificacions
 
