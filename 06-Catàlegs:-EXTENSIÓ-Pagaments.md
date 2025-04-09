@@ -47,7 +47,7 @@ NOTA: actualment a nivell de SUBFAMILIA també s'agafen les dades per saber cont
 
 # Configuració lligada a Tasques
 
-## Configuració lligada a Tasca tipus Pagament No domiciliat
+## Configuració lligada a Tasca tipus Pagament No domiciliat Autoliquidació
 
 ```json
     {
@@ -139,7 +139,54 @@ NOTA: actualment a nivell de SUBFAMILIA també s'agafen les dades per saber cont
     }
 
 ```
-
+## Configuració lligada a Tasca tipus Pagament No domiciliat LIQUIDACIÓ
+```json
+    {
+      "name": "pagament",
+      "title": "Pagament",
+      "description": "Pagament",
+      "type": "Activity",
+      "config": {
+        "phase": "L",
+        "amountProposed": [
+          "importTotalProposat",
+          "importTotalProposatReconeixement",
+          "importTotalProposatAvancat",
+          "importTotalProposatReconeixementiAvancat"
+        ],
+        "subject": "",
+        "origin": [
+          "SANCIO"
+        ],
+        "subPhase": "LRESOLUCIO",
+        "description": "",
+        "amountRequired": "sumatorioInfraccionsLectura",
+        "infraccions": [
+          "Lleu",
+          "Greu",
+          "Molt Greu"
+        ],
+        "paymentType": "C",
+        "fullAutoCommit": true,
+        "sendRequeriment": true,
+        "notificationSearchPath": "pagament",
+        "denominacio": "Pagament liquidació resolució",
+        "notification": "pagament$notificacioCartaPagamentLiquidacio",
+        "relateNotificationLocked": false,
+        "term": 10,
+        "relateNotification": true
+      },
+      "grade": "required",
+      "activityType": "pagament",
+      "avisos": [
+        {
+          "tipus": "Conciliació",
+          "descripcio": "La conciliació del pagament ens indica que el seu estat és %s",
+          "esdeveniment": "Recepció d'un estat final des de GIDECAT"
+        }
+      ]
+    }
+```
 ## Configuració lligada a Tasca tipus Anulació pagament
 
 
