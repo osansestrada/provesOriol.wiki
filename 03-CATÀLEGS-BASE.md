@@ -181,7 +181,9 @@ Pel cas de les pantalles en que escollim un valor, hauríem de poder escollir no
       "taulaValors" :
 
         [
-         {"key": "codiDescriptiu",
+         {
+         "id": "Id tècnic seqüencial", 
+         "key": "codiDescriptiu",
          "value": "descripció",
          "validityStartDate" : 1900-12-31T00:00:00.000+00:00,
          "validityEndDate" : 2100-12-31T00:00:00.000+00:00
