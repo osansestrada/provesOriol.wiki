@@ -552,3 +552,130 @@ Eliminar un objecte sencer de l'array basant-se en una condició.
 // Actualització: { $pull: { "items": { "product_id": "B2" } } }
 db.collection.updateOne({ "id_cistella": "CART99" }, { $pull: { "items": { "product_id": "B2" } } });
 ```
+
+D'acord, afegim un nou apartat que analitza l'efecte de l'opció `upsert: true` en cada un dels escenaris d'actualització definits anteriorment a MongoDB.
+
+```markdown
+# Tipus d'Actualitzacions de Dades en JSON (amb exemples MongoDB)
+
+... (Contingut anterior de l'1 al 6) ...
+
+---
+
+## 7. Comportament amb Upsert (`upsert: true`) a MongoDB
+
+L'opció `upsert: true` en les operacions d'actualització de MongoDB (`updateOne`, `updateMany`, `findAndModify`, `findOneAndUpdate`, `findOneAndReplace`) té un comportament específic:
+*   Si el filtre (`filter`) troba un o més documents, s'aplica l'actualització com s'ha descrit anteriorment (al primer document trobat per `updateOne` o `findOneAndUpdate`, o a tots per `updateMany`).
+*   Si el filtre **no troba cap document**, MongoDB **insereix un nou document**. Aquest nou document es crea combinant els camps del **filtre d'igualtat** amb els camps aplicats per l'operador d'actualització (`$set`, `$push`, etc.).
+
+Analitzem com afecta això a cada cas:
+
+### 7.1. Upsert en Actualització d'Atribut Simple (Cas 1)
+
+*   **Operació Original:** `db.collection.updateOne({ "id": 123 }, { $set: { "actiu": false } });`
+*   **Amb Upsert:** `db.collection.updateOne({ "id": 123 }, { $set: { "actiu": false } }, { upsert: true });`
+*   **Comportament si `id: 123` NO existeix:** MongoDB crearà un nou document. Combinarà el filtre (`id: 123`) amb el `$set` (`actiu: false`).
+*   **Document Creat:** `{ "_id": ObjectId("..."), "id": 123, "actiu": false }`
+*   **Anàlisi:** Simplifica. Permet crear el document amb el valor inicial desitjat si no existeix, o actualitzar-lo si ja hi és, en una sola operació. És un ús molt comú i eficient de `upsert`.
+
+### 7.2. Upsert en Actualització d'Array Simple
+
+#### 7.2.1. Substitució Completa (Cas 2.1)
+
+*   **Operació Original:** `db.collection.updateOne({ "id_usuari": 456 }, { $set: { "etiquetes": ["inactiu", "arxivat"] } });`
+*   **Amb Upsert:** `db.collection.updateOne({ "id_usuari": 456 }, { $set: { "etiquetes": ["inactiu", "arxivat"] } }, { upsert: true });`
+*   **Comportament si `id_usuari: 456` NO existeix:** Es crearà un nou document.
+*   **Document Creat:** `{ "_id": ObjectId("..."), "id_usuari": 456, "etiquetes": ["inactiu", "arxivat"] }`
+*   **Anàlisi:** Simplifica. Assegura que l'usuari existeixi amb aquelles etiquetes exactes, creant-lo si és necessari.
+
+#### 7.2.2. Addició d'Elements (Cas 2.2)
+
+*   **Operació Original:** `db.collection.updateOne({ "id_usuari": 456 }, { $addToSet: { "etiquetes": "newsletter" } });`
+*   **Amb Upsert:** `db.collection.updateOne({ "id_usuari": 456 }, { $addToSet: { "etiquetes": "newsletter" } }, { upsert: true });`
+*   **Comportament si `id_usuari: 456` NO existeix:** Es crearà un nou document. L'operador `$addToSet` (o `$push`) aplicat a un camp inexistent el crea com un array amb l'element especificat.
+*   **Document Creat:** `{ "_id": ObjectId("..."), "id_usuari": 456, "etiquetes": ["newsletter"] }`
+*   **Anàlisi:** Simplifica. Garanteix que l'usuari existeixi i que tingui l'etiqueta (creant l'usuari i l'array si cal).
+
+### 7.3. Upsert en Actualització d'Objecte Complex
+
+#### 7.3.1. Substitució Completa (Cas 3.1)
+
+*   **Operació Original:** `db.collection.updateOne({ "id_comanda": 789 }, { $set: { "detalls_enviament": { ... } } });`
+*   **Amb Upsert:** `db.collection.updateOne({ "id_comanda": 789 }, { $set: { "detalls_enviament": { ... } } }, { upsert: true });`
+*   **Comportament si `id_comanda: 789` NO existeix:** Es crearà un nou document.
+*   **Document Creat:** `{ "_id": ObjectId("..."), "id_comanda": 789, "detalls_enviament": { ... } }` (amb el nou objecte)
+*   **Anàlisi:** Simplifica. Assegura que la comanda existeixi amb els detalls d'enviament especificats.
+
+#### 7.3.2. Fusió (Merge) (Cas 3.2)
+
+*   **Operació Original:** `db.collection.updateOne({ "id_comanda": 789 }, { $set: { "detalls_enviament.ciutat": "Girona", "detalls_enviament.telefon_contacte": "..." } });`
+*   **Amb Upsert:** `db.collection.updateOne({ "id_comanda": 789 }, { $set: { "detalls_enviament.ciutat": "Girona", "detalls_enviament.telefon_contacte": "..." } }, { upsert: true });`
+*   **Comportament si `id_comanda: 789` NO existeix:** Es crearà un nou document. La notació de punt crearà l'estructura anidada necessària.
+*   **Document Creat:** `{ "_id": ObjectId("..."), "id_comanda": 789, "detalls_enviament": { "ciutat": "Girona", "telefon_contacte": "..." } }`
+*   **Anàlisi:** Simplifica. Permet inicialitzar una comanda amb camps específics dins d'un objecte anidat, fins i tot si la comanda no existia prèviament.
+
+### 7.4. Upsert en Actualització d'Array d'Objectes
+
+#### 7.4.1. Substitució Completa (Cas 4.1)
+
+*   **Operació Original:** `db.collection.updateOne({ "id_projecte": "PROJ01" }, { $set: { "tasques": [ ... ] } });`
+*   **Amb Upsert:** `db.collection.updateOne({ "id_projecte": "PROJ01" }, { $set: { "tasques": [ ... ] } }, { upsert: true });`
+*   **Comportament si `id_projecte: "PROJ01"` NO existeix:** Es crearà un nou document.
+*   **Document Creat:** `{ "_id": ObjectId("..."), "id_projecte": "PROJ01", "tasques": [ ... ] }` (amb el nou array de tasques)
+*   **Anàlisi:** Simplifica. Assegura que el projecte existeixi amb exactament aquestes tasques.
+
+#### 7.4.2. Addició d'Objectes (Cas 4.2)
+
+*   **Operació Original:** `db.collection.updateOne({ "id_projecte": "PROJ01" }, { $push: { "tasques": { ... } } });`
+*   **Amb Upsert:** `db.collection.updateOne({ "id_projecte": "PROJ01" }, { $push: { "tasques": { ... } } }, { upsert: true });`
+*   **Comportament si `id_projecte: "PROJ01"` NO existeix:** Es crearà un nou document, i `$push` crearà l'array `tasques` amb el nou objecte.
+*   **Document Creat:** `{ "_id": ObjectId("..."), "id_projecte": "PROJ01", "tasques": [ { ... } ] }` (amb la tasca nova)
+*   **Anàlisi:** Simplifica. Assegura que el projecte existeixi i contingui la tasca indicada (creant el projecte i l'array si cal).
+
+#### 7.4.3. Actualització d'Objectes Específics (Cas 4.3.1 i 4.3.2)
+
+*   **Operacions Originals:** Utilitzen `arrayFilters` per identificar l'element dins l'array.
+    *   `updateOne({ "id_projecte": "PROJ01", "tasques.id": 2 }, { $set: { "tasques.$[elem]": ... } }, { arrayFilters: ..., upsert: true });`
+    *   `updateOne({ "id_projecte": "PROJ01", "tasques.id": 2 }, { $set: { "tasques.$[elem].estat": ... } }, { arrayFilters: ..., upsert: true });`
+*   **Comportament si `id_projecte: "PROJ01"` NO existeix (o cap projecte compleix `tasques.id: 2`):** MongoDB intentarà crear un nou document basat en el filtre. El filtre conté `"id_projecte": "PROJ01"`. L'element `"tasques.id": 2` és una condició sobre un array *existent*.
+    *   Quan es crea el document nou, només tindrà `id_projecte: "PROJ01"`. **No tindrà un array `tasques` preexistent**.
+    *   L'operador d'actualització (`$set` amb `$[elem]`) depèn que `arrayFilters` trobi un element que coincideixi. Com que l'array `tasques` no existeix en el moment de la inserció (upsert), `arrayFilters` no trobarà res.
+    *   **Resultat probable:** Es crea un document `{ "_id": ObjectId("..."), "id_projecte": "PROJ01" }`, però l'actualització sobre l'element de l'array **no s'aplica**. Això **no** és probablement el que es busca (que seria crear el projecte JA AMB la tasca específica modificada o inserida).
+*   **Document Creat:** `{ "_id": ObjectId("..."), "id_projecte": "PROJ01" }` (l'actualització de la tasca falla en la inserció)
+*   **Anàlisi:** **Complica / No funciona com s'esperaria intuitivament**. L'ús d'`upsert` amb actualitzacions posicionals (`$` o `arrayFilters`) és problemàtic perquè l'element que es vol modificar no existeix en el moment de la creació del document. En aquests casos, és millor:
+    1.  Fer un upsert simple per assegurar que el document principal existeix (p.ex., només amb `id_projecte`).
+    2.  Fer una segona operació d'actualització (sense upsert) per modificar/afegir l'element a l'array.
+    O bé, gestionar la lògica de creació completa a l'aplicació.
+
+### 7.5. Upsert en Eliminació d'Atribut (Cas 5)
+
+*   **Operació Original:** `db.collection.updateOne({ "id": 101 }, { $unset: { "descripcio": "" } });`
+*   **Amb Upsert:** `db.collection.updateOne({ "id": 101 }, { $unset: { "descripcio": "" } }, { upsert: true });`
+*   **Comportament si `id: 101` NO existeix:** Es crearà un nou document només amb els camps del filtre. `$unset` no té efecte durant la creació, ja que el camp `descripcio` no existeix per ser eliminat.
+*   **Document Creat:** `{ "_id": ObjectId("..."), "id": 101 }`
+*   **Anàlisi:** Complicació lleu / Efecte secundari inesperat. Si la intenció era *només* eliminar el camp si existia, fer un upsert pot crear un document nou no desitjat. Si la intenció és "assegurar que el document existeix i que NO té el camp `descripcio`", llavors funciona, però pot ser confús. Normalment, les operacions d'eliminació (`$unset`, `$pull`) no es combinen amb `upsert`.
+
+### 7.6. Upsert en Eliminació d'Element d'Array (Cas 6)
+
+#### 7.6.1 Eliminació per Valor Simple (Cas 6.1)
+
+*   **Operació Original:** `db.collection.updateOne({ "id_config": "C001" }, { $pull: { "permisos": "eliminar" } });`
+*   **Amb Upsert:** `db.collection.updateOne({ "id_config": "C001" }, { $pull: { "permisos": "eliminar" } }, { upsert: true });`
+*   **Comportament si `id_config: "C001"` NO existeix:** Es crearà un nou document `{ "_id": ObjectId("..."), "id_config": "C001" }`. `$pull` no té efecte en la creació.
+*   **Anàlisi:** Similar a `$unset`, complica si la intenció era només eliminar. L'upsert crea un document buit (sense l'array `permisos`).
+
+#### 7.6.2 Eliminació d'Objecte per ID (Cas 6.2)
+
+*   **Operació Original:** `db.collection.updateOne({ "id_cistella": "CART99" }, { $pull: { "items": { "product_id": "B2" } } });`
+*   **Amb Upsert:** `db.collection.updateOne({ "id_cistella": "CART99" }, { $pull: { "items": { "product_id": "B2" } } }, { upsert: true });`
+*   **Comportament si `id_cistella: "CART99"` NO existeix:** Es crearà un nou document `{ "_id": ObjectId("..."), "id_cistella": "CART99" }`. `$pull` no té efecte en la creació.
+*   **Anàlisi:** Igual que l'anterior, complica si la intenció era només eliminar l'element.
+
+### Conclusió sobre Upsert
+
+*   **Simplifica** enormement els casos on es vol **definir o afegir** informació (amb `$set`, `$push`, `$addToSet`), assegurant que el document existeix amb l'estat desitjat. Funciona bé per a camps simples, objectes complets, arrays complets i addicions a arrays/objectes.
+*   **Complica o no funciona intuïtivament** quan l'actualització depèn de l'**existència prèvia d'estructura dins el document**, com és el cas de les actualitzacions posicionals en arrays (`arrayFilters`, `$`).
+*   **Generalment no és adequat** per a operacions que tenen com a objectiu principal l'**eliminació** (`$unset`, `$pull`), ja que l'efecte secundari de crear un document pot ser no desitjat.
+
+Cal avaluar cas per cas si el comportament d'`upsert` s'alinea amb la lògica de negoci desitjada quan el document no existeix.
+```
