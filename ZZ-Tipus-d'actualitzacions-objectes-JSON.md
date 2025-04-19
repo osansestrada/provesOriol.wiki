@@ -1,10 +1,9 @@
 
-
 JSON (JavaScript Object Notation) és un format lleuger d'intercanvi de dades, àmpliament utilitzat en aplicacions web i API. Sovint, necessitem modificar dades existents en format JSON. Aquest document descriu diferents tipus d'actualitzacions que es poden realitzar sobre una estructura JSON, amb exemples pràctics i la seva correspondència amb operacions d'actualització de MongoDB, utilitzant l'opció `upsert` quan és beneficiós.
 
 Suposem que tenim una col·lecció MongoDB anomenada `collection`.
 
-**Nota sobre els exemples:** Als JSON resultants, els valors **actualitzats o afegits** es mostraran en **negreta**. Les **eliminacions** s'indicaran mitjançant un comentari `//` al costat o a la línia corresponent en el JSON final, mostrant l'estat després de l'eliminació.
+**Nota sobre els exemples:** Als JSON resultants, els valors **actualitzats o afegits** es mostraran en **negreta**. Les **eliminacions** s'indicaran mitjançant un comentari `//` al costat o a la línia corresponent en el JSON final, mostrant l'estat després de l'eliminació. El camp `_id` es representa com `"..."` per simplicitat.
 
 ## 1. Actualització d'un Atribut Simple
 
@@ -14,7 +13,7 @@ Canvi del valor d'una clau simple.
 
 ```json
 {
-  "_id": ObjectId("..."),
+  "_id": "...",
   "id": 123,
   "nom": "Producte A",
   "actiu": true,
@@ -28,7 +27,7 @@ Canvi del valor d'una clau simple.
 
 ```json
 {
-  "_id": ObjectId("..."),
+  "_id": "...",
   "id": 123,
   "nom": "Producte A",
   "actiu": **false**, // Valor actualitzat
@@ -62,7 +61,7 @@ Reemplaçar tot l'array.
 
 ```json
 {
-  "_id": ObjectId("..."),
+  "_id": "...",
   "id_usuari": 456,
   "nom": "Anna",
   "etiquetes": ["client", "vip", "promocio"]
@@ -75,7 +74,7 @@ Reemplaçar tot l'array.
 
 ```json
 {
-  "_id": ObjectId("..."),
+  "_id": "...",
   "id_usuari": 456,
   "nom": "Anna",
   "etiquetes": **["inactiu", "arxivat"]** // Array completament substituït
@@ -102,7 +101,7 @@ Afegir nous elements a l'array existent.
 
 ```json
 {
-  "_id": ObjectId("..."),
+  "_id": "...",
   "id_usuari": 456,
   "nom": "Anna",
   "etiquetes": ["client", "vip"]
@@ -115,7 +114,7 @@ Afegir nous elements a l'array existent.
 
 ```json
 {
-  "_id": ObjectId("..."),
+  "_id": "...",
   "id_usuari": 456,
   "nom": "Anna",
   "etiquetes": ["client", "vip", **"newsletter"**] // Element afegit
@@ -148,7 +147,7 @@ Reemplaçar tot l'objecte anidat.
 
 ```json
 {
-  "_id": ObjectId("..."),
+  "_id": "...",
   "id_comanda": 789,
   "producte": "Llibre",
   "detalls_enviament": {
@@ -165,7 +164,7 @@ Reemplaçar tot l'objecte anidat.
 
 ```json
 {
-  "_id": ObjectId("..."),
+  "_id": "...",
   "id_comanda": 789,
   "producte": "Llibre",
   "detalls_enviament": **{
@@ -201,7 +200,7 @@ Actualitzar/afegir camps dins l'objecte anidat.
 
 ```json
 {
-  "_id": ObjectId("..."),
+  "_id": "...",
   "id_comanda": 789,
   "producte": "Llibre",
   "detalls_enviament": {
@@ -218,7 +217,7 @@ Actualitzar/afegir camps dins l'objecte anidat.
 
 ```json
 {
-  "_id": ObjectId("..."),
+  "_id": "...",
   "id_comanda": 789,
   "producte": "Llibre",
   "detalls_enviament": {
@@ -260,7 +259,7 @@ Reemplaçar tot l'array d'objectes.
 
 ```json
 {
-  "_id": ObjectId("..."),
+  "_id": "...",
   "id_projecte": "PROJ01",
   "tasques": [
     {"id": 1, "descripcio": "Disseny inicial", "estat": "Completat"},
@@ -275,7 +274,7 @@ Reemplaçar tot l'array d'objectes.
 
 ```json
 {
-  "_id": ObjectId("..."),
+  "_id": "...",
   "id_projecte": "PROJ01",
   "tasques": **[
     {"id": 3, "descripcio": "Revisió QA", "estat": "Pendent"},
@@ -308,7 +307,7 @@ Afegir nous objectes a l'array.
 
 ```json
 {
-  "_id": ObjectId("..."),
+  "_id": "...",
   "id_projecte": "PROJ01",
   "tasques": [
     {"id": 1, "descripcio": "Disseny inicial", "estat": "Completat"}
@@ -322,7 +321,7 @@ Afegir nous objectes a l'array.
 
 ```json
 {
-  "_id": ObjectId("..."),
+  "_id": "...",
   "id_projecte": "PROJ01",
   "tasques": [
     {"id": 1, "descripcio": "Disseny inicial", "estat": "Completat"},
@@ -356,7 +355,7 @@ Reemplaçar completament un objecte dins l'array.
 
 ```json
 {
-  "_id": ObjectId("..."),
+  "_id": "...",
   "id_projecte": "PROJ01",
   "tasques": [
     {"id": 1, "descripcio": "Disseny inicial", "estat": "Completat"},
@@ -372,7 +371,7 @@ Reemplaçar completament un objecte dins l'array.
 
 ```json
 {
-  "_id": ObjectId("..."),
+  "_id": "...",
   "id_projecte": "PROJ01",
   "tasques": [
     {"id": 1, "descripcio": "Disseny inicial", "estat": "Completat"},
@@ -411,7 +410,7 @@ Actualitzar camps específics d'un objecte dins l'array.
 
 ```json
 {
-  "_id": ObjectId("..."),
+  "_id": "...",
   "id_projecte": "PROJ01",
   "tasques": [
     {"id": 1, "descripcio": "Disseny inicial", "estat": "Completat"},
@@ -426,7 +425,7 @@ Actualitzar camps específics d'un objecte dins l'array.
 
 ```json
 {
-  "_id": ObjectId("..."),
+  "_id": "...",
   "id_projecte": "PROJ01",
   "tasques": [
     {"id": 1, "descripcio": "Disseny inicial", "estat": "Completat"},
@@ -463,7 +462,7 @@ Eliminar un parell clau-valor complet.
 
 ```json
 {
-  "_id": ObjectId("..."),
+  "_id": "...",
   "id": 101,
   "nom": "Article Temporal",
   "descripcio": "Això s'ha d'eliminar", // Aquest camp s'eliminarà
@@ -477,7 +476,7 @@ Eliminar un parell clau-valor complet.
 
 ```json
 {
-  "_id": ObjectId("..."),
+  "_id": "...",
   "id": 101,
   "nom": "Article Temporal",
   // El camp 'descripcio' ha estat eliminat
@@ -511,7 +510,7 @@ Eliminar un valor concret d'un array simple.
 
 ```json
 {
-  "_id": ObjectId("..."),
+  "_id": "...",
   "id_config": "C001",
   "permisos": ["llegir", "escriure", "eliminar", "compartir"] // "eliminar" es treurà
 }
@@ -523,7 +522,7 @@ Eliminar un valor concret d'un array simple.
 
 ```json
 {
-  "_id": ObjectId("..."),
+  "_id": "...",
   "id_config": "C001",
   "permisos": ["llegir", "escriure", "compartir"] // L'element "eliminar" ha estat eliminat
 }
@@ -549,7 +548,7 @@ Eliminar un objecte sencer de l'array basant-se en una condició.
 
 ```json
 {
-  "_id": ObjectId("..."),
+  "_id": "...",
   "id_cistella": "CART99",
   "items": [
     {"product_id": "A1", "quantitat": 2},
@@ -565,7 +564,7 @@ Eliminar un objecte sencer de l'array basant-se en una condició.
 
 ```json
 {
-  "_id": ObjectId("..."),
+  "_id": "...",
   "id_cistella": "CART99",
   "items": [
     {"product_id": "A1", "quantitat": 2},
