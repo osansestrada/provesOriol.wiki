@@ -5,6 +5,33 @@ Suposem que tenim una col·lecció MongoDB anomenada `collection`.
 
 **Nota sobre els exemples:** Als JSON resultants, els valors **actualitzats o afegits** es mostraran en **negreta**. Les **eliminacions** s'indicaran mitjançant un comentari `//` al costat o a la línia corresponent en el JSON final, mostrant l'estat després de l'eliminació. El camp `_id` es representa com `"..."` per simplicitat.
 
+**TLDR: Recomanació Forta:**
+
+Prioritza la correcció i la seguretat de les dades per sobre de micro-optimitzacions de rendiment hipotètiques.
+
+Utilitza sempre l'actualització de camps individuals amb la notació de punt (tasques.$[elem].camp) quan el teu objectiu sigui fer una actualització parcial i vulguis garantir que no es perdin altres dades existents dins d'aquell element de l'array.
+
+// Mètode SEGUR i RECOMANAT per actualitzar parcialment
+const filtre = { "id_projecte": "PROJ01", "tasques.id": 2 };
+const actualitzacionsParcials = {
+  // Només els camps que vols modificar
+  "tasques.$[elem].descripcio": "Nova Descripció del Desenvolupament",
+  "tasques.$[elem].estat": "En Progrés"
+  // El camp "assignat_a" i qualsevol altre que tingués la tasca id:2 es mantindran
+};
+const opcions = {
+  arrayFilters: [ { "elem.id": 2 } ]
+};
+
+db.collection.updateOne(filtre, { $set: actualitzacionsParcials }, opcions);
+Use code [with caution](https://support.google.com/legal/answer/13505487).
+JavaScript
+Només et plantejaries l'altra opció (reemplaçar tot l'element) si:
+a) Saps amb certesa que l'objecte que passes conté exactament tots els camps que ha de tenir l'element final.
+b) Has fet proves de rendiment en el teu escenari específic sota càrrega i has demostrat una diferència significativa (cosa poc probable).
+
+Per tant, sí, la teva idea d'utilitzar el SET amb el path complet (tasques.$[elem].atribut) és la manera més correcta i segura, i és improbable que notis cap penalització de rendiment significativa respecte a l'altra opció.
+
 ## 1. Actualització d'un Atribut Simple
 
 Canvi del valor d'una clau simple.
