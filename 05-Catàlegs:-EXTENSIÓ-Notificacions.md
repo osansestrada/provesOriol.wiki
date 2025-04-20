@@ -1,6 +1,7 @@
 # Introducció
+L'objectiu d'aquest document no és definir funcionalment l'extensió de Notificacions sinó tan sols proporcionar les capacitats de configuració de que disposaren en el catàleg de configuracions de notificacions.
 
-El model de dades associat a les notificions té dades lligades a la subfamilia i dades lligades a la tasca:
+El model de dades de la configuració de les notificions té dades lligades a la subfamilia i dades lligades a la tasca:
 ![image](https://github.com/user-attachments/assets/a72242aa-a0ff-451f-a2b0-55c4a08acbd7)
 
 
