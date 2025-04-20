@@ -1,4 +1,5 @@
 # Introducció
+L'objectiu d'aquest document no és definir funcionalment l'extensió de Pagaments sinó tan sols proporcionar les capacitats de configuració de que disposaren en el catàleg de configuracions de Pagaments.
 
 L'extensió de Pagaments té una configuració bàsica que aplica a la subfamilia i una configuració a nivell de les diferents tasques que podria ser comú a N subfamilies.
 
