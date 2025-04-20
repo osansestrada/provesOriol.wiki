@@ -30,7 +30,7 @@ Només et plantejaries l'altra opció (reemplaçar tot l'element) si:
 a) Saps amb certesa que l'objecte que passes conté exactament tots els camps que ha de tenir l'element final.
 b) Has fet proves de rendiment en el teu escenari específic sota càrrega i has demostrat una diferència significativa (cosa poc probable).
 
-Per tant, sí, la teva idea d'utilitzar el SET amb el path complet (tasques.$[elem].atribut) és la manera més correcta i segura, i és improbable que notis cap penalització de rendiment significativa respecte a l'altra opció.
+**Per tant, sí, la teva idea d'utilitzar el SET amb el path complet (tasques.$[elem].atribut) és la manera més correcta i segura, i és improbable que notis cap penalització de rendiment significativa respecte a l'altra opció.**
 
 ## 1. Actualització d'un Atribut Simple
 
