@@ -7,6 +7,7 @@ Utilitza sempre l'actualització de camps individuals amb la notació de punt (t
 
 // Mètode SEGUR i RECOMANAT per actualitzar parcialment
 
+```
 const filtre = { "id_projecte": "PROJ01", "tasques.id": 2 };
 const actualitzacionsParcials = {
   // Només els camps que vols modificar
@@ -19,24 +20,11 @@ const opcions = {
 };
 
 db.collection.updateOne(filtre, { $set: actualitzacionsParcials }, opcions);
-Use code [with caution](https://support.google.com/legal/answer/13505487).
-JavaScript
 
-// Mètode SEGUR i RECOMANAT per actualitzar parcialment
-const filtre = { "id_projecte": "PROJ01", "tasques.id": 2 };
-const actualitzacionsParcials = {
-  // Només els camps que vols modificar
-  "tasques.$[elem].descripcio": "Nova Descripció del Desenvolupament",
-  "tasques.$[elem].estat": "En Progrés"
-  // El camp "assignat_a" i qualsevol altre que tingués la tasca id:2 es mantindran
-};
-const opcions = {
-  arrayFilters: [ { "elem.id": 2 } ]
-};
-
-db.collection.updateOne(filtre, { $set: actualitzacionsParcials }, opcions);
+```
 
 Només et plantejaries l'altra opció (reemplaçar tot l'element) si:
+
 a) Saps amb certesa que l'objecte que passes conté exactament tots els camps que ha de tenir l'element final.
 b) Has fet proves de rendiment en el teu escenari específic sota càrrega i has demostrat una diferència significativa (cosa poc probable).
 
