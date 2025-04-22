@@ -7,6 +7,10 @@ Se tiene que definir el fichero de mapeos entre lo que necesitamos que nos entre
 Estos son los datos del TG sobre los que existen las distintas configuraciones de pagos, notificaciones, ecopia etc. Hay que primero tener claro nuestro modelo de configuraciones para saber que mapea contra que atributo.
 ![image](https://github.com/user-attachments/assets/98206218-4583-4765-b6f5-e41eae750503)
 
+Hay una segunda parte de la CONFIGURACIÓN General que son los datos de ARESTA:
+
+![image](https://github.com/user-attachments/assets/4e3b2830-741e-4efa-b92a-95cf57399b7e)
+
 
 # Migració dades de DADES ESPECÏFIQUES. 
 
@@ -20,4 +24,8 @@ En el TG en esta configuración solucionan tres configuraciones del Multifamilia
 
 ![image](https://github.com/user-attachments/assets/faa14958-782d-41a0-b66f-31e4de3eb39d)
 
-# Migració dades de DADES ESPECÏFIQUES. 
+# Migració dades de PLANTILLES
+
+Ens caldrà la llista de plantilles a donar d'alta al nou TG del multifamilia. Caldrà donar-los una nomenclatura per tal de que l'Script sigui més senzill.
+
+
