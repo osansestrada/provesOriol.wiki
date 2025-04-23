@@ -388,49 +388,109 @@ N'hi
 
 
 ### Catàleg Política seguretat d'Objecte
-(permisos d'aplicació lligats al objecte)(CONF_SECOBJ_XXXXXX)
+(permisos d'aplicació lligats al objecte)
 
-El catàleg de polítiques de seguretat permet associar ROLS a permisos d'aplicació. L'usuari haurà d'escollir sobre una agrupació de ROLS i sobre aquesta llista indicar quins permisos tenen. Les polítiques poden ser compartides, per exemple en Tramitador genèric tindrà definit una única llista de rols d'aplicació i a tots ells els concedirà un conjunt de permisos fix. Cada tràmit que faci servir la configuració del Tramitador genèric tindrà associada per defecte aquesta llista de polítiques.
+IMPORTANTE: SOLO hay una única CONFIGURACIÓN FIJA: el CONF_SECOBJ_0000000 que aplica a TODOS LAS SUBFAMILIAS
 
-![image](https://github.com/user-attachments/assets/05c24374-bb4c-45cf-9c24-cb1ccc33c2dd)
+LOS ROLES LIGADOS A OBJECTOS DE CATÁLOGO se han definido de manera centralizada y FIJA por lo que todos OBJECTO tendrá siempre la misma asociación a los roles ligados a OBJECTOS que son los que hemos prefijado como los ROLES "REX_"
 
-El data del objecte security policies conté una llista de rols i els seus permisos així com els permisos i els seus rols (es farà amb script a formIO).
+Actualmente el sistema mezcla ambos roles pero esto no tiene sentido y hemos decido que el CONF_SECOBJ_000000 será CORPORATIVO quien lo defina en base a los ROLES de aplicación predefinidos 
 
-Els ROLS que estan aquí definits són les keys dels rols de procediment i per tant la pantalla que gestioni això primer s'haurà de preguntar quina és l'agrupació de ROLS a usar per crear aquest permís.
 
 ```json
 data: {
-        "rolsPerPermis": {
-			"consulta": [
-				"ROL1",
-				"ROL2",
-				"ROL3"
+        "permisPerRol": {
+			
+			"REXtotalS": [
+				"crearExpedient",
+				"auditoria",
+				"assignacioAmbitsExpedient",
+				"assignacioUsuarisExpedient",
+				"canviarModeTramitacioExpedient",
+				"vistaTramitacio",
+				"vistaInformacional",
+				"edicioInformacional",
+				"activitatsRellanzar",
+				"activitatsReiniciar",
+				"menuTramitacio"
 			],
-			"tramitacio": [
-				"ROL1",
-				"ROL2"
+			"REXcreacioS": [
+				"crearExpedient"
 			],
-			"crearExpedient": [
-				"ROL2"
+			"REXaccionsS": [
+				"assignacioAmbitsExpedient",
+				"assignacioUsuarisExpedient",
+				"canviarModeTramitacioExpedient"
+			],
+			"REXtramitacioS": [
+				"vistaTramitacio"
+			],
+			"REXinformacionalS": [
+				"vistaInformacional"
+			],
+			"REXedicionInformacionalS": [
+				"edicioInformacional"
+			],
+			"REXreintentarS": [
+				"activitatsRellanzar",
+				"activitatsReiniciar"
+			],
+			"REXmenutramitacioS": [
+				"menuTramitacio"
 			]
-     },
-
-     "permisperRol": {
-			"ROL1": [
-				"consulta",
-				"tramitacio"
+		},
+		"rolsPerPermis": {
+			
+			"crearExpedient": [
+				"REXtotalS",
+				"REXcreacioS"
 			],
-                        "ROL2": [
-				"consulta",
-				"tramitacio",
-                                "crearExpedient"
+			"auditoria": [
+				"REXtotalS",
 			],
-                        "ROL3": [
-				"consulta"
+			"assignacioAmbitsExpedient": [
+				"REXtotalS",
+				"REXaccionsS"
 			],
+			"assignacioUsuarisExpedient": [
+				"REXtotalS",
+				"REXaccionsS"
+			],
+			"canviarModeTramitacioExpedient": [
+				"REXtotalS",
+				"REXaccionsS"
+			],
+			"vistaTramitacio": [
+				"REXtotalS",
+				"REXtramitacioS",
+				"GECATSans"
+			],
+			"vistaInformacional": [
+				"REXtotalS",
+				"REXinformacionalS",
+				"GECATSans"
+			],
+			"edicioInformacional": [
+				"REXtotalS",
+				"REXedicionInformacionalS"
+			],
+			"activitatsRellanzar": [
+				"REXtotalS",
+				"REXreintentarS"
+			],
+			"activitatsReiniciar": [
+				"REXtotalS",
+				"REXreintentarS"
+			],
+			"menuTramitacio": [
+				"REXtotalS",
+				"REXmenutramitacioS"
+			]
+		}
+	}
 }
 ```
-NOTA: com els permisos d'aplicació són fixos no caldria una taula sinó simplement cada cop que calgui afegir un permís, afegir-ho al FORMIO de gestió d'aquests permisos amb els ROLS de la subfamilia.
+NOTA: nota, revisar si falta algun permiso como CONSULTA i TRAMITACIÓN a este nivel.
 
 ### Catàleg Policy seguretat de tasques
 (permisos d'extensions lligats a tasques)(CONF_SECTSK_XXXXXX)
