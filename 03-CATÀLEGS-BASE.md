@@ -379,7 +379,8 @@ N'hi
         [
          {"key": "consulta",
          "value": "Consulta",
-         "tipusPermis" : "Permís Notificacions, permís d'aplicació, permís Pagament"
+         "tipusPermis" : "Aplicació, objecte, extensió"
+         "extensió" : "codi del catàleg de la configuració d'extensions" .....??? A revisar con Yanet.
          "validityStartDate" : 1900-12-31T00:00:00.000+00:00,
          "validityEndDate" : 2100-12-31T00:00:00.000+00:00
          }
