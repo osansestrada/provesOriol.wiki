@@ -1,3 +1,7 @@
+Una subfamilia es defineix a través de totes aquestes configuracions:
+![image](https://github.com/user-attachments/assets/d6ebd41d-b483-45b8-9ce3-cee4d9dcd881)
+
+
 Definirem l'estructura de DADES d'una Subfamília i les relacions amb la resta de catàlegs.
 
 # Objecte de dades complert
