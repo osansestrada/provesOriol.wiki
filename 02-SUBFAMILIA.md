@@ -46,6 +46,9 @@ Ens centrarem en la part del objecte dins del DATA, les dades d'objecte fora del
 ## "objectData"
 Són les dades que tal qual es guarden a la BBDD al crear-se la instancia d'objecte. Tot el que hi hagi dins de objectData s'enviarà a l'arbre de dades tal qual estigui definit. Les principals dades que conformen objectData són aquestes però podem afegir les que vulguem per exemple he posat un exemple d'afegir unes dades del DATA:
 
+![image](https://github.com/user-attachments/assets/02cc2506-f3bb-4f7b-b5b1-393069329854)
+
+
 ```json
 {
   
