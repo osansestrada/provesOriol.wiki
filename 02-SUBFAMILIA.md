@@ -43,7 +43,8 @@ Ens centrarem en la part del objecte dins del DATA, les dades d'objecte fora del
  }
 }
 ```
-## "objectData"
+## Propietats de l'Objecte -->  "objectData"
+
 Són les dades que tal qual es guarden a la BBDD al crear-se la instancia d'objecte. Tot el que hi hagi dins de objectData s'enviarà a l'arbre de dades tal qual estigui definit. Les principals dades que conformen objectData són aquestes però podem afegir les que vulguem per exemple he posat un exemple d'afegir unes dades del DATA:
 
 ![image](https://github.com/user-attachments/assets/02cc2506-f3bb-4f7b-b5b1-393069329854)
@@ -98,10 +99,13 @@ Exemples actuals:
 
 
 
-## "processingMenu" --> Workflow
+## Pestanya tramitació --> Definim el Workflow 
 
 Aquest atribut és una Referencia a un workflow. Tot el que es pugui reutilitzar tindrà el seu propi catàleg i els workflows són elements que poden ser usats per múltiples subfamilies. Per exemple, existeix un workflow de convenis que usen totes les subfamilies dins de la Familia de convenis.
 Es proposa aquest objecte que apunta al objecte de catàleg que conté el workflow de LogicApps
+
+![image](https://github.com/user-attachments/assets/cc30db08-a972-48b7-b61b-3db7b1d5107c)
+
 
 ```json
 {
