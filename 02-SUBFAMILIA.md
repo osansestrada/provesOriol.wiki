@@ -490,7 +490,26 @@ El search simple actual és així, bàsicament la llista dels atributs sobre els
 	],
 ```
 
-##   "header" {}
+##   Capçalera llista expedients
+
+Són els atributs que apareixen aquí en la capçalera de la llista d'expedients i que són configurable per cada subfamilia.
+
+![image](https://github.com/user-attachments/assets/469ebe06-4aa8-42d4-af31-036e6a754e33)
+
+Crearem un catàleg per definir aquestes capçaleres per tal de que puguin ser comuns a un subconjunt de subfamilies.
+
+```json
+
+{
+  "family": "CONF",
+  "subfamily": "TBLSCH",
+  "functionalId": "CONF_TBLSCH_00024",
+  "version": 5.x
+ }
+
+
+
+##   Capçalera expedient - "header" {}
 
 Són els atributs que apareixen aquí en la capçalera i que cada subfamília pot configurar.
 
