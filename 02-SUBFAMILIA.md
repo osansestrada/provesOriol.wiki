@@ -507,7 +507,7 @@ Crearem un catàleg per definir aquestes capçaleres per tal de que puguin ser c
   "version": 5.x
  }
 
-
+```
 
 ##   Capçalera expedient - "header" {}
 
@@ -521,7 +521,8 @@ Són els atributs que apareixen aquí en la capçalera i que cada subfamília po
 				{
 					"label": null,
 					"name": "functionalId",
-					"type": "text",
+					"type": "list",
+                                        "referenceData" : "en cas de tipus llista ens cal saber la llista de referencia per treure el value i no la key
 					"format": null
 				},
 				{
