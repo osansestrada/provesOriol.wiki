@@ -1,11 +1,15 @@
 
-Definirem aquí els catàlegs CORE que sense ells no podem avançar
+Definirem aquí els catàlegs relacionats amb l'orquestador actual.
 
-# Catàleg Workflows (Logic Apps)
+# Catàleg Workflows (Logic Apps) -- CONF_WRFL
 El catàleg de workflows usa el producte d'Azure Logic Apps per definir els workflows dels procediments amb les seves Fases i Tasques.
+Exemple de workflow a LogiApps
+![image](https://github.com/user-attachments/assets/f20ba17e-3f64-4a8d-b701-f8b14d0a7a04)
 
- 
 Usa també pantalles de formIO per definir la configuració de cadascuna de les tasques que són d'un tipus o extensió.
+
+
+Pendent visualitzar el contingut del JSON que es guardarà dins d'aquests objectes de catàleg.
 
 
 # Catàleg de configuracions d'orquestració
