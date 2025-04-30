@@ -1,7 +1,13 @@
 
 Definirem aquí els catàlegs CORE que sense ells no podem avançar
 
-# Catàleg Logic Apps
+# Catàleg Workflows (Logic Apps)
+El catàleg de workflows usa el producte d'Azure Logic Apps per definir els workflows dels procediments amb les seves Fases i Tasques.
+![image](https://github.com/user-attachments/assets/f1730901-9956-4e0c-8a48-66d4498379dd)
+
+ 
+Usa també pantalles de formIO per definir la configuració de cadascuna de les tasques que són d'un tipus o extensió.
+
 
 # Catàleg de configuracions d'orquestració
 Aquest document descriu tot el catàleg de configuracions de l'orquestrador per les seves diferents funcionalitats dins del catàleg de configuracions
