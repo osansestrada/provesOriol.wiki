@@ -22,6 +22,8 @@ En el TG en esta configuración solucionan tres configuraciones del Multifamilia
 
 3.- Posible configuración de un modelo de descarga de datos.
 
+4.- Usar els terminis
+
 ![image](https://github.com/user-attachments/assets/faa14958-782d-41a0-b66f-31e4de3eb39d)
 
 # Migració dades de PLANTILLES
