@@ -1,6 +1,21 @@
 
 Definirem aquí els catàlegs relacionats amb l'orquestador actual.
 
+# NOVA ARQUITECTURA
+Definim primer l'arquitectura actual i l'arquitectura futura:
+
+## ARQUITECTURA ACTUAL
+![image](https://github.com/user-attachments/assets/25c8e153-5bf7-4a88-a8dd-6f4508d492d0)
+
+## NOVA ARQUITECTURA TREBALLANT amb l'antiga
+La part de la lògica de workflow que ara ofereix el Micro d'orquestrador passa a fer-se amb LogicApps
+
+![image](https://github.com/user-attachments/assets/76162baa-7d06-4d5f-bce1-e0292cd27472)
+
+## Arquitectura de dades Orquestrador
+Lògica de dades entre Orquestrador, Arbre de dades i Extensions (tasques)
+![image](https://github.com/user-attachments/assets/8a343447-5228-4ae4-b36e-1c5eb192b7ed)
+
 # Catàleg Workflows (Logic Apps) -- CONF_WRFL
 El catàleg de workflows usa el producte d'Azure Logic Apps per definir els workflows dels procediments amb les seves Fases i Tasques.
 Exemple de workflow a LogiApps
@@ -196,6 +211,9 @@ Dins del config de la tasca trobem aquests camps de configuració
   "autoProcess": true, /Indica si la tasca s'ha d'autoprocessar al expirar el termini. //Actualment el camp està a nivell de tasca i no dins de la config i per tant si usem el codi actual no trobarà la dada.
 }
 ```
+
+## Tasques Multifples
+
 
 
 # Catàleg Policies seguretat
