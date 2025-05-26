@@ -1,5 +1,10 @@
 # Introducción
 
+esquema general migración TG
+
+![image](https://github.com/user-attachments/assets/d8777bc7-724b-400c-8690-b31fa0333ed2)
+
+
 # Migració dades CONFIGURACIÓ GENERAL
 
 Se tiene que definir el fichero de mapeos entre lo que necesitamos que nos entreguen y los mapeos contra nuestra configuración
