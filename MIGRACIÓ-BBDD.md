@@ -1,0 +1,1 @@
+L'objectiu d'aquest aparartat és revisar el moment de migració de les BBBDD
