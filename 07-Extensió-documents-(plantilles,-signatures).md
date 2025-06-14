@@ -11,15 +11,26 @@ El documento es un tipo de ATRIBUTO en la estructura del TMF. Al igual que el at
 
 Queremos simplificar y migrar dicha definición de la siguiente manera:
 
-### Eliminar la tabla de attribute_Catalog
+### 1.- Eliminar la tabla de attribute_Catalog
+
+* Migramos las validations como parte de la configuración del DOCUMENT en el FORMS_IO.
+* Nace el "documentId" que sigue la forma de los Tipos documentales de ARESTA: TD_XXX_XXX y el documentIDConfig al que añadimos dos dígitos más que nos serviran para definir plantillas y firmas como veremos más adelante.
+
+![image](https://github.com/user-attachments/assets/0fd93cc5-8979-42ec-abe9-489c3aff958d)
 
 
-![image](https://github.com/user-attachments/assets/130a0589-2d2d-4fa6-a590-08d49a2a5e08)
 
+### 2.- Redefinim la taula DOCUMENT CATALOG
 
+Aquesta taula passa a ser la definició dels codis TD de CULTURA que podem extreure d'aquí i ens serveix per saber tots els TD possibles i la seva definició. 
 
+Com veiem és una taula molt simple i per tant haurem de reubicar un conjunt d'atributs necessaris per la tramitació ja sigui ampliant aquesta taula o creant una de nova (pendent negoci).
 
+Per exemple, no hauríem de perdre l'atribut actual d'aquesta taula que són el ORIGEN, el tipus (de treball o final...) el llenguatge per defecte....
 
+https://[analisi.transparenciacatalunya.cat/resource/a2i6-3832.json](https://analisi.transparenciacatalunya.cat/resource/a2i6-3832.json)
+
+![image](https://github.com/user-attachments/assets/e4ea0ef0-92a8-4471-8c46-27938473939e)
 
 
 
@@ -30,8 +41,14 @@ Queremos simplificar y migrar dicha definición de la siguiente manera:
 ![image](https://github.com/user-attachments/assets/7c5e5194-47b1-45b7-891b-52f6e1e93076)
 
 
+### 3.- NOVA RELACIó amb PLANTILLES
 
+L'actual configuració de PLANTILLES l'haurem de transformar de tal manera que els "_id" actuals passin a ser els documentIDConfig.
+Cal definir on volem mantenir aquesta configuració però potser es pot mantenir directament com un atribut dins de l'objecte SUBFAMILIA dins de la configuració de PLANTILLES.
 
+![image](https://github.com/user-attachments/assets/afb43a76-4991-4336-b308-e113361f72ba)
+
+### 4.- NOVA RELACIó SIGNATURA
 
 # ANEXO: Situación Actual dentro de los Micros
 
