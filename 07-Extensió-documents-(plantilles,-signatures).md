@@ -34,13 +34,6 @@ https://[analisi.transparenciacatalunya.cat/resource/a2i6-3832.json](https://ana
 
 
 
-
-
-
-
-![image](https://github.com/user-attachments/assets/7c5e5194-47b1-45b7-891b-52f6e1e93076)
-
-
 ### 3.- NOVA RELACIó amb PLANTILLES
 
 L'actual configuració de PLANTILLES l'haurem de transformar de tal manera que els "_id" actuals passin a ser els documentIDConfig.
@@ -48,7 +41,24 @@ Cal definir on volem mantenir aquesta configuració però potser es pot mantenir
 
 ![image](https://github.com/user-attachments/assets/afb43a76-4991-4336-b308-e113361f72ba)
 
+
 ### 4.- NOVA RELACIó SIGNATURA
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+![image](https://github.com/user-attachments/assets/7c5e5194-47b1-45b7-891b-52f6e1e93076)
 
 # ANEXO: Situación Actual dentro de los Micros
 
