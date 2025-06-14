@@ -44,7 +44,10 @@ Cal definir on volem mantenir aquesta configuració però potser es pot mantenir
 
 ### 4.- NOVA RELACIó SIGNATURA
 
+Al igual que l'anterior, afegim dins del catàleg de signatura els documents de catàleg sobre els que els associem una signatura. D'aquesta manera quan filtrem per un document concret del catàleg sense estar en una pantalla concreta del catàleg, podem veure les plantilles i signatures que té associades.
+Certament, ens fa crear tantes signatures com documents a signar però ens dona aquesta informació de tots els documents tipus de documemnts que tenen configurada signatura des d'un punt comú sense haver d'anar a revisar les pantalles on tenim definits els documents. Lo normal és que un Tipus documental només tingui una definició de signatura en una pantalla...TD_XXX_XXX_00 per tant la majoria de casos tan sols tindrem la signatura del document _00 però per si de cas, hem afegit la capacitat de definir sobre el mateix document, TD_XXX_XXX altres configuracions de signatura _01, _02.
 
+![image](https://github.com/user-attachments/assets/12436fe7-9f09-4685-a3de-7460f93ad4e1)
 
 
 
