@@ -6,7 +6,7 @@ Cada documento en el arbol de datos tiene una estructura compleja formada por:
 * 1 Documento final o principal que suele estar firmado
 * N Documentos cópia auténtica del principal
 
-Dentro del MODEL encontramos un atributo DOCUMENTS que contiene esta estructura dentro del VALUE
+ARBOL DE DATOS: Dentro del MODEL encontramos un atributo DOCUMENTS que contiene esta estructura dentro del VALUE
 ```json
 
 {    "documents": {
