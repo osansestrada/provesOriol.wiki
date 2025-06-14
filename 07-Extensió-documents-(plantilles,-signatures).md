@@ -1,12 +1,17 @@
 # ATRIBUTO DOCUMENTO
 
-El documento es un tipo de ATRIBUTO en la estructura del TMF. Al igual que el atributo de tipo string o el de tipo lista, el atributo documento presenta un conjunto de datos que lo definen en las pantallas. Dicha definición actualmente está dividida en dos sitios, en la definición del atributo documento dentro del FORMS y en la definición del atributo dentro del AttributeCatalog:
+El documento es un tipo de ATRIBUTO en la estructura del TMF. Al igual que el atributo de tipo string o el de tipo lista, el atributo documento presenta un conjunto de datos que lo definen en las pantallas. Dicha definición y funcionalidad actualmente está dividida en diferentes catálogos:
 
-![image](https://github.com/user-attachments/assets/3fd848ca-a47f-4559-ae69-480864856eee)
+* En las pantallas definidas en los FORMS tenemos una primera definición del atributo DOCUMENT3
+* Este pivota mediante el attributeId con la configuración que reside en el attributeCatalog donde tenemos los datos de si el atributo es obligatorio o opcional o si requiere firma o copia auténtica.
+* Este ìvota a través del documentID con la tabla de catakogos que contiene los datos de Metadata de serie documental pero también la relación con otras dos configuraciones, la de las plantillas PSGD y la de los flujos de firmas.
 
-Queremos simplificar y migrar dicha definición en una única en la que tengamos en la definición del FORMS_IO toda la definición del componente:
+![image](https://github.com/user-attachments/assets/3ca7257d-8b89-420a-9cd1-191e580d6f71)
 
 
+Queremos simplificar y migrar dicha definición de la siguiente manera:
+
+![image](https://github.com/user-attachments/assets/7c5e5194-47b1-45b7-891b-52f6e1e93076)
 
 
 
@@ -189,4 +194,4 @@ La idea és tenir:
 2. Aquest codi de Catàleg afecta a tres taules tal i com mostra en la imatge i que tenen en compte tan la subfamilia sobre la que s'està tramitant la pantalla, com l'àmbit de l'expedient sobre la que s'està tramitant la pantall.
 
 
-![image](https://github.com/user-attachments/assets/7c5e5194-47b1-45b7-891b-52f6e1e93076)
+
