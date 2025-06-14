@@ -41,6 +41,7 @@ Cal definir on volem mantenir aquesta configuració però potser es pot mantenir
 
 ![image](https://github.com/user-attachments/assets/afb43a76-4991-4336-b308-e113361f72ba)
 
+_NOTA: revisar si en un futur podem afegir configuració per àmbits per tal de que en funció de l'àmbit i no ara mateix només de la llengua, puguem atacar a plantilles diferents._
 
 ### 4.- NOVA RELACIó SIGNATURA
 
@@ -60,8 +61,6 @@ Certament, ens fa crear tantes signatures com documents a signar però ens dona 
 
 
 
-
-![image](https://github.com/user-attachments/assets/7c5e5194-47b1-45b7-891b-52f6e1e93076)
 
 # ANEXO: Situación Actual dentro de los Micros
 
