@@ -6,7 +6,158 @@ Cada documento en el arbol de datos tiene una estructura compleja formada por:
 * 1 Documento final o principal que suele estar firmado
 * N Documentos cópia auténtica del principal
 
+Dentro del MODEL encontramos un atributo DOCUMENTS que contiene esta estructura dentro del VALUE
+```json
 
+{    "documents": {
+            "id": null,
+            "name": "documents",
+            "value": [
+                {
+                    "id": "67fe7c9065e9e755897e4159",
+                    "codExpedient": "ACC_2025_EXP_SANC_ESTMAN000134",
+                    "activityId": 1021,
+                    "docType": 6,
+                    "entity": null,
+                    "createdOn": 1744731280346,
+                    "version": "V3",
+                    "type": null,
+                    "signatureStatus": null,
+                    "status": null,
+                    "annexed": false,
+                    "idExternal": null,
+                    "files": [
+                        {
+                            "id": "67fe7c9065e9e755897e415a",
+                            "file": null,
+                            "base64": null,
+                            "templateId": null,
+                            "catalogId": null,
+                            "mimeType": null,
+                            "type": "definitiu",
+                            "signatureMode": null,
+                            "signatureStatus": null,
+                            "creationDate": 1744731241384,
+                            "token": null,
+                            "urlvalid": null,
+                            "tmpPath": null,
+                            "metadata": {
+                                "template": null,
+                                "autoTemplate": null,
+                                "comuns": {
+                                    "documentCataleg": "TD01-016-006",
+                                    "tipusDocumental": "TD01-016-Resolució",
+                                    "documentTitle": "Resolució recurs",
+                                    "status": 1,
+                                    "agencyId": "4163",
+                                    "agencyName": "Departament d'Empresa i Treball",
+                                    "origin": 1,
+                                    "language": 0,
+                                    "startDate": 1744731222022,
+                                    "endDate": null,
+                                    "supportOrigin": null,
+                                    "scanDate": null,
+                                    "operator": null,
+                                    "relatedDocId": null,
+                                    "docUnitDesc": null,
+                                    "groupLevel": "1 – Document",
+                                    "pattern": "<Codi Productor (3 lletres)>_<AAAA>_XXXX<número seqüencial>SLT_2019_SANCNNNNNNNNNN",
+                                    "documentId": "ACC_2025_SANC",
+                                    "producerId": "ACC",
+                                    "producerName": "Direccció General de Comerç",
+                                    "docTypeCode": "TD01-016",
+                                    "docTypeDesc": "Resolució",
+                                    "documentIdIntero": "ES_ACC_2025_SANC",
+                                    "typeDocIdNTI": "TD01",
+                                    "clasificacioDocument": "Document de tramitació",
+                                    "id": 6,
+                                    "descripcioCataleg": "Resolució recurs",
+                                    "codiCataleg": "TD01-016-006",
+                                    "fileStatus": null,
+                                    "signed": false,
+                                    "certCopy": false,
+                                    "digitization": false,
+                                    "initialVersionType": null,
+                                    "signatureMode": null,
+                                    "orgSealManualSignature": false,
+                                    "automaticCertCopySubmit": false,
+                                    "automaticSignatureSubmit": false,
+                                    "psdConfig": null,
+                                    "generatePdf": false,
+                                    "docTypeExt": 1
+                                },
+                                "registre": {
+                                    "numEntrada": null,
+                                    "dataEntrada": null,
+                                    "numSortida": null,
+                                    "dataSortida": null,
+                                    "presentador": null,
+                                    "presentadorCompleteName": null,
+                                    "presentacio": null,
+                                    "canalDEntrada": null
+                                },
+                                "signatura": {
+                                    "tipusSignatura": null,
+                                    "formatSignatura": null,
+                                    "identificadorSignatura": null,
+                                    "dataSignatura": null,
+                                    "dataCaducitatSignatura": null,
+                                    "identificadorSignatari": null,
+                                    "nomSignatari": null,
+                                    "organitzacioSignatari": null,
+                                    "unitatOrganica": null,
+                                    "petitioner": null,
+                                    "requestDate": null,
+                                    "auto": false,
+                                    "fitxerSignat": false
+                                },
+                                "copiaAutentica": {
+                                    "copiaAutentica": 1,
+                                    "dataCaducitat": null,
+                                    "certCopyType": null,
+                                    "certCopyAccessibility": null,
+                                    "certCopyValidity": null,
+                                    "petitioner": null,
+                                    "requestDate": null,
+                                    "auto": false,
+                                    "csv": null
+                                },
+                                "generals": {
+                                    "nomFitxer": "Resolució recurs - proves.pdf",
+                                    "versioFitxer": "definitiu",
+                                    "certCopyFileStatus": null,
+                                    "signatureFileStatus": null,
+                                    "returnChannel": null,
+                                    "manuallyAttached": true,
+                                    "validateMergeValues": null,
+                                    "idEvidence": null
+                                },
+                                "digitalitzacio": {
+                                    "source": null,
+                                    "originSupport": null,
+                                    "digitizationDate": null,
+                                    "operator": null
+                                },
+                                "espaidoc": {
+                                    "id": "cpd4-ffeff01e-6791-4d15-9918-d17d6e17492d",
+                                    "title": "Resolució recurs",
+                                    "url": "https://preproduccio.espaidoc.intranet.gencat.cat/download/cpd4-ffeff01e-6791-4d15-9918-d17d6e17492d",
+                                    "mimeType": "application/pdf",
+                                    "hash": "41bb1529421968be6e77bbca0863677be568d90478b32044b924239b2cea2d7f",
+                                    "expiration": "15/04/2035",
+                                    "checksum": "797088898"
+                                }
+                            },
+                            "refExternalDoc": null,
+                            "eCopiaStatus": null
+                        }
+                    ],
+                    "eCopiaStatus": null
+                }
+
+}
+
+```
 
 
 La idea és tenir:
