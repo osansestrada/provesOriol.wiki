@@ -17,7 +17,7 @@ Dentro del MODEL encontramos un atributo DOCUMENTS que contiene esta estructura 
                     "id": "67fe7c9065e9e755897e4159",
                     "codExpedient": "ACC_2025_EXP_SANC_ESTMAN000134",
                     "activityId": 1021,
-                    "docType": 6,
+                    **"docType": 6,**
                     "entity": null,
                     "createdOn": 1744731280346,
                     "version": "V3",
@@ -34,18 +34,18 @@ Dentro del MODEL encontramos un atributo DOCUMENTS que contiene esta estructura 
                             "templateId": null,
                             "catalogId": null,
                             "mimeType": null,
-                            "type": "definitiu",
+                           ** "type": "definitiu",**
                             "signatureMode": null,
                             "signatureStatus": null,
                             "creationDate": 1744731241384,
                             "token": null,
                             "urlvalid": null,
                             "tmpPath": null,
-                            "metadata": {
+                           ** "metadata": {**
                                 "template": null,
                                 "autoTemplate": null,
                                 "comuns": {
-                                    "documentCataleg": "TD01-016-006",
+                                   ** "documentCataleg": "TD01-016-006",**
                                     "tipusDocumental": "TD01-016-Resolució",
                                     "documentTitle": "Resolució recurs",
                                     "status": 1,
