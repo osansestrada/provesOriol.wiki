@@ -1,12 +1,13 @@
 # ATRIBUTO DOCUMENTO
 
-El documento es un tipo de ATRIBUTO en la estructura del TMF. Al igual que el atributo de tipo string o el de tipo lista, el atributo documento presenta un conjunto de datos que lo definen en las pantallas.
+El documento es un tipo de ATRIBUTO en la estructura del TMF. Al igual que el atributo de tipo string o el de tipo lista, el atributo documento presenta un conjunto de datos que lo definen en las pantallas. Dicha definición actualmente está dividida en dos sitios, en la definición del atributo documento dentro del FORMS y en la definición del atributo dentro del AttributeCatalog:
 
-```json
+![image](https://github.com/user-attachments/assets/3fd848ca-a47f-4559-ae69-480864856eee)
+
+Queremos simplificar y migrar dicha definición en una única en la que tengamos en la definición del FORMS_IO toda la definición del componente:
 
 
 
-```
 
 
 
