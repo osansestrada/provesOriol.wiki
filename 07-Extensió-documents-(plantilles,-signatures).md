@@ -1,12 +1,32 @@
-# Situación Actual
+# ATRIBUTO DOCUMENTO
 
-Actualmente la gestión de los documentos es una LIBRERIA dentro de GESTIO DE DADES. És una libreria porque los documentos no sólo los usa GESTIó de DADES sino que los usan el resto de MICROS tanto para consultar como para dar de alta nuevos documentos que necesita el negocio de los Micros. Por ejemplo en las notificaciones, el Micro de Notis recibe la evidencias de las notificaciones que son documentos que debe guardar a espaiDOC y quedarse su referencia en la BBDD del Micro en cuestion y a la vez persistir en el modelo de datos del ARBOL de datos el documento.
+El documento es un tipo de ATRIBUTO en la estructura del TMF. Al igual que el atributo de tipo string o el de tipo lista, el atributo documento presenta un conjunto de datos que lo definen en las pantallas.
 
-Cada documento en el arbol de datos tiene una estructura compleja formada por:
+```json
 
-* N Documentos en modo borrador
-* 1 Documento final o principal que suele estar firmado
-* N Documentos cópia auténtica del principal
+
+
+```
+
+
+
+
+# ANEXO: Situación Actual dentro de los Micros
+
+Actualmente la gestión de los documentos es una LIBRERIA que se instala en cada MICRO que necesita documentos. És una libreria porque los documentos no sólo los usa GESTIó de DADES sino que los usan el resto de MICROS tanto para consultar como para dar de alta nuevos documentos que necesita el negocio de los Micros. Por ejemplo en las notificaciones, el Micro de Notis recibe la evidencias de las notificaciones que son documentos que debe guardar a espaiDOC y quedarse su referencia en la BBDD del Micro en cuestion y a la vez persistir en el modelo de datos del ARBOL de datos el documento.
+
+Dicha libreria viene acompañada por su COLECION DE DOCUMENTOS. Así, veremos que cada MICRO tiene una colección de documentos con una estructura similar:
+
+![image](https://github.com/user-attachments/assets/0cf72f10-7444-4357-a86a-f9b21dcfebcd)
+
+
+# PERSISTENCIA EN EL ARBOL DE DATOS
+
+Los ficheros (files) se guardan en el arbol de datos siguiendo una "estructura de documento" consistente en el siguiente esquema. Un DOCUMENTO consiste en:  
+
+* N ficheros en modo borrador
+* 1 fichero final o principal que suele estar firmado
+* N ficheros cópia auténtica del principal
 
 ARBOL DE DATOS: Dentro del MODEL encontramos un atributo DOCUMENTS que contiene esta estructura dentro del VALUE
 ```json
