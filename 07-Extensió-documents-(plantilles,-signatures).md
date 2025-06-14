@@ -11,6 +11,19 @@ El documento es un tipo de ATRIBUTO en la estructura del TMF. Al igual que el at
 
 Queremos simplificar y migrar dicha definición de la siguiente manera:
 
+
+![image](https://github.com/user-attachments/assets/f032b0f9-63e6-47a1-aa94-b80bac5311f9)
+
+
+
+
+
+
+
+
+
+
+
 ![image](https://github.com/user-attachments/assets/7c5e5194-47b1-45b7-891b-52f6e1e93076)
 
 
