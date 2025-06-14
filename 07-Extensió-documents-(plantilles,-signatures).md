@@ -11,8 +11,11 @@ El documento es un tipo de ATRIBUTO en la estructura del TMF. Al igual que el at
 
 Queremos simplificar y migrar dicha definición de la siguiente manera:
 
+### Eliminar la tabla de attribute_Catalog
 
-![image](https://github.com/user-attachments/assets/f032b0f9-63e6-47a1-aa94-b80bac5311f9)
+
+![image](https://github.com/user-attachments/assets/130a0589-2d2d-4fa6-a590-08d49a2a5e08)
+
 
 
 
