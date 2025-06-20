@@ -37,7 +37,11 @@ Per tant l'esquema de relació és semblant a l'extensió de Notificacions
 ```
 NOTA: actualment a nivell de SUBFAMILIA també s'agafen les dades per saber contra quin tràmit GSIT s'ha de gestionar el requeriment de pagament però segurament això hauria de ser una configuració de tasca ja que amb els expedients MUlticarpeta, els requeriments de pagament haurien de poder-se fer contra diferents carpetes.
 
+
 ```json
+ESTO ES MEJOR DEJARLO CORREGIDO VIA EL CONCEPTO DE CHANNELPATH y la busqueda del channel en BBDD del ARBOL via CHANNEL PATH.
+PREGUNTAR POR ORIOL PARA SABER COMO HACERLO.
+
 "gsitConfig": {
     "petitioner": "1DPAG000",
     "procedure": "AGRS05",
