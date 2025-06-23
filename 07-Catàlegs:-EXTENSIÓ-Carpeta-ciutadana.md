@@ -22,19 +22,19 @@ la modalidad para que creemos ese functionalID y así evitar duplicados de confi
 
   "data" : {
 
-             
+            "subfamily" : "TDSANINTERIOR", // Actualmente no existe pero lo necesitamos para saber contra qué Subfamily hay que mapear este formulario 
             "messages": {
                           "ABRE" : "",
                           "CADUCAT" : "",
                           "ACCEPTA" : "",
                           "REBUTJAT" : ""
                       },
-             "petitioner" : "INFEST", //
-             "modality" : "SOLC", //
+             "petitioner" : "INFEST", //Trmaite GSIT sirve para crear el functionalID
+             "modality" : "SOLC", //Modalitat GSIT sirve para crear el functionalID concatenando con petitiones. Una vez creado no se puede modificar.
              "activityId" : 10000, // a ver como lo ligamos con la tarea de SAFATA de entrada del workflow logicApp asociada...
-             
-             "documentType" : "1",
-             "documentTypeAcusamentRebuda" : "1",
+             "nomFormulari" : "Sol·licitud d'informe d'estrangeria.",
+             "documentType" : "1", //Hay que transformar en TD-XXX-XXX
+             "documentTypeAcusamentRebuda" : "1", //Hay que transformar en TD-XXX-XXX
              "forCreation" : true,
              "autoConsolidate" : true,
              "scopes" : {
@@ -85,3 +85,15 @@ la modalidad para que creemos ese functionalID y así evitar duplicados de confi
 
 
 ~~~~
+
+
+![image](https://github.com/user-attachments/assets/a19385c2-ba17-48bc-8011-700474593172)
+![image](https://github.com/user-attachments/assets/712bc236-e497-4cf8-b0b0-106a811830d0)
+![image](https://github.com/user-attachments/assets/88d8a512-8ab4-4c7f-8d46-0012977b9e81)
+![image](https://github.com/user-attachments/assets/3294b44c-f732-4fbf-9d8b-8ddfa84281fa)
+![image](https://github.com/user-attachments/assets/a81ee567-7749-429a-9d33-e8fe3cd22447)
+![image](https://github.com/user-attachments/assets/0b6a89e2-0011-404c-95a2-52d1ffc39263)
+![image](https://github.com/user-attachments/assets/518c30b8-47b2-433f-80bd-0a84af7752c6)
+
+
+
