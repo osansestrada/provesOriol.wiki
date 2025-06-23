@@ -56,13 +56,12 @@ PREGUNTAR POR ORIOL PARA SABER COMO HACERLO.
 
 ```json
     {
-      "_id": {
-        "$numberLong": "38"
-      },
       "name": "pagamentNoDomiciliat",
       "title": "Pagament no domiciliat",
       "description": "Pagament no domiciliat",
       "type": "Activity",
+      "grade": "required",
+      "activityType": "pagament",
       "config": {
         "phase": "A",
         "amountProposed": [
@@ -88,8 +87,7 @@ PREGUNTAR POR ORIOL PARA SABER COMO HACERLO.
         "term": 10,
         "relateNotification": true
       },
-      "grade": "required",
-      "activityType": "pagament",
+
       "avisos": [
         {
           "tipus": "Conciliació",
@@ -107,6 +105,8 @@ PREGUNTAR POR ORIOL PARA SABER COMO HACERLO.
       "title": "Pagament",
       "description": "Pagament",
       "type": "Activity",
+      "grade": "required",
+      "activityType": "pagament",
       "config": {
         "phase": "L",
         "amountProposed": [
@@ -137,8 +137,6 @@ PREGUNTAR POR ORIOL PARA SABER COMO HACERLO.
         "term": 10,
         "relateNotification": true
       },
-      "grade": "required",
-      "activityType": "pagament",
       "avisos": [
         {
           "tipus": "Conciliació",
@@ -205,6 +203,8 @@ PREGUNTAR POR ORIOL PARA SABER COMO HACERLO.
       "title": "Anul-lació del pagament",
       "description": "Anul-lació del pagament",
       "type": "Activity",
+      "grade": "required",
+      "activityType": "anulacioPagament",
       "config": {
         "phase": "L",
         "subject": "S’adjunta el document per a poder realitzar el pagament de la sanció de l’expedient sancionador Interior $codExpedient",
@@ -227,8 +227,6 @@ PREGUNTAR POR ORIOL PARA SABER COMO HACERLO.
         "term": 90,
         "entity": "infraccio"
       },
-      "grade": "required",
-      "activityType": "anulacioPagament",
       "idActivitiesAnular": [
         {
           "$numberLong": "50"
