@@ -88,13 +88,13 @@ PREGUNTAR POR ORIOL PARA SABER COMO HACERLO.
         "relateNotification": true
       },
 
-      "avisos": [
+      ~~"avisos": [
         {
           "tipus": "Conciliació",
           "descripcio": "La conciliació del pagament ens indica que el seu estat és %s",
           "esdeveniment": "Recepció d'un estat final des de GIDECAT"
         }
-      ]
+      ]~~
     }
 
 ```
