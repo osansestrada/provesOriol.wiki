@@ -89,7 +89,8 @@ Això va dins del DATA del objecte de Catàleg de tasques de tipus PAGAMENTS
         "notification": "pagament$notificacioCartaPagamentAutoliquidacio",
         "relateNotificationLocked": false,
         "term": 10,
-        "relateNotification": true
+        "relateNotification": true,
+        "channelPath":"" //Nuevo atributo para indicar contra qué canal recuperar la carpeta del ciudadano.
       },
 
       ~~"avisos": [
@@ -139,7 +140,8 @@ El activity Type el mantenim per tal de que si en un futur sorgeixen altres tipu
         "notification": "pagament$notificacioCartaPagamentLiquidacio",
         "relateNotificationLocked": false,
         "term": 10,
-        "relateNotification": true
+        "relateNotification": true,
+        "channelPath":"" //Nuevo atributo para indicar contra qué canal recuperar la carpeta del ciudadano.
       }
     }
 ```
@@ -176,7 +178,8 @@ El activity Type el mantenim per tal de que si en un futur sorgeixen altres tipu
         "denominacio": "Pagament autoliquidació domiciliat",
         "relateNotificationLocked": false,
         "term": 10,
-        "relateNotification": true
+        "relateNotification": true,
+        "channelPath":"" //Nuevo atributo para indicar contra qué canal recuperar la carpeta del ciudadano.
       }     
     }
 
