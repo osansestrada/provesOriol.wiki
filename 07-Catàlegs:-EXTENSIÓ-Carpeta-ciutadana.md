@@ -10,6 +10,8 @@ En aquesta configuració s'especifica com es transformen les dades dels formular
 
 Al ser un catàleg tindrem un objecte complex com qualsevol objecte amb les seves dades comuns com són el functionalID i els estats i les dades no comuns incloses dins del DATA. En aquest apartat ens fixarem sobretot en el DATA Però també en el functionalID ja que necessitarem crear-lo d'una manera específica.
 
+Enllaç amb el detall : 
+
 ~~~json
 
 {  "_id": "",
@@ -20,18 +22,17 @@ la modalidad para que creemos ese functionalID y así evitar duplicados de confi
 
   "data" : {
 
-             "messages": {
+             
+            "messages": {
                           "ABRE" : "",
                           "CADUCAT" : "",
                           "ACCEPTA" : "",
                           "REBUTJAT" : ""
                       },
-             "petitioner" : "INFEST",
-             "procedure" : "",
-             "version" : "202401",
-             "modality" : "SOLC",
-             "activityId" : 10000,
-             "nomFormulari" : "Sol·licitud d'informe d'estrangeria.",
+             "petitioner" : "INFEST", //
+             "modality" : "SOLC", //
+             "activityId" : 10000, // a ver como lo ligamos con la tarea de SAFATA de entrada del workflow logicApp asociada...
+             
              "documentType" : "1",
              "documentTypeAcusamentRebuda" : "1",
              "forCreation" : true,
