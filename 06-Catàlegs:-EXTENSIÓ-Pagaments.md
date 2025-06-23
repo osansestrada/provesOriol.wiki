@@ -224,7 +224,6 @@ El activity Type el mantenim ja que just aquí tenim un nou actityType d'anul.la
         }
       ]
     }
-  ],
 
 ```
   
