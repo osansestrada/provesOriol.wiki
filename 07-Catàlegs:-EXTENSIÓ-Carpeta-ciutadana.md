@@ -7,7 +7,10 @@ L'extensió carpeta té moltes operacions:
 ~~~json
 
 {  "_id": "",
-  "functionalID" : ///idealmente formado por el código del trámite/modalidad sobre la que se genera la configuración. Por lo tanto no usaran el FORMs normal de alta de catálogo sinó que deberan incluir ese codigo de trámit + la modalidad para que creemos ese functionalID y así evitar duplicados de configuraciones de formularios GSIT.
+  "functionalID" : ///idealmente formado por el código del trámite/modalidad sobre la que se genera la configuración. 
+
+Por lo tanto no usaran el FORMs normal de alta de catálogo sinó que deberan incluir ese codigo de trámit + 
+la modalidad para que creemos ese functionalID y así evitar duplicados de configuraciones de formularios GSIT.
 
   ""
 
