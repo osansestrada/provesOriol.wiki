@@ -23,7 +23,7 @@ la modalidad para que creemos ese functionalID y así evitar duplicados de confi
   "data" : {
 
             "subfamily" : "TDSANINTERIOR", // Actualmente no existe pero lo necesitamos para saber contra qué Subfamily hay que mapear este formulario 
-            "messages": {
+            "messages": {  // mensajes a enviar a la carpeta en el momento de recepción, en caso de que un requerimiento haya caducado, en caso de que se acepte el formulario o en caso de que no se acepte. Revisar si solo aplica a los Requerimientos de Formulario o aplica a TODO.
                           "ABRE" : "",
                           "CADUCAT" : "",
                           "ACCEPTA" : "",
@@ -32,16 +32,19 @@ la modalidad para que creemos ese functionalID y así evitar duplicados de confi
              "petitioner" : "INFEST", //Trmaite GSIT sirve para crear el functionalID
              "modality" : "SOLC", //Modalitat GSIT sirve para crear el functionalID concatenando con petitiones. Una vez creado no se puede modificar.
              "activityId" : 10000, // a ver como lo ligamos con la tarea de SAFATA de entrada del workflow logicApp asociada...
-             "nomFormulari" : "Sol·licitud d'informe d'estrangeria.",
+             "nomFormulari" : "Sol·licitud d'informe d'estrangeria.", 
              "documentType" : "1", //Hay que transformar en TD-XXX-XXX
              "documentTypeAcusamentRebuda" : "1", //Hay que transformar en TD-XXX-XXX
              "forCreation" : true,
-             "autoConsolidate" : true,
+             "autoConsolidate" : true, //No confundir con AutoCommit. Yo creo que en este caso es necesario aquí.
+             "skipPetitionerValidation" : true,
+             "skipRequerimentValidation" : true,
+
              "scopes" : {
-             "jsonPath" : null
+                            "jsonPath" : "$.sollicitudGsit.Cos.Contingut.DadesParticulars.provincia"
              },
-          "mapFields" : [
-            {
+             "mapFields" : [ //Mapeo de campos a datos de expediente
+             {
               "name": "sollicitant$00001$padro$municipiCodINE10",
               "xpath": "/PICA_GRO_BO_SOLLICITUD/Cos/Contingut/DadesParticulars/AdrecaEmpadronament/Adreca/codiINE10",
               "label": "Codi INE10",
@@ -70,16 +73,23 @@ la modalidad para que creemos ese functionalID y así evitar duplicados de confi
                         "target": "naixement$dataLectura"
                       }
                     ]
-           }
-        ],
-    "mapPeople" : [
+                    }
+                  ],
+          "mapPeople" : [
                     {"source":"requeridor", "target":"sollicitant"},
                     {"source":"contacte", "target":"personadeContacte"}
                 ],
-   "mapDocuments" : [
-                     {"source":"default", "target":1}
+         "mapDocuments" : [
+                     {"source":"default", "target":1},
+                     {"source" : "TD06-013-003", "target" : 254} // El target pasará a ser un TXX-XXX-XXX
                   ]
-}
+          }
+         "paymentEntity" : "pagament$infraccio",
+         "channelPath": "acordInici",
+         "instanceAction" : [
+                            101,
+                            102
+                            ]
 
 }
 
