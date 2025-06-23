@@ -52,7 +52,7 @@ PREGUNTAR POR ORIOL PARA SABER COMO HACERLO.
 
 # Configuració lligada a Tasques
 
-## Configuració lligada a Tasca tipus Pagament No domiciliat Autoliquidació
+## 1.- Pagament No domiciliat Autoliquidació
 
 ```json
     {
@@ -100,51 +100,7 @@ PREGUNTAR POR ORIOL PARA SABER COMO HACERLO.
     }
 
 ```
-## Configuració lligada a Tasca tipus Pagament Domiciliat
-```json
-
-    {
-      "name": "pagamentDomiciliat",
-      "title": "Pagament domiciliat",
-      "description": "Activitats per al pagament domiciliat",
-      "type": "Activity",
-      "config": {
-        "phase": "A",
-        "amountProposed": [
-          "importTotalProposat",
-          "importTotalProposatReconeixement",
-          "importTotalProposatAvancat",
-          "importTotalProposatReconeixementiAvancat"
-        ],
-        "subject": "",
-        "origin": [
-          "SANCIO"
-        ],
-        "subPhase": "AA",
-        "description": "",
-        "amountRequired": "importTotalRequerit",
-        "paymentType": "D",
-        "fullAutoCommit": true,
-        "sendRequeriment": true,
-        "notificationSearchPath": "pagament",
-        "denominacio": "Pagament autoliquidació domiciliat",
-        "relateNotificationLocked": false,
-        "term": 10,
-        "relateNotification": true
-      },
-      "grade": "required",
-      "activityType": "pagament",
-      "avisos": [
-        {
-          "tipus": "Conciliació",
-          "descripcio": "La conciliació del pagament ens indica que el seu estat és %s",
-          "esdeveniment": "Recepció d'un estat final des de GIDECAT"
-        }
-      ]
-    }
-
-```
-## Configuració lligada a Tasca tipus Pagament No domiciliat LIQUIDACIÓ
+## Pagament No domiciliat LIQUIDACIÓ
 ```json
     {
       "name": "pagament",
@@ -192,7 +148,54 @@ PREGUNTAR POR ORIOL PARA SABER COMO HACERLO.
       ]
     }
 ```
-## Configuració lligada a Tasca tipus Anulació pagament
+
+
+## Pagament Domiciliat
+```json
+
+    {
+      "name": "pagamentDomiciliat",
+      "title": "Pagament domiciliat",
+      "description": "Activitats per al pagament domiciliat",
+      "type": "Activity",
+      "config": {
+        "phase": "A",
+        "amountProposed": [
+          "importTotalProposat",
+          "importTotalProposatReconeixement",
+          "importTotalProposatAvancat",
+          "importTotalProposatReconeixementiAvancat"
+        ],
+        "subject": "",
+        "origin": [
+          "SANCIO"
+        ],
+        "subPhase": "AA",
+        "description": "",
+        "amountRequired": "importTotalRequerit",
+        "paymentType": "D",
+        "fullAutoCommit": true,
+        "sendRequeriment": true,
+        "notificationSearchPath": "pagament",
+        "denominacio": "Pagament autoliquidació domiciliat",
+        "relateNotificationLocked": false,
+        "term": 10,
+        "relateNotification": true
+      },
+      "grade": "required",
+      "activityType": "pagament",
+      "avisos": [
+        {
+          "tipus": "Conciliació",
+          "descripcio": "La conciliació del pagament ens indica que el seu estat és %s",
+          "esdeveniment": "Recepció d'un estat final des de GIDECAT"
+        }
+      ]
+    }
+
+```
+
+## 4. Anulació pagament
 
 
 ```json
