@@ -135,6 +135,7 @@ Tots els objectes (Expedients, registres, catàlegs...) que guardarem dins de l'
 
 "exportDate": se utiliza a instancia de MS-gestio-masiva para que la descarga de muchos expedientes se haga paginada
 "exportDateSocrata":  se utiliza a instancia de MS-gestio-masiva para que la descarga para dadesOebertes de muchos expedientes se haga paginada
+
 "dateUpdated": se utiliza a instancia de MS-gestio-masiva para filtrar en las descargas incrementales y no se actualiza cuando la propia descarga modifica el expediente, por esto no se utiliza la fecha de processInfo
 
 "versionHistory": no se explota ni consultan otros servicios, lo actualiza el MS-configurador
