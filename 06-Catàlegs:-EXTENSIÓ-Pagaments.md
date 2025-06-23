@@ -100,7 +100,7 @@ PREGUNTAR POR ORIOL PARA SABER COMO HACERLO.
     }
 
 ```
-## Pagament No domiciliat LIQUIDACIÓ
+## 2.- Pagament No domiciliat LIQUIDACIÓ
 ```json
     {
       "name": "pagament",
@@ -150,7 +150,7 @@ PREGUNTAR POR ORIOL PARA SABER COMO HACERLO.
 ```
 
 
-## Pagament Domiciliat
+## 3.- Pagament Domiciliat
 ```json
 
     {
