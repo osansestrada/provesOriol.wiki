@@ -56,11 +56,11 @@ PREGUNTAR POR ORIOL PARA SABER COMO HACERLO.
 
 ```json
     {
-      "name": "pagamentNoDomiciliat",
-      "title": "Pagament no domiciliat",
-      "description": "Pagament no domiciliat",
-      "type": "Activity",
-      "grade": "required",
+      ~~"name": "pagamentNoDomiciliat",~~
+      ~~"title": "Pagament no domiciliat",~~
+      ~~"description": "Pagament no domiciliat",~~
+      ~~"type": "Activity",~~
+      ~~"grade": "required",~~
       "activityType": "pagament",
       "config": {
         "phase": "A",
