@@ -58,6 +58,8 @@ PREGUNTAR POR ORIOL PARA SABER COMO HACERLO.
 
 Això va dins del DATA del objecte de Catàleg de tasques de tipus PAGAMENTS
 
+NOTA: en rojo hemos marcado los atributos del JSON actual de configuración que creemos que hay que eliminar porqué no van aquí, esos datos
+
 ```json
     {
       ~~"name": "pagamentNoDomiciliat",~~
