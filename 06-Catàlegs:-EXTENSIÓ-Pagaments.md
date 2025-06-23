@@ -9,6 +9,8 @@ Per tant l'esquema de relació és semblant a l'extensió de Notificacions
 
 # Configuració lligada a subfamília
 
+Això va dins del DATA de la subfamilia
+
 ```json
   "gidecatConfig": [
     {
@@ -53,6 +55,8 @@ PREGUNTAR POR ORIOL PARA SABER COMO HACERLO.
 # Configuració lligada a Tasques
 
 ## 1.- Pagament No domiciliat Autoliquidació
+
+Això va dins del DATA del objecte de Catàleg de tasques de tipus PAGAMENTS
 
 ```json
     {
@@ -99,13 +103,13 @@ PREGUNTAR POR ORIOL PARA SABER COMO HACERLO.
 
 ```
 ## 2.- Pagament No domiciliat LIQUIDACIÓ
+
+Això va dins del DATA del objecte de Catàleg de tasques de tipus PAGAMENTS
+Nota, hem deixat les dades essencials, eliminant les actuals dades que no es configuren a nivell de tasca.
+El activity Type el mantenim per tal de que si en un futur sorgeixen altres tipus d'operacions relacionades amb els pagaments les puguem tractar pel tipus del activityType.
+
 ```json
     {
-      "name": "pagament",
-      "title": "Pagament",
-      "description": "Pagament",
-      "type": "Activity",
-      "grade": "required",
       "activityType": "pagament",
       "config": {
         "phase": "L",
@@ -136,26 +140,20 @@ PREGUNTAR POR ORIOL PARA SABER COMO HACERLO.
         "relateNotificationLocked": false,
         "term": 10,
         "relateNotification": true
-      },
-      "avisos": [
-        {
-          "tipus": "Conciliació",
-          "descripcio": "La conciliació del pagament ens indica que el seu estat és %s",
-          "esdeveniment": "Recepció d'un estat final des de GIDECAT"
-        }
-      ]
+      }
     }
 ```
 
 
 ## 3.- Pagament Domiciliat
+
+Això va dins del DATA del objecte de Catàleg de tasques de tipus PAGAMENTS
+Nota, hem deixat les dades essencials, eliminant les actuals dades que no es configuren a nivell de tasca.
+El activity Type el mantenim per tal de que si en un futur sorgeixen altres tipus d'operacions relacionades amb els pagaments les puguem tractar pel tipus del activityType.
 ```json
 
     {
-      "name": "pagamentDomiciliat",
-      "title": "Pagament domiciliat",
-      "description": "Activitats per al pagament domiciliat",
-      "type": "Activity",
+      "activityType": "pagament",
       "config": {
         "phase": "A",
         "amountProposed": [
@@ -179,31 +177,21 @@ PREGUNTAR POR ORIOL PARA SABER COMO HACERLO.
         "relateNotificationLocked": false,
         "term": 10,
         "relateNotification": true
-      },
-      "grade": "required",
-      "activityType": "pagament",
-      "avisos": [
-        {
-          "tipus": "Conciliació",
-          "descripcio": "La conciliació del pagament ens indica que el seu estat és %s",
-          "esdeveniment": "Recepció d'un estat final des de GIDECAT"
-        }
-      ]
+      }     
     }
 
 ```
 
 ## 4. Anulació pagament
 
+Això va dins del DATA del objecte de Catàleg de tasques de tipus PAGAMENTS
+Nota, hem deixat les dades essencials, eliminant les actuals dades que no es configuren a nivell de tasca.
+El activity Type el mantenim ja que just aquí tenim un nou actityType d'anul.lació del pagament.
 
 ```json
 
 { //revisar perquè la configuració és tan complexa per anul.lar un pagament
-      "name": "anulacioPagament",
-      "title": "Anul-lació del pagament",
-      "description": "Anul-lació del pagament",
-      "type": "Activity",
-      "grade": "required",
+     
       "activityType": "anulacioPagament",
       "config": {
         "phase": "L",
