@@ -113,10 +113,10 @@ Actualment l'alta Carpeta no té massa configuració ja que l'extreu de configur
 ~~~~json
 {
    "petitioner": "1DPBE000",
-   "canal" : "GSIT", //GSIT o EACAT
+   "canal" : "GSIT", //GSIT o EACAT o ambos // revisar si el codi ho necessita ja que va en funció del organisme EACAT que esculls.
    "procedure": "INFEST",
+   "modality": "SOLC",
    "version": "202401",
-   "modality": "SOLC"
 }
 ~~~~
 
