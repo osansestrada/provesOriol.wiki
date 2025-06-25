@@ -30,7 +30,7 @@ la modalidad para que creemos ese functionalID y así evitar duplicados de confi
                           "ACCEPTA" : "",
                           "REBUTJAT" : ""
                       },
-             "petitioner" : "INFEST", //Trmaite GSIT sirve para crear el functionalID
+             "petitioner" : "INFEST", //Trmaite GSIT sirve para crear el functionalID....revisar ja que el petitioner te un altre signat en d'altres operacions.
              "modality" : "SOLC", //Modalitat GSIT sirve para crear el functionalID concatenando con petitiones. Una vez creado no se puede modificar.
              "activityId" : 10000, // a ver como lo ligamos con la tarea de SAFATA de entrada del workflow logicApp asociada...
              "nomFormulari" : "Sol·licitud d'informe d'estrangeria.", 
@@ -108,7 +108,17 @@ la modalidad para que creemos ese functionalID y así evitar duplicados de confi
 
 
 # 2 Catàleg Alta Carpeta
+Actualment l'alta Carpeta no té massa configuració ja que l'extreu de configuració comú de subfamilia. Proposem que l'alta carpeta sí que tingui certa configuració
 
+~~~~json
+{
+   "petitioner": "1DPBE000",
+   "canal" : "GSIT", //GSIT o EACAT
+   "procedure": "INFEST",
+   "version": "202401",
+   "modality": "SOLC"
+}
+~~~~
 
 # 3 Catàleg canvi d'estats carpeta
 
