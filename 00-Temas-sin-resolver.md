@@ -9,3 +9,5 @@ El problema es como mantener una única configuración pero que haya ciertas tab
 Una posible solución sería que añadamos algo en la configuración del nombre de la tabla de referencia para que añadamos un prefijo sobre la subfamilia en la que estemos trabajando....
 
 Algo así "instructor_SANCEDU" , "instructor__SANCCOMER".....etc. En formsIO. podemos indicar que la tabla de referencia es instructor_{subfamily}
+
+Si no solucionamos esto tendran que crear un nuevo FORM para cada datos de referencia que se diferencian.
