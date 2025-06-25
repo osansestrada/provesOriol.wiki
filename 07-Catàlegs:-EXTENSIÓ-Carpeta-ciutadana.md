@@ -123,6 +123,16 @@ Actualment l'alta Carpeta no té massa configuració ja que l'extreu de configur
 # 3 Catàleg canvi d'estats carpeta
 
 
+~~~~json
+{
+    "config": {
+	"status": "pendentAcordInici", //Codi del estat a assignar. No se com diferencia entre estats de GSIT dels estats no GSIT. Potser els estats GSIT són fixes i tenen un codi fix conegut per la carpeta
+        "channelPath" : "modificacio" //Afegim el channelPath, si no es posa res suposa que és "channel"
+	}
+}
+}
+~~~~
+
 # 4 Catàleg requeriment doc
 
 # 4 Catàleg Safata d'entrada
