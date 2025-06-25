@@ -2,6 +2,9 @@ L'extensió carpeta té moltes operacions:
 
 ![image](https://github.com/user-attachments/assets/2870d399-ebbf-4e46-9632-e4e84f22107c)
 
+
+**IMPORTANT: pendent decidir si tindrem 1 únic catàleg amb Operacions o 6 catàlegs independents un per cada operació. Amb un únic es compliquen les parts informacionals ja que aquests no entenen de lògica i per tant no pot ser que en un catàleg de alta carpeta pugui per informacional modificar dades de canvis d'estat o de documents. Jo m'inclino més per un catàleg per cada operació ja que segueix el patró establert**
+
 # 1 Catàleg FORMULARIS GSIT
 
 Els formularis GSIT permeten configurar la manera en la que s'ha de tractar un formulari amb dades i documents que ens arribi del ciutadà volcant als expedientes les dades i documents rellevants dels mateixos. No està lligada a una tasca directament tot i que en el workflow haurem de disposar d'una tasca d'alta carpeta per gestionar les possibles altes manuals i per crear el channel associat a l'entrada d'aquest formulari.
