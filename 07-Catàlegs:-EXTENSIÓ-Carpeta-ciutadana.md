@@ -2,7 +2,7 @@ L'extensió carpeta té moltes operacions:
 
 ![image](https://github.com/user-attachments/assets/2870d399-ebbf-4e46-9632-e4e84f22107c)
 
-# Catàleg FORMULARIS GSIT
+# 1 Catàleg FORMULARIS GSIT
 
 Els formularis GSIT permeten configurar la manera en la que s'ha de tractar un formulari amb dades i documents que ens arribi del ciutadà volcant als expedientes les dades i documents rellevants dels mateixos. 
 
@@ -105,5 +105,7 @@ la modalidad para que creemos ese functionalID y así evitar duplicados de confi
 ![image](https://github.com/user-attachments/assets/0b6a89e2-0011-404c-95a2-52d1ffc39263)
 ![image](https://github.com/user-attachments/assets/518c30b8-47b2-433f-80bd-0a84af7752c6)
 
+
+# 2 Catàleg Alta Carpeta
 
 
