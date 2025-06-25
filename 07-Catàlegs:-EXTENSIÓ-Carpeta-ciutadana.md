@@ -4,7 +4,7 @@ L'extensió carpeta té moltes operacions:
 
 # 1 Catàleg FORMULARIS GSIT
 
-Els formularis GSIT permeten configurar la manera en la que s'ha de tractar un formulari amb dades i documents que ens arribi del ciutadà volcant als expedientes les dades i documents rellevants dels mateixos. 
+Els formularis GSIT permeten configurar la manera en la que s'ha de tractar un formulari amb dades i documents que ens arribi del ciutadà volcant als expedientes les dades i documents rellevants dels mateixos. No està lligada a una tasca directament tot i que en el workflow haurem de disposar d'una tasca d'alta carpeta per gestionar les possibles altes manuals i per crear el channel associat a l'entrada d'aquest formulari.
 
 En aquesta configuració s'especifica com es transformen les dades dels formularis dels ciutadans en dades que entenen els expedients del tramidor mltifamilia.
 
@@ -23,6 +23,7 @@ la modalidad para que creemos ese functionalID y así evitar duplicados de confi
   "data" : {
 
             "subfamily" : "TDSANINTERIOR", // Actualmente no existe pero lo necesitamos para saber contra qué Subfamily hay que mapear este formulario 
+            "activityType" : "formulari" //
             "messages": {  // mensajes a enviar a la carpeta en el momento de recepción, en caso de que un requerimiento haya caducado, en caso de que se acepte el formulario o en caso de que no se acepte. Revisar si solo aplica a los Requerimientos de Formulario o aplica a TODO.
                           "ABRE" : "",
                           "CADUCAT" : "",
@@ -107,5 +108,8 @@ la modalidad para que creemos ese functionalID y así evitar duplicados de confi
 
 
 # 2 Catàleg Alta Carpeta
+
+
+# 3 Catàleg Alta Carpeta
 
 
