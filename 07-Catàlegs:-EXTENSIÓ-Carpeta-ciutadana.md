@@ -110,6 +110,10 @@ la modalidad para que creemos ese functionalID y así evitar duplicados de confi
 # 2 Catàleg Alta Carpeta
 
 
-# 3 Catàleg Alta Carpeta
+# 3 Catàleg canvi d'estats carpeta
 
+
+# 4 Catàleg requeriment doc
+
+# 4 Catàleg Requeriment
 
