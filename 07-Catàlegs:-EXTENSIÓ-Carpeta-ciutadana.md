@@ -115,5 +115,5 @@ la modalidad para que creemos ese functionalID y así evitar duplicados de confi
 
 # 4 Catàleg requeriment doc
 
-# 4 Catàleg Requeriment
+# 4 Catàleg Safata d'entrada
 
