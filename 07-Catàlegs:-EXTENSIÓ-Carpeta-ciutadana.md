@@ -326,7 +326,7 @@ En el cas dels automatismes veig aquestes dades addicionals:
 }
 ~~~~
 
-Segons la taula del Pol:
+
 
 
 
