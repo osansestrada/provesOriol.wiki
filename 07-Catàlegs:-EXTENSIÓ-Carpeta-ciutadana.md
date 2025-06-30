@@ -298,34 +298,6 @@ version | channel | versió del tràmit GSIT a donar   d'alta | string | SI |  
 </html>
 
 
-caso no automático: 
-
-~~~~json
-{
-   "petitioner": "1DPBE000",
-   "canal" : "GSIT", //GSIT o EACAT o ambos // revisar si el codi ho necessita ja que va en funció del organisme EACAT que esculls.
-   "procedure": "INFEST",
-   "modality": "SOLC",
-   "version": "202401",
-}
-~~~~
-
-En el cas dels automatismes veig aquestes dades addicionals:
-
-~~~~json
-{
-  "config": {
-      "activitySubtype": "channel",
-      "fullAutoCommit": true,
-      "automationChannelName": "Principal",
-      "automationPetitionerChannel": "infractor$00001",
-      "automationAvisCiutada": "No",
-      "retriesNumber": 3,
-      "mainDocument": 19
-    }
-}
-~~~~
-
 
 
 
