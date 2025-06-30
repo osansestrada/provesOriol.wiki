@@ -1145,7 +1145,7 @@ channelPath | Todos | La actividad recupera el   canal más antiguo del path del
 </html>
 
 
-~~~~
+
 
 
 # 7 Recepció de documents
