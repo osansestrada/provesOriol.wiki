@@ -235,11 +235,6 @@ td
 	white-space:normal;}
 .xl71
 	{color:red;
-	font-weight:700;
-	background:yellow;
-	mso-pattern:black none;}
-.xl72
-	{color:red;
 	font-size:6.5pt;
 	font-weight:700;
 	font-family:Arial, sans-serif;
@@ -253,7 +248,7 @@ td
 	background:yellow;
 	mso-pattern:black none;
 	white-space:normal;}
-.xl73
+.xl72
 	{color:red;
 	font-size:6.5pt;
 	font-weight:700;
@@ -280,12 +275,12 @@ Nombre | Modalidad   (activitySubtype) | Descripción | Tipo de Valor | Obligato
 fullAutoCommit | Todos | La actividad propaga los   datos al árbol de datos cuando se ha producido una modificación | Boolean | SI |   | true\|false | "fullAutoCommit": true
 automationChannelName | channel | Nombre del canal por   defecto (Tramitación auto. y manual)) en alta carpeta | String | SI |   |   | "automationChannelName":   "Principal"
 automation   PetitionerChannel | channel | Parte interesada contra la   que se abrirá el canal de alta carpeta (Tramitación auto.) | String | Solo en caso de AUTO | AUTO |   | "automationPetitionerChannel":   "infractor$00001",
-automation AvisCiutada | channel | Se activa o desactiva el   flga de "avís al ciutadà" en alta carpeta (Tramitación auto.) | String | Solo en caso de AUTO | AUTO | "Si"\|"No" | "automationAvisCiutada":   "No"
-retriesNum   ber | Todos | Número de reintentos de la   actividad (Tramitación auto.) | Number | Solo en caso de AUTO | AUTO |   | "retriesNumber": 3
+automationAvisCiutada | channel | Se activa o desactiva el   flga de "avís al ciutadà" en alta carpeta (Tramitación auto.) | String | Solo en caso de AUTO | AUTO | "Si"\|"No" | "automationAvisCiutada":   "No"
+retriesNumber | Todos | Número de reintentos de la   actividad (Tramitación auto.) | Number | Solo en caso de AUTO | AUTO |   | "retriesNumber": 3
 searchChannel | channel | En Alta Carpeta, en   instanciación asocia el canal generado en la creación del expediente | Boolean | No |   | true\|false |  
 channelPath | Todos | La actividad recupera el   canal más antiguo del path del árbol configurado. Si no se informa ningún   path, se recuperarà del listado de canales por defecto (model.channels) | String | No |   |   | "channelPath": "acordInici"
 docTypeEvidencia | channel | Alta carpeta evidencia EACAT | Number | Si, pero pondremos un atributo   tecnico no modificable |   |   | "docTypeEvidencia": 309
-CAMPOS   A AÑADIR POR ORIOL SANS que dejaran de estar en Subfamilia como lo estan   ahora |   |   |   |   |  
+CAMPOS A AÑADIR POR ORIOL SANS que dejaran de estar en   Subfamilia como lo estan ahora
 petitioner | channel | Codi d'organisme PICA sobre el   que es farà la petició d'alta carpeta | string | SI |   | 8 char | "petitioner":   "1DPBE000",
 procedure | channel | codi del tràmit GSIT | string | SI |   | 6 char | "procedure":   "INFEST"
 modality | channel | modalitat del tràmit GSIT | string | SI |   | 4 char | "modality":   "SOLC"
@@ -296,6 +291,7 @@ version | channel | versió del tràmit GSIT a donar   d'alta | string | SI |  
 </body>
 
 </html>
+
 
 
 
