@@ -313,6 +313,9 @@ version | channel | versió del tràmit GSIT a donar   d'alta | string | SI |  
 
 # 4 Catàleg requeriment doc o formulari
 
+La configuració del CONFIG de requeriments de documents o formularis necessita aquesta atributs:
+
+
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
@@ -568,7 +571,7 @@ searchReqDoc | reqDoc | Indicador para saber debe   cargar requerimientos dados 
 
 </html>
 
-Descripció de l'objecte DOCUMENT:
+Descripció de l'objecte DOCUMENT en detall segueix aquests atributs:
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
