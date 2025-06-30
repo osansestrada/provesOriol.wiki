@@ -138,5 +138,23 @@ Actualment l'alta Carpeta no té massa configuració ja que l'extreu de configur
 
 # 4 Catàleg requeriment doc
 
-# 4 Catàleg Safata d'entrada
+# 5 Catàleg Safata d'entrada
 
+# 6 Missatge a la carpeta
+
+És la capacitat de poder enviar un missatge a la carpeta de qualsevol de les carpetes obertes
+
+Actualment el config és: 
+~~~~json
+{
+ "config": {
+     "documents": [],
+     "partialAutoCommit": false,
+     "activitySubtype": "missatgeria",
+     "entity": "missatgeria",
+     "fullAutoCommit": true
+   }
+
+}
+
+~~~~
