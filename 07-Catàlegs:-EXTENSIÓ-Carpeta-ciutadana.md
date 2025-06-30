@@ -1308,3 +1308,9 @@ documentCatalegId | recepcio-documents | Id del catálogo   de documentos que se
 
 
 
+# 8 Formularis GSIT
+
+L'objectiu de la tasca és identificar els formularis GSIT d'entrada en el cas de que el formulari generi una alta d'expedient.
+
+
+
