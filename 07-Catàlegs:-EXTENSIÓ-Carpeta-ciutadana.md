@@ -992,26 +992,6 @@ td
 	border-left:none;
 	white-space:normal;}
 .xl69
-	{font-size:6.5pt;
-	font-family:Arial, sans-serif;
-	mso-font-charset:0;
-	vertical-align:middle;
-	border-top:none;
-	border-right:1.0pt solid #C0C6D0;
-	border-bottom:none;
-	border-left:1.0pt solid #C0C6D0;
-	white-space:normal;}
-.xl70
-	{font-size:6.5pt;
-	font-family:Arial, sans-serif;
-	mso-font-charset:0;
-	vertical-align:middle;
-	border-top:none;
-	border-right:1.0pt solid #C0C6D0;
-	border-bottom:none;
-	border-left:none;
-	white-space:normal;}
-.xl71
 	{color:#172B4C;
 	font-size:6.5pt;
 	font-family:Arial, sans-serif;
@@ -1022,7 +1002,7 @@ td
 	border-bottom:1.0pt solid #C0C6D0;
 	border-left:none;
 	white-space:normal;}
-.xl72
+.xl70
 	{font-size:6.0pt;
 	font-family:"Times New Roman", serif;
 	mso-font-charset:0;
@@ -1032,51 +1012,11 @@ td
 	border-bottom:1.0pt solid #C0C6D0;
 	border-left:none;
 	white-space:normal;}
-.xl73
+.xl71
 	{font-size:6.5pt;
 	font-family:Arial, sans-serif;
 	mso-font-charset:0;
 	text-align:justify;
-	vertical-align:middle;
-	border-top:none;
-	border-right:1.0pt solid #C0C6D0;
-	border-bottom:1.0pt solid #C0C6D0;
-	border-left:1.0pt solid #C0C6D0;
-	white-space:normal;}
-.xl74
-	{font-size:6.5pt;
-	font-family:Arial, sans-serif;
-	mso-font-charset:0;
-	vertical-align:middle;
-	border-top:1.0pt solid #C0C6D0;
-	border-right:1.0pt solid #C0C6D0;
-	border-bottom:none;
-	border-left:1.0pt solid #C0C6D0;
-	white-space:normal;}
-.xl75
-	{font-size:6.0pt;
-	font-family:"Times New Roman", serif;
-	mso-font-charset:0;
-	vertical-align:middle;
-	border-top:1.0pt solid #C0C6D0;
-	border-right:1.0pt solid #C0C6D0;
-	border-bottom:none;
-	border-left:1.0pt solid #C0C6D0;
-	white-space:normal;}
-.xl76
-	{font-size:6.0pt;
-	font-family:"Times New Roman", serif;
-	mso-font-charset:0;
-	vertical-align:middle;
-	border-top:none;
-	border-right:1.0pt solid #C0C6D0;
-	border-bottom:none;
-	border-left:1.0pt solid #C0C6D0;
-	white-space:normal;}
-.xl77
-	{font-size:6.0pt;
-	font-family:"Times New Roman", serif;
-	mso-font-charset:0;
 	vertical-align:middle;
 	border-top:none;
 	border-right:1.0pt solid #C0C6D0;
@@ -1095,17 +1035,16 @@ Nombre | Modalidad   (activitySubtype) | Descripción | Tipo de Valor | Obligato
 fullAutoCommit | Todos | La actividad propaga los   datos al árbol de datos cuando se ha producido una modificación | Boolean | Si |   | true\|false | "fullAutoCommit": true
 entity | missatgeria,   recepcio-documents, reqDoc, | Entidad procedimental del   árbol de datos donde se propagará la información de la actividad | String | Si |   |   | "entity": "recepcioRecurs"
 retriesNumber | Todos | Número de reintentos de la   actividad (Tramitación auto.) | Number | Si |   |   | "retriesNumber": 3
-documentCatalegId | safata-entrada | Id del catálogo de documentos   que se aplicará a los documentos de evidencia con la comunicación GSIT/EACAT | Number | No |   |   | "documentCatalegId": 284
-  |  
-recepcio-documents |  
 tramitarAuto | recepcio-documents | Permite la tramitación de   la actividad de manera automática trs recibir un documento | Boolean | Si |   | true\|false | "tramitarAuto": true
 messageWarningSafata | recepcio-documents | Mensaje que sale por   pantalla, cuando asocias un doc de safata d'entrada a una at de recurso. | String | Si |   |   | "messageWarningSafata":   "Un recurs d’alçada/reposició atura la via de constrenyiment i anul·la   el pagament de la resolució, hi esteu d’acord?",
 channelPath | Todos | La actividad recupera el   canal más antiguo del path del árbol configurado. Si no se informa ningún   path, se recuperarà del listado de canales por defecto (model.channels) | String | No |   |   | "channelPath": "acordInici"
+documentCatalegId | recepcio-documents | Id del catálogo   de documentos que se aplicará a los documentos de evidencia con la   comunicación GSIT/EACAT | Number | No |   |   | "documentCatalegId":   284
 
 
 
 </body>
 
 </html>
+
 
 
