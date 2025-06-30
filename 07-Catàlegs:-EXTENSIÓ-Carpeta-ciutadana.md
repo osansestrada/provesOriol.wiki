@@ -139,6 +139,18 @@ Actualment l'alta Carpeta no té massa configuració ja que l'extreu de configur
 # 4 Catàleg requeriment doc
 
 # 5 Catàleg Safata d'entrada
+Actualment la configuració és aquesta...caldria revisar quin comportament té l'activitat en aquests casos.
+~~~~json
+{
+
+  "config": {
+    "activitySubtype": "safata-entrada",
+    "fullAutoCommit": true,
+    "partialAutoCommit": false,
+    "entity": "documentSafata"
+  }
+}
+~~~~
 
 # 6 Missatge a la carpeta
 
