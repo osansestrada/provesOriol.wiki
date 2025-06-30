@@ -113,6 +113,191 @@ la modalidad para que creemos ese functionalID y así evitar duplicados de confi
 # 2 Catàleg Alta Carpeta
 IMPORTANT: la configuración de ALTA carpeta actualmente solo tiene cierta config en los automatismos. Proponemos incorporar a la Alta Carpeta (activitySubtype : channel) la configuración que actualmente reside a nivel de subfamilia. Así, dentro del config tendriamos:
 
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/435297~1/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/435297~1/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\,";
+	mso-displayed-thousand-separator:"\.";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{color:black;
+	font-size:6.5pt;
+	font-weight:700;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	text-align:left;
+	vertical-align:middle;
+	border:1.0pt solid #C0C6D0;
+	background:#F3F4F7;
+	mso-pattern:black none;
+	white-space:normal;
+	padding-left:12px;
+	mso-char-indent-count:1;}
+.xl66
+	{color:black;
+	font-size:6.5pt;
+	font-weight:700;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	text-align:left;
+	vertical-align:middle;
+	border-top:1.0pt solid #C0C6D0;
+	border-right:1.0pt solid #C0C6D0;
+	border-bottom:1.0pt solid #C0C6D0;
+	border-left:none;
+	background:#F3F4F7;
+	mso-pattern:black none;
+	white-space:normal;
+	padding-left:12px;
+	mso-char-indent-count:1;}
+.xl67
+	{font-size:6.5pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	vertical-align:middle;
+	border-top:none;
+	border-right:1.0pt solid #C0C6D0;
+	border-bottom:1.0pt solid #C0C6D0;
+	border-left:1.0pt solid #C0C6D0;
+	white-space:normal;}
+.xl68
+	{font-size:6.5pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	vertical-align:middle;
+	border-top:none;
+	border-right:1.0pt solid #C0C6D0;
+	border-bottom:1.0pt solid #C0C6D0;
+	border-left:none;
+	white-space:normal;}
+.xl69
+	{font-size:6.0pt;
+	font-family:"Times New Roman", serif;
+	mso-font-charset:0;
+	vertical-align:middle;
+	border-top:none;
+	border-right:1.0pt solid #C0C6D0;
+	border-bottom:1.0pt solid #C0C6D0;
+	border-left:none;
+	white-space:normal;}
+.xl70
+	{font-size:6.5pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	text-align:justify;
+	vertical-align:middle;
+	border-top:none;
+	border-right:1.0pt solid #C0C6D0;
+	border-bottom:1.0pt solid #C0C6D0;
+	border-left:1.0pt solid #C0C6D0;
+	white-space:normal;}
+.xl71
+	{color:red;
+	font-weight:700;
+	background:yellow;
+	mso-pattern:black none;}
+.xl72
+	{color:red;
+	font-size:6.5pt;
+	font-weight:700;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	border-top:1.0pt solid #C0C6D0;
+	border-right:none;
+	border-bottom:none;
+	border-left:1.0pt solid #C0C6D0;
+	background:yellow;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl73
+	{color:red;
+	font-size:6.5pt;
+	font-weight:700;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	border-top:1.0pt solid #C0C6D0;
+	border-right:none;
+	border-bottom:none;
+	border-left:none;
+	background:yellow;
+	mso-pattern:black none;
+	white-space:normal;}
+-->
+</style>
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+Nombre | Modalidad   (activitySubtype) | Descripción | Tipo de Valor | Obligatorio | SOLO AUTO | Valores Permitidos | Ejemplo de   configuración
+-- | -- | -- | -- | -- | -- | -- | --
+fullAutoCommit | Todos | La actividad propaga los   datos al árbol de datos cuando se ha producido una modificación | Boolean | SI |   | true\|false | "fullAutoCommit": true
+automationChannelName | channel | Nombre del canal por   defecto (Tramitación auto. y manual)) en alta carpeta | String | SI |   |   | "automationChannelName":   "Principal"
+automation   PetitionerChannel | channel | Parte interesada contra la   que se abrirá el canal de alta carpeta (Tramitación auto.) | String | Solo en caso de AUTO | AUTO |   | "automationPetitionerChannel":   "infractor$00001",
+automation AvisCiutada | channel | Se activa o desactiva el   flga de "avís al ciutadà" en alta carpeta (Tramitación auto.) | String | Solo en caso de AUTO | AUTO | "Si"\|"No" | "automationAvisCiutada":   "No"
+retriesNum   ber | Todos | Número de reintentos de la   actividad (Tramitación auto.) | Number | Solo en caso de AUTO | AUTO |   | "retriesNumber": 3
+searchChannel | channel | En Alta Carpeta, en   instanciación asocia el canal generado en la creación del expediente | Boolean | No |   | true\|false |  
+channelPath | Todos | La actividad recupera el   canal más antiguo del path del árbol configurado. Si no se informa ningún   path, se recuperarà del listado de canales por defecto (model.channels) | String | No |   |   | "channelPath": "acordInici"
+docTypeEvidencia | channel | Alta carpeta evidencia EACAT | Number | Si, pero pondremos un atributo   tecnico no modificable |   |   | "docTypeEvidencia": 309
+CAMPOS   A AÑADIR POR ORIOL SANS que dejaran de estar en Subfamilia como lo estan   ahora |   |   |   |   |  
+petitioner | channel | Codi d'organisme PICA sobre el   que es farà la petició d'alta carpeta | string | SI |   | 8 char | "petitioner":   "1DPBE000",
+procedure | channel | codi del tràmit GSIT | string | SI |   | 6 char | "procedure":   "INFEST"
+modality | channel | modalitat del tràmit GSIT | string | SI |   | 4 char | "modality":   "SOLC"
+version | channel | versió del tràmit GSIT a donar   d'alta | string | SI |   | numèric 6 dígits | "version":   "202401"
+
+
+
+</body>
+
+</html>
+
+
 caso no automático: 
 
 ~~~~json
