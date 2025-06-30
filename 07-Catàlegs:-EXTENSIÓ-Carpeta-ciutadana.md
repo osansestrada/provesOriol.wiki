@@ -1323,7 +1323,7 @@ channelPath | Todos | La actividad recupera el   canal más antiguo del path del
 
 
 
-# 7 Recepció de documents
+# 8 Recepció de documents
 
 La recepció de documents és la tasca que permet indicar un punt del flux que s'executarà tan bon punt es consolidi el document rebut a la safata d'entrada de documents.
 
