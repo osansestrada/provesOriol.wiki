@@ -212,6 +212,38 @@ Dins del config de la tasca trobem aquests camps de configuració
 }
 ```
 
+Un temps d'espera pot incloure una pantalla:
+
+```json
+"config": {
+      "fieldName": "resolucio$notificacio$dataPractica",
+      "fieldTitle": "Pràctica de la notificació de la resolució",
+      "waitingDays": 2,
+      "allowIgnore": true,
+      "activitySubtype": "gestioDades",
+      "forms": [
+        {
+          "name": "Termini per presentar reclamacions prèvies",
+          "title": "Termini per presentar reclamacions prèvies",
+          "multiple": true,
+          "description": "Termini per presentar reclamacions prèvies",
+          "position": 1,
+          "typeComponent": "panel",
+          "attributes": [
+            {
+              "attributeId": 9000,
+              "name": "campDeProves",
+              "label": "Camp de proves",
+              "component": "boolean",
+              "size": "s",
+              "position": 1,
+              "disabled": false
+            }
+          ]
+        }
+      ]
+}
+```
 ## Tasques Multifples
 
 
