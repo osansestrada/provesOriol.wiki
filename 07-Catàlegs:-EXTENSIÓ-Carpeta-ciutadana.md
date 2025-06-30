@@ -311,7 +311,7 @@ version | channel | versió del tràmit GSIT a donar   d'alta | string | SI |  
 }
 ~~~~
 
-# 4 Catàleg requeriment doc
+# 4 Catàleg requeriment doc o formulari
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -568,6 +568,167 @@ searchReqDoc | reqDoc | Indicador para saber debe   cargar requerimientos dados 
 
 </html>
 
+Descripció de l'objecte DOCUMENT:
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/435297~1/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/435297~1/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\,";
+	mso-displayed-thousand-separator:"\.";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{color:black;
+	font-size:6.5pt;
+	font-weight:700;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	text-align:left;
+	vertical-align:middle;
+	border:1.0pt solid #C0C6D0;
+	background:#F3F4F7;
+	mso-pattern:black none;
+	white-space:normal;
+	padding-left:12px;
+	mso-char-indent-count:1;}
+.xl66
+	{color:black;
+	font-size:6.5pt;
+	font-weight:700;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	text-align:left;
+	vertical-align:middle;
+	border-top:1.0pt solid #C0C6D0;
+	border-right:1.0pt solid #C0C6D0;
+	border-bottom:1.0pt solid #C0C6D0;
+	border-left:none;
+	background:#F3F4F7;
+	mso-pattern:black none;
+	white-space:normal;
+	padding-left:12px;
+	mso-char-indent-count:1;}
+.xl67
+	{font-size:6.5pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	vertical-align:middle;
+	border-top:none;
+	border-right:1.0pt solid #C0C6D0;
+	border-bottom:1.0pt solid #C0C6D0;
+	border-left:1.0pt solid #C0C6D0;
+	white-space:normal;}
+.xl68
+	{font-size:6.5pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	vertical-align:middle;
+	border-top:none;
+	border-right:1.0pt solid #C0C6D0;
+	border-bottom:1.0pt solid #C0C6D0;
+	border-left:none;
+	white-space:normal;}
+.xl69
+	{font-size:6.5pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	vertical-align:middle;
+	border:1.0pt solid #C0C6D0;
+	white-space:normal;}
+.xl70
+	{font-size:6.5pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	vertical-align:middle;
+	border-top:1.0pt solid #C0C6D0;
+	border-right:1.0pt solid #C0C6D0;
+	border-bottom:1.0pt solid #C0C6D0;
+	border-left:none;
+	white-space:normal;}
+.xl71
+	{font-size:6.5pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	text-align:justify;
+	vertical-align:middle;
+	border-top:none;
+	border-right:1.0pt solid #C0C6D0;
+	border-bottom:1.0pt solid #C0C6D0;
+	border-left:none;
+	white-space:normal;}
+.xl72
+	{font-size:6.5pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	vertical-align:middle;
+	white-space:normal;}
+-->
+</style>
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+DOCUMENTS |   |   |   |   |   |   |  
+-- | -- | -- | -- | -- | -- | -- | --
+Nombre | Modalidad   (activitySubtype) | Descripción | Tipo de Valor | Obligatorio | Solo Auto | Valores Permitidos | Ejemplo de   configuración
+documentT ype | N/A | el id   del documentCatalog, del documento que se asociará al requerimiento | String | Si |   |   | "documentType": "73"
+title | N/A | título del requerimiento | String | Si |   |   | "title":   "Declaració de reconeixement voluntari de responsabilitat i de   sol·licitud de pagament voluntari avançat",
+description | N/A | descripción de requerimiento | String | Si |   |   | "description":   "Declaració de reconeixement voluntari de responsabilitat i de   sol·licitud de pagament voluntari avançat"
+maxSize | N/A | Tamaño máximo de documento permitido | String | Si |   |   | "maxSize": "5"
+exts | N/A | Extensiones permitidas de documentos | String | Si |   |   | "exts": "docx,pdf"
+allowInteresteds | N/A | Acceso a otros interesados | Boolean | Si |   | true\|false | "allowInteresteds": true
+requiredAuth | N/A | Acción autenticada | Boolean | Si |   | true\|false | "requiredAuth": true
+limitOn | N/A | Fecha limite del requerimiento | Date | Si |   |   | "limitOn": "2023-10-05T14:48:00.000Z"
+requirimentType | N/A | tipo del requerimiento a dar de alta | String | Si |   | "FORM"\|"   DOCUMENT" | "requirimentType": "DOCUMENT"
+formId | N/A | Posición del formulario en   el array de formularisConfig. Formulario que debe asociarse el requerimiento   cuando requirimentType: "FORM" | String | Si |   |   | "formId": "0"
+
+
+
+</body>
+
+</html>
 
 # 5 Catàleg Safata d'entrada
 Actualment la configuració és aquesta...caldria revisar quin comportament té l'activitat en aquests casos.
