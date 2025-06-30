@@ -1000,7 +1000,7 @@ documentCatalegId | safata-entrada | Id del catálogo de   documentos que se apl
 }
 ~~~~
 
-# 8 Safata d'entrada de Formularis
+# 6 Safata d'entrada de Formularis
 
 L'objectiu de la tasca és la de poder rebre formularis GSIT d'entrada tan en l'alta d'expedient com en modificacions de dades dels expedients.
 
