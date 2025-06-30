@@ -988,17 +988,10 @@ documentCatalegId | safata-entrada | Id del catálogo de   documentos que se apl
 
 </html>
 
-~~~~json
-{
+OJO: Aquests camps de mapeoCampos caldrà afegir-ho a la confgi tot i que no està actualment a CONFIG
 
-  "config": {
-    "activitySubtype": "safata-entrada",
-    "fullAutoCommit": true,
-    "partialAutoCommit": false,
-    "entity": "documentSafata"
-  }
-}
-~~~~
+![image](https://github.com/user-attachments/assets/3e4e7480-8331-4521-ab1d-36a9e163e1d2)
+
 
 # 6 Safata d'entrada de Formularis
 
