@@ -244,12 +244,6 @@ Un temps d'espera pot incloure una pantalla:
       ]
 }
 ```
-## Tasques Multifples
+## Tasques Multiples
 
 
-
-# Catàleg Policies seguretat
-
-# Catàleg Forms i Entitats de dades
-
-# Catàleg Extensions
