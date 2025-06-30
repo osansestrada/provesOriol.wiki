@@ -111,7 +111,9 @@ la modalidad para que creemos ese functionalID y así evitar duplicados de confi
 
 
 # 2 Catàleg Alta Carpeta
-Actualment l'alta Carpeta no té massa configuració ja que l'extreu de configuració comú de subfamilia. Proposem que l'alta carpeta sí que tingui certa configuració
+IMPORTANT: la configuración de ALTA carpeta actualmente solo tiene cierta config en los automatismos. Proponemos incorporar a la Alta Carpeta (activitySubtype : channel) la configuración que actualmente reside a nivel de subfamilia. Así, dentro del config tendriamos:
+
+caso no automático: 
 
 ~~~~json
 {
@@ -122,6 +124,26 @@ Actualment l'alta Carpeta no té massa configuració ja que l'extreu de configur
    "version": "202401",
 }
 ~~~~
+
+En el cas dels automatismes veig aquestes dades addicionals:
+
+~~~~json
+{
+  "config": {
+      "activitySubtype": "channel",
+      "fullAutoCommit": true,
+      "automationChannelName": "Principal",
+      "automationPetitionerChannel": "infractor$00001",
+      "automationAvisCiutada": "No",
+      "retriesNumber": 3,
+      "mainDocument": 19
+    }
+}
+~~~~
+
+Segons la taula del Pol:
+
+
 
 # 3 Catàleg canvi d'estats carpeta
 
