@@ -735,6 +735,127 @@ formId | N/A | Posición del formulario en   el array de formularisConfig. Formu
 
 # 5 Catàleg Safata d'entrada
 Actualment la configuració és aquesta...caldria revisar quin comportament té l'activitat en aquests casos.
+
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/435297~1/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/435297~1/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\,";
+	mso-displayed-thousand-separator:"\.";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{color:black;
+	font-size:6.5pt;
+	font-weight:700;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	text-align:left;
+	vertical-align:middle;
+	border:1.0pt solid #C0C6D0;
+	background:#F3F4F7;
+	mso-pattern:black none;
+	white-space:normal;
+	padding-left:12px;
+	mso-char-indent-count:1;}
+.xl66
+	{color:black;
+	font-size:6.5pt;
+	font-weight:700;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	text-align:left;
+	vertical-align:middle;
+	border-top:1.0pt solid #C0C6D0;
+	border-right:1.0pt solid #C0C6D0;
+	border-bottom:1.0pt solid #C0C6D0;
+	border-left:none;
+	background:#F3F4F7;
+	mso-pattern:black none;
+	white-space:normal;
+	padding-left:12px;
+	mso-char-indent-count:1;}
+.xl67
+	{font-size:6.5pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	vertical-align:middle;
+	border-top:none;
+	border-right:1.0pt solid #C0C6D0;
+	border-bottom:1.0pt solid #C0C6D0;
+	border-left:1.0pt solid #C0C6D0;
+	white-space:normal;}
+.xl68
+	{font-size:6.5pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	vertical-align:middle;
+	border-top:none;
+	border-right:1.0pt solid #C0C6D0;
+	border-bottom:1.0pt solid #C0C6D0;
+	border-left:none;
+	white-space:normal;}
+-->
+</style>
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+Nombre | Modalidad   (activitySubtype) | Descripción | Tipo de Valor | Obligatorio | Solo AUTO | Valores Permitidos | Ejemplo de   configuración
+-- | -- | -- | -- | -- | -- | -- | --
+fullAutoCo   mmit | Todos | La actividad propaga los   datos al árbol de datos cuando se ha producido una modificación | Boolean | Si |   | true\|false | "fullAutoCommit": true
+retriesNum   ber | Todos | Número de reintentos de la   actividad (Tramitación auto.) | Number | Si |   |   | "retriesNumber": 3
+channelPath | Todos | La actividad recupera el   canal más antiguo del path del árbol configurado. Si no se informa ningún   path, se recuperarà del listado de canales por defecto (model.channels) | String | No |   |   | "channelPath": "acordInici"
+documentCatalegId | safata-entrada | Id del catálogo de   documentos que se aplicará a los documentos de evidencia con la comunicación   GSIT/EACAT | Number | Si |   |   | "documentCatalegId": 284
+
+
+
+</body>
+
+</html>
+
 ~~~~json
 {
 
