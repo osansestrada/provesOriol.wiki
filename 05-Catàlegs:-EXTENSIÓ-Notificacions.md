@@ -39,6 +39,11 @@ Aquesta configuració no és depenent de tràmit en qüestió i és normal que u
 
 ```json
 {
+
+ "data":
+  "subtype": "notificacio",
+  "config":
+   {
     "entity": "acordInici$notificacio",
     "daysExpiration": "10",
     "acivitySubtype": "notificacio",
@@ -104,6 +109,7 @@ Aquesta configuració no és depenent de tràmit en qüestió i és normal que u
     "fullAutoCommit": true
   }
 
+}
 ```
 
 Notificacions amb configuració DOGC i AUTOMATISMES
