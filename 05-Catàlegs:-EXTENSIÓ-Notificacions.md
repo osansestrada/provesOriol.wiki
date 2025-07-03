@@ -46,7 +46,6 @@ Aquesta configuració no és depenent de tràmit en qüestió i és normal que u
    {
     "entity": "acordInici$notificacio",
     "daysExpiration": "10",
-    "acivitySubtype": "notificacio",
     "requiredNe": false,
     "pe": false,
     "peExpedient": false,
