@@ -115,6 +115,12 @@ Notificacions amb configuració DOGC i AUTOMATISMES
 
 ```json
 {
+ "data" 
+ {
+
+  "subtype": "notificacio",
+  "config":
+   {
     "codLoteEnvio": "INTANUNCI",
     "dataLote1": "{infractor$00001$numIdentificacio}",
     "dataLote2": "{acordInici$dataAcordIniciLectura}",
