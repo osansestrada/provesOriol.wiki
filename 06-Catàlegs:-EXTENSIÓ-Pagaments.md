@@ -12,6 +12,8 @@ Per tant l'esquema de relació és semblant a l'extensió de Notificacions
 Això va dins del DATA de la subfamilia
 
 ```json
+
+//ESTO es un TAG dentro del DATA de un objecto catálogo de configuració de SUBFAMILIA 
   "gidecatConfig": [
     {
       "_id": 0,
@@ -61,6 +63,12 @@ Això va dins del DATA del objecte de Catàleg de tasques de tipus PAGAMENTS
 NOTA: en rojo hemos marcado los atributos del JSON actual de configuración que creemos que hay que eliminar porqué no van aquí, esos datos
 
 ```json
+
+//Esto es un nuevo objecto de Catalogo y por lo tanto tendrá su definició de functionalID, familia subfamilia etc. Su DATA sigue esta configuración
+
+{
+
+ "data":
     {
       ~~"name": "pagamentNoDomiciliat",~~
       ~~"title": "Pagament no domiciliat",~~
@@ -103,7 +111,7 @@ NOTA: en rojo hemos marcado los atributos del JSON actual de configuración que 
        ~~ }~~
       ]~~
     }
-
+}
 ```
 ## 2.- Pagament No domiciliat LIQUIDACIÓ
 
