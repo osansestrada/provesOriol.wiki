@@ -216,11 +216,7 @@ El activity Type el mantenim ja que just aquí tenim un nou actityType d'anul.la
         "term": 90,
         "entity": "infraccio"
       },
-      "idActivitiesAnular": [
-        {
-          "$numberLong": "50"
-        }
-      ]
+     "idActivitiesAnular": [50]
     }
 
 ```
