@@ -67,15 +67,12 @@ NOTA: en rojo hemos marcado los atributos del JSON actual de configuración que 
 //Esto es un nuevo objecto de Catalogo y por lo tanto tendrá su definició de functionalID, familia subfamilia etc. Su DATA sigue esta configuración
 
 {
-
+ "functionalID": "xxxxxxx"
+ "family": "CONF"
+ "subfamily" : "PAGAM"
  "data":
     {
-      ~~"name": "pagamentNoDomiciliat",~~
-      ~~"title": "Pagament no domiciliat",~~
-      ~~"description": "Pagament no domiciliat",~~
-      ~~"type": "Activity",~~
-      ~~"grade": "required",~~
-      "activityType": "pagament",
+      "subtype": "pagament",
       "config": {
         "phase": "A",
         "amountProposed": [
@@ -101,16 +98,7 @@ NOTA: en rojo hemos marcado los atributos del JSON actual de configuración que 
         "term": 10,
         "relateNotification": true,
         "channelPath":"" //Nuevo atributo para indicar contra qué canal recuperar la carpeta del ciudadano.
-      },
-
-      ~~"avisos": [
-        ~~{~~
-         ~~ "tipus": "Conciliació",~~
-         ~~ "descripcio": "La conciliació del pagament ens indica que el seu estat és %s",~~
-         ~~ "esdeveniment": "Recepció d'un estat final des de GIDECAT"~~
-       ~~ }~~
-      ]~~
-    }
+      }
 }
 ```
 ## 2.- Pagament No domiciliat LIQUIDACIÓ
