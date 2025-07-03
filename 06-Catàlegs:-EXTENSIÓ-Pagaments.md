@@ -193,9 +193,9 @@ El activity Type el mantenim ja que just aquí tenim un nou actityType d'anul.la
 
 { //revisar perquè la configuració és tan complexa per anul.lar un pagament
      
-      "subtype": "anulacioPagament",
+     "subtype": "anulacioPagament",
      "idActivitiesAnular": [50],
-      "config": {
+     "config": {
         "phase": "L",
         "subject": "S’adjunta el document per a poder realitzar el pagament de la sanció de l’expedient sancionador Interior $codExpedient",
         "origin": [
