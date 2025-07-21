@@ -10,6 +10,7 @@ Com totes les extensions tenim una configuració a nivell general de Subfamilia 
 
 El JSON de configuració genèrica que usa l'activitat és:
 
+```json
 {
     "gecatConfig": {
       "origen": "123",
@@ -53,8 +54,19 @@ El JSON de configuració genèrica que usa l'activitat és:
     }
 }
 
-
+```
 # 2 Configuració lligada a tasques
+
+L'activity subtype indica el tipus d'operació, el que nosaltres hem indicat com subtype i pot prendre valors de RC (Reserva de Crèdit), LRC (???), SCE (????), D (Despesa), O (Obligació)
+
+```json
+{
+  "config": {
+        "activitySubtype": "RC",
+        "societatfi": 1000
+      }
+}
+```
 
 
 
