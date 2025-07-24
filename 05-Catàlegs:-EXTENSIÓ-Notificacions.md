@@ -128,12 +128,12 @@ Notificacions amb configuració DOGC i AUTOMATISMES
     "dataLote4": "Acuerdo iniciación",
     "entity": "pagament$notificacioCartaPagamentAutoliquidacio",
     "daysExpiration": "10",
-    "acivitySubtype": "notificacio",
-    "requiredNe": false,
-    "pe": false,
-    "peExpedient": false,
-    "docTypeEvidencia": 53,
-    "roles": [
+    "acivitySubtype": "notificacio", //Se quita de aquí y se mete como subtype fuera del config.
+    "requiredNe": false, //obsolet
+    "pe": false,         //obsolet
+    "peExpedient": false, //obsolet
+    "docTypeEvidencia": 53, //Passa a string tipus TDXX-XXX-XXX, saber quin serà.
+    "roles": [              //Revisar con ORIOL cuando se implemente la lógica de ir a buscar los datos
       "Infractor",
       "Denunciant"
     ],
