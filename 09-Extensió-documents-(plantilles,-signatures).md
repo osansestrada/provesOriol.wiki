@@ -15,6 +15,7 @@ Queremos simplificar y migrar dicha definición de la siguiente manera:
 
 * Migramos las validations como parte de la configuración del DOCUMENT en el FORMS_IO.
 * Nace el "documentId" que sigue la forma de los Tipos documentales de ARESTA: TD_XXX_XXX y el documentIDConfig al que añadimos dos dígitos más que nos serviran para definir plantillas y firmas como veremos más adelante.
+* Important, el "documentId" puede ser NULO ya que a veces no está predefinido sinó que es el usuario final quien decide sobre qué document_ID le aplica en el momento de la tramitación cosa que farà que es presenti l'alta del document sense el document de catàleg.
 
 ![image](https://github.com/user-attachments/assets/0fd93cc5-8979-42ec-abe9-489c3aff958d)
 
