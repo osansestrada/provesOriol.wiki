@@ -11,6 +11,9 @@ El documento es un tipo de ATRIBUTO en la estructura del TMF. Al igual que el at
 
 Queremos simplificar y migrar dicha definición de la siguiente manera:
 
+<img width="1856" height="1178" alt="image" src="https://github.com/user-attachments/assets/6f707644-673d-4092-8b83-799b995fc15b" />
+
+
 ### 1.- Eliminar la tabla de attribute_Catalog
 
 * Migramos las validations como parte de la configuración del DOCUMENT en el FORMS_IO.
