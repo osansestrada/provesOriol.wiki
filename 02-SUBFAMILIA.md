@@ -32,7 +32,7 @@ Ens centrarem en la part del objecte dins del DATA, les dades d'objecte fora del
    "header": {},
 
 //Fins aquí les dades comuns a tota subfamilia. A sota només aplica a Expedients i registres que usen altres extensions
-
+   "rolePeople": {},
    "gestioDocumental": {},
    "notificacions" : {},
    "carpetaCiutadana" : {},
@@ -547,6 +547,11 @@ Són els atributs que apareixen aquí en la capçalera i que cada subfamília po
 		}
 
 ```  
+## Gestió de parts interessades 
+
+<img width="978" height="584" alt="image" src="https://github.com/user-attachments/assets/1e686455-7f2b-4b5a-80b7-802eb8182f71" />
+
+
 
 ## Gestió documental (dins de config
 Conjunt d'atributs que aplica només en el cas dels objectes de tipus expedient.
