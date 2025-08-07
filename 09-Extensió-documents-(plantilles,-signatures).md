@@ -1,4 +1,10 @@
-# ATRIBUTO DOCUMENTO
+# CONFIGURACIÓN DOCUMENTOS
+
+
+
+
+
+# ANEXO EXPLICATIVO DEL USO DEL ATRIBUTO DOCUMENTO en PANTALLAS FORM_IO
 
 El documento es un tipo de ATRIBUTO en la estructura del TMF. Al igual que el atributo de tipo string o el de tipo lista, el atributo documento presenta un conjunto de datos que lo definen en las pantallas. Dicha definición y funcionalidad actualmente está dividida en diferentes catálogos:
 
