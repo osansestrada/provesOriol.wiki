@@ -17,9 +17,48 @@ Totes les dades de les 4 pantalles formaran aquest atribut dins del DATA de la s
   }
 
 ```
-## Pantalla gestió documental
 
-Aquesta pantalla ha de tenir aquestes dades a configurar:
+
+## Pantalla gestió documental {documentsConfig.gestioDocumental]
+
+És una pantalla de FORMIO. L'objecte que hem de transformar amb una pantalla és aquest:
+
+```json
+{   
+    "documentsConfig": {
+
+      "gestioDocumental" : {
+
+        "classificationCode": "Codi de la serie documental",
+        "producerId": "PRE",
+        "agencyId": "6",
+        "numDiesArxivat": 30,
+        "codiDirCorp": "1DPED000 codi del departament que s'usa per les crides a PICA de diferents serveis",
+        "anysEspaiDoc": 10
+  }
+}
+
+```
+Marcarem les dades obligatories amb "*" : 
+
+* Codi classificació - sèrie documental (documentsConfig.gestioDocumental.classificationCode) * : Tipus String
+
+Les següents dades es faran servir per defecte per tots els documents a no ser que en el catàleg de tràmits es faci una configuració específica per un document específic o durant la tramitació dels expedients es modifiquin les dades per documents concrets.
+
+* Productor (documentsConfig.gestioDocumental.producerId)*: --> és un llistat que el traurem d'aquí: https://analisi.transparenciacatalunya.cat/Sector-P-blic/Control-de-codis-dels-departaments-ens-i-organisme/abb9-zcju
+* Organisme (documentsConfig.gestioDocumental.agencyId)*: --> és un string,  sota, posarem aquest enllaç d'ajuda: https://espai.administraciodigital.gencat.cat/Eines-A-Z/Aresta/Documents/CodiSAC.pdf
+* Número de dies entre tancament i arxivat (documentsConfig.gestioDocumental.numDiesArxivat)* : tipus numèric
+* Codi Organisme consums PICA* (documentsConfig.gestioDocumental.codiDirCorp): posarem aquest exemple 1DPPR000 per a que sàgiguen de que parlem.
+* Caducitat documents espaiDOC en anys (documentsConfig.gestioDocumental.anysEspaiDoc): és un enter.
+
+ 
+## Pantalla gestió documental {documentsConfig.gestioDocumental]
+
+L'objecte que hem de transformar amb una pantalla és aquest:
+
+```json
+{   
+    "documentsConfig": {
 
 
 
