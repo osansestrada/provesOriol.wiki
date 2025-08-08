@@ -54,7 +54,7 @@ Les següents dades es faran servir per defecte per tots els documents a no ser 
  
 ## 2.- Pantalla assignació catàleg documents {documentsConfig.myDocuments}
 
-No és un FORMIO sinó que és el component nou de l'arbre de dades que caldrà configurar contra el catàleg de Catàled de documents que veure a continuació. :
+No és un FORMIO sinó que és el component nou de l'arbre de dades que caldrà configurar contra el catàleg de documents que expliquem a sota en el punt 2.1 :
 
 ```json
 {   
@@ -76,7 +76,47 @@ No és un FORMIO sinó que és el component nou de l'arbre de dades que caldrà 
 
 ### 2.1- Catàleg de documents (CONF_DOCCAT)
 
-NOTA: et poso aquí la definició aquí per tal de que tot estigui condensat en aquesta explicció. 
+NOTA: et poso aquí la definició aquí per tal de que tot estigui condensat en aquesta explicació però és un catàleg nou que va a banda del catàleg de subfamilia i per tant té el seu workflow d'alta i una pantalla de dades específiques d'aquest catàleg que agafa la forma d'una taula amb els seguents camps dins del DATA:
+
+Com és una taula l'haurem de poder carregar via un Excel que contingui totes aquestes columnnes
+
+
+```json
+{ "data" : {
+    "catalog" : [  // taula
+      
+          {
+          "documentCataleg": "TD16-010-009",   
+          "tipusDocumental": "TD16-010",
+          "documentTitle": "Al·legacions al tràmit de vista",
+          "agencyId": "3587",
+          "producerId": "TER",
+          "origin":  "1",
+          "language": "0",
+          "supportOrigin": "0",
+          "versioFitxer": "definitiu"
+        }
+       ]
+  } 
+}
+```
+
+* Codi Tipus documental (documentCataleg) ha de ser únic a la taula. Pren els valors d'una taula de referencia que tindrem previament carregada:  https://analisi.transparenciacatalunya.cat/Sector-P-blic/Quadre-de-tipus-i-documents/a2i6-3832/explore/query/SELECT%0A%20%20%60modalitat%60%2C%0A%20%20%60codi_document%60%2C%0A%20%20%60nom_document%60%2C%0A%20%20%60codi_generalitat%60%2C%0A%20%20%60tipus%60%2C%0A%20%20%60categoria_nti%60%2C%0A%20%20%60codi_nti%60%2C%0A%20%20%60tipus_nti%60%2C%0A%20%20%60definici%60%2C%0A%20%20%60fonts%60%2C%0A%20%20%60versi%60%2C%0A%20%20%60data_actualitzaci%60/page/filter 
+
+* Tipus documental (tipusDocumental)*: no editable, es carrega al carregar el codi Tipus documental de la taula anterior.
+* Títol de document (documentTitle)* :  editable però es carrega també de la taula anterior al escollir un nou codi tipus documental amb el nom d'aquell tipus documental. 
+
+La resta de camps son opcionals i s'ha d'indicar que si no es configuren el sistema prendrà per defecte la configuració que s'hagi definit en la gestií Documental de la subfamilia:
+
+* Productor (producerId)*: --> és un llistat que el traurem d'aquí: https://analisi.transparenciacatalunya.cat/Sector-P-blic/Control-de-codis-dels-departaments-ens-i-organisme/abb9-zcju
+
+* Organisme (agencyId)*: --> és un string,  sota, posarem aquest enllaç d'ajuda: https://espai.administraciodigital.gencat.cat/Eines-A-Z/Aresta/Documents/CodiSAC.pdf
+
+* origen predefinit (origin): --> És un llista que pren valors de 1 .- Administració o zero ciutadania. És un enter. 
+* LLengua predefinida (language): --> És un llista que pren valors de 0 .- Català o 2 .- Castellà. És un enter
+* Suport predefinit (supportOrigin): --> És un llista que pren valors de 0 .- Català o 2 .- Castellà. És un enter
+* Suport predefinit (supportOrigin): --> És un llista que pren valors de 0.- Analogic o 1.- Paper . És un enter.
+* Versió del fitxer (versioFitxer): --> És un llista que pren valors de: copia.- Còpia Autèntica), definitiu.- Document Definitiu), treball.- (Document de Treball). És un tipus string.
 
 
 ## 3.- Pantalla PLantilles {documentsConfig.plantillesCatalog]
