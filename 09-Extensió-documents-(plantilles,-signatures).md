@@ -12,14 +12,14 @@ Totes les dades de les 4 pantalles formaran aquest atribut dins del DATA de la s
 
         "gestioDocumental" : {"objeto complejo que ahora veremos"}
         "myDocuments": {"objeto complejo que ahora veremos"},
-        "plantillasCatalog": {"objeto complejo que ahora veremos"},
-        "firmasCatalog": {"objeto complejo que ahora veremos"}
+        "plantillesCatalog": {"objeto complejo que ahora veremos"},
+        "signaCatalog": {"objeto complejo que ahora veremos"}
   }
 
 ```
 
 
-## Pantalla gestió documental {documentsConfig.gestioDocumental]
+## 1.- Pantalla gestió documental {documentsConfig.gestioDocumental]
 
 És una pantalla de FORMIO. L'objecte que hem de transformar amb una pantalla és aquest:
 
@@ -52,16 +52,61 @@ Les següents dades es faran servir per defecte per tots els documents a no ser 
 * Caducitat documents espaiDOC en anys (documentsConfig.gestioDocumental.anysEspaiDoc): és un enter.
 
  
-## Pantalla gestió documental {documentsConfig.gestioDocumental]
+## 2.- Pantalla assignació catàleg documents {documentsConfig.myDocuments}
 
-L'objecte que hem de transformar amb una pantalla és aquest:
+No és un FORMIO sinó que és el component nou de l'arbre de dades que caldrà configurar contra el catàleg de Catàled de documents que veure a continuació. :
 
 ```json
 {   
     "documentsConfig": {
 
+       "myDocuments" :
+
+             {
+                "family": "CONF",
+                "subfamily": "DOCCAT",
+                "functionalId": "CONF_DOCCAT_00024",
+                "version": 5.x
+            }
+
+        }
+}
+
+```
+
+### 2.1- Catàleg de documents (CONF_DOCCAT)
+
+NOTA: et poso aquí la definició aquí per tal de que tot estigui condensat en aquesta explicció. 
 
 
+## 3.- Pantalla PLantilles {documentsConfig.plantillesCatalog]
+
+És una pantalla de FORMIO. L'objecte que hem de transformar amb una pantalla és aquest:
+
+```json
+{   
+    "documentsConfig": {
+
+      "plantillasCatalog" : {
+
+        vvvvvvvvvvvvvvvvvvvvv
+  }
+}
+
+
+## 4.- Pantalla Signatures {documentsConfig.signaCatalog]
+
+És una pantalla de FORMIO. L'objecte que hem de transformar amb una pantalla és aquest:
+
+```json
+{   
+    "documentsConfig": {
+
+      "signaCatalog" : {
+
+        vvvvvvvvvvvvvvvvvvvvv
+  }
+}
 
 ----------------------HASTA AQUÍ. LO DE ABAJO es INFO DE CONTEXTO SITUACIÓN ACTUAL-------------------------------------------
 
