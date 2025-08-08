@@ -121,33 +121,66 @@ La resta de camps son opcionals i s'ha d'indicar que si no es configuren el sist
 
 ## 3.- Pantalla PLantilles {documentsConfig.plantillesCatalog]
 
-És una pantalla de FORMIO. L'objecte que hem de transformar amb una pantalla és aquest:
+Tornem a la subfamilia dins de la Fase de Gestiió Documental tenim la tasca de Plantilles.
+
+És una pantalla de FORMIO. L'objecte que hem de transformar amb una pantalla és aquest que com es comprova és una taula dins d'una taula.
+La key ha de tenir el format de un tipus documental seguit d'un número i no es pot repetir.
 
 ```json
 {   
     "documentsConfig": {
 
-      "plantillasCatalog" : {
-
-        vvvvvvvvvvvvvvvvvvvvv
-  }
+      "plantillesCatalog" [
+        {
+        "documentIdConfig": "TDXX-XXX-XXX-y", en el cas de les plantilles hauria de ser únic
+        "name": "Acord d'inici",
+        "description": "Acord d'inici",
+        "templates": [
+          {
+            "_id": 1,
+            "language": "ca",
+            "psdgId": "TSANC_FER_ACORD_INICI_CAT",
+            "label": "Acord d'iniciació Ferroviari Català",
+            "languageId": 0
+          },
+          {
+            "_id": 2,
+            "language": "es",
+            "psdgId": "TSANC_FER_ACORD_INICI_CAS",
+            "label": "Acord d'iniciació Ferroviari Castellà",
+            "languageId": 2
+          }
+        ]
+      },
+  ]
 }
 
 ```
+
+
 ## 4.- Pantalla Signatures {documentsConfig.signaCatalog]
 
 És una pantalla de FORMIO. L'objecte que hem de transformar amb una pantalla és aquest:
+Aquest catàleg és millor implememntar-lo quan es facin les adaptacions de documents per veure què fa el codi però les dades que juguen són aquestes
 
 ```json
 {   
     "documentsConfig": {
 
-      "signaCatalog" : {
-
-        vvvvvvvvvvvvvvvvvvvvv
-  }
+      "signaCatalog": [
+      {
+        "documentIdConfig": "TDXX-XXX-XXX-y", crec que no ha de ser únic ja que la mateixa configuració de tasca aplica signatures diferents per àmbit.
+        "title": "PJSMNBUPDC",   Això és el codi de la signatura PSD
+        "userGroups": [],        Revisar amb MINSAIT Si es fa servir
+        "signatureConfig": "\"Oriol Sans Estrada\" [oriol.sans@gencat.cat] [CTTI]",   Revisar amb Minsait si es fa servir.
+        "ambitGroups": [        Això són els codis d'àmbits a qui aplica la signatura
+          "000000017"
+        ]
+      },
 }
 ```
+
+
 ----------------------HASTA AQUÍ. LO DE ABAJO es INFO DE CONTEXTO SITUACIÓN ACTUAL-------------------------------------------
 
 # ANEXO EXPLICATIVO DEL USO DEL ATRIBUTO DOCUMENTO en PANTALLAS FORM_IO
