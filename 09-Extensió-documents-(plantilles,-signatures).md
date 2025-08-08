@@ -179,6 +179,8 @@ Aquest catàleg és millor implememntar-lo quan es facin les adaptacions de docu
       },
 }
 ```
+NOTA: validar on posar aquestes dades que ara estan al catàleg de documents però haurien d'estar lligades d'alguna manera a la configuració de la signatura del document. Potser ampliar els camps de signaCatalog.
+<img width="804" height="188" alt="image" src="https://github.com/user-attachments/assets/ef325a74-15e9-442a-b5ee-c7e7c4f5c6cd" />
 
 
 ----------------------HASTA AQUÍ. LO DE ABAJO es INFO DE CONTEXTO SITUACIÓN ACTUAL-------------------------------------------
