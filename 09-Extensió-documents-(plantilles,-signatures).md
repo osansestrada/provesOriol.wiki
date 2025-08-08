@@ -1,19 +1,30 @@
-# CONFIGURACIÓ DOCUMENTS i Metadades
+# CONFIGURACIÓ a nivell de SUBFAMILIA
 
-En la definició de les metadades dels documents participen diferents catàlegs que definirem tots junts aquí però hem de saber que estaran ubicats en diferents catàlegs.
+Dins del catàleg de Subfamilia afegirem una FASE nova amb 4 tasques:
 
-Dins del catàleg de subfamilia tenim un atribut complex que ens definirà 4 aspectes de les metadades:
-
-* Metadades d'expedient. Són les que apliquen a nivell general als expedients generats d'aquella subfamilia
-* Catàleg de documents. És una referencia a un nou catàleg.
-* Llistat de plantilles.
-* Llistat de signatures.
-
-Per tant, l'objecte tindrà aquesta pinta a nivell de dades
-
-# DADES A NIVELL DE SUBFAMILIA. 
+<img width="387" height="594" alt="image" src="https://github.com/user-attachments/assets/28d06f5f-6985-4f9b-8d93-fb4ed45cca81" />
 
 
+Totes les dades de les 4 pantalles formaran aquest atribut dins del DATA de la subfamilia:
+```json
+{   
+    "documentsConfig": {
+
+        "gestioDocumental" : {"objeto complejo que ahora veremos"}
+        "myDocuments": {"objeto complejo que ahora veremos"},
+        "plantillasCatalog": {"objeto complejo que ahora veremos"},
+        "firmasCatalog": {"objeto complejo que ahora veremos"}
+  }
+
+```
+## Pantalla gestió documental
+
+Aquesta pantalla ha de tenir aquestes dades a configurar:
+
+
+
+
+----------------------HASTA AQUÍ. LO DE ABAJO es INFO DE CONTEXTO SITUACIÓN ACTUAL-------------------------------------------
 
 # ANEXO EXPLICATIVO DEL USO DEL ATRIBUTO DOCUMENTO en PANTALLAS FORM_IO
 
