@@ -89,6 +89,8 @@ Tots els objectes (Expedients, registres, catàlegs...) que guardarem dins de l'
                     "lastUpdate" : "date: darrera modificació que posa auto l'arbre amb les dades que li arriben",
                     "creationUser": "usuaris creador que posa auto l'arbre amb les dades que li arriben",
                     "updateUser": "usuari darrera modificació que posa l'arbre amb les dades que li arriben informades al API"
+                    "lastUpdateStatus" :"fecha ultimo cambio Status", "Añadido a ultima hora el 8 de Agosto 2025"
+                    "lastUpdateState" : "fecha ultimo cambio State", "Añadido a ultima hora el 8 de Agosto 2025"
                    },
 
    // Camp amb la informació de la subfamilia i versió que va originar l'objecte (pendent implementar)//
