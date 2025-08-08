@@ -93,7 +93,7 @@ NOTA: et poso aquí la definició aquí per tal de que tot estigui condensat en 
   }
 }
 
-
+```
 ## 4.- Pantalla Signatures {documentsConfig.signaCatalog]
 
 És una pantalla de FORMIO. L'objecte que hem de transformar amb una pantalla és aquest:
@@ -107,7 +107,7 @@ NOTA: et poso aquí la definició aquí per tal de que tot estigui condensat en 
         vvvvvvvvvvvvvvvvvvvvv
   }
 }
-
+```
 ----------------------HASTA AQUÍ. LO DE ABAJO es INFO DE CONTEXTO SITUACIÓN ACTUAL-------------------------------------------
 
 # ANEXO EXPLICATIVO DEL USO DEL ATRIBUTO DOCUMENTO en PANTALLAS FORM_IO
