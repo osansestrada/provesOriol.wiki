@@ -34,7 +34,8 @@ Totes les dades de les 4 pantalles formaran aquest atribut dins del DATA de la s
         "agencyId": "6",
         "numDiesArxivat": 30,
         "codiDirCorp": "1DPED000 codi del departament que s'usa per les crides a PICA de diferents serveis",
-        "anysEspaiDoc": 10
+        "anysEspaiDoc": 10,
+        "signatureConfig":  "13095130383031313735"
   }
 }
 
@@ -50,7 +51,7 @@ Les següents dades es faran servir per defecte per tots els documents a no ser 
 * Número de dies entre tancament i arxivat (documentsConfig.gestioDocumental.numDiesArxivat)* : tipus numèric
 * Codi Organisme consums PICA* (documentsConfig.gestioDocumental.codiDirCorp): posarem aquest exemple 1DPPR000 per a que sàgiguen de que parlem.
 * Caducitat documents espaiDOC en anys (documentsConfig.gestioDocumental.anysEspaiDoc): és un enter.
-
+* Codi de segell d'organ en signatura automàtica: (documentsConfig.gestioDocumental.signatureConfig): string amnb el codi de signatura
  
 ## 2.- Pantalla assignació catàleg documents {documentsConfig.myDocuments}
 
