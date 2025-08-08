@@ -1,6 +1,17 @@
-# CONFIGURACIÓN DOCUMENTOS
+# CONFIGURACIÓ DOCUMENTS i Metadades
 
+En la definició de les metadades dels documents participen diferents catàlegs que definirem tots junts aquí però hem de saber que estaran ubicats en diferents catàlegs.
 
+Dins del catàleg de subfamilia tenim un atribut complex que ens definirà 4 aspectes de les metadades:
+
+* Metadades d'expedient. Són les que apliquen a nivell general als expedients generats d'aquella subfamilia
+* Catàleg de documents. És una referencia a un nou catàleg.
+* Llistat de plantilles.
+* Llistat de signatures.
+
+Per tant, l'objecte tindrà aquesta pinta a nivell de dades
+
+# DADES A NIVELL DE SUBFAMILIA. 
 
 
 
