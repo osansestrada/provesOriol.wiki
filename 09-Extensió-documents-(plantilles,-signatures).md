@@ -29,6 +29,7 @@ Totes les dades de les 4 pantalles formaran aquest atribut dins del DATA de la s
 
       "gestioDocumental" : {
 
+        "flagSincronitzacioDoc": true/false, indica si es sincronitzaa amb ARESTA o no
         "classificationCode": "Codi de la serie documental",
         "producerId": "PRE",
         "agencyId": "6",
