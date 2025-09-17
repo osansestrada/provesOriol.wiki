@@ -1,5 +1,24 @@
 # Introducción
 
+IMPORTANT: gestion de datos tiene dos funcionalidades extra actualmente:
+
+* Funcionalitat BORRAR DATOS. Borra datos de un path dado.
+
+<img width="695" height="619" alt="image" src="https://github.com/user-attachments/assets/c5c7f5f8-7424-439a-90d9-93e37b9b71b7" />
+
+
+
+* Funcionalitat COMPARADOR DATOS: compara datos y los muestra en la comparación.
+
+<img width="664" height="869" alt="image" src="https://github.com/user-attachments/assets/38bd86d1-87a4-4e71-98ab-ecfaeb4e331b" />
+
+Esto provoca que se visualice la comparación de la siguiente manera:
+
+<img width="1419" height="581" alt="image" src="https://github.com/user-attachments/assets/567ac8f3-a145-4e54-a1c5-dd36023afce6" />
+
+
+
+
 # Modelado DATA extensión
 
 Tenemos el Data.output el data.inpunt el data.config i el data.local.
