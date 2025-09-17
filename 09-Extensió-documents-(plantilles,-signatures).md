@@ -110,9 +110,11 @@ Com és una taula l'haurem de poder carregar via un Excel que contingui totes aq
 
 La resta de camps son opcionals i s'ha d'indicar que si no es configuren el sistema prendrà per defecte la configuració que s'hagi definit en la gestií Documental de la subfamilia:
 
-* Productor (producerId)*: --> és un llistat que el traurem d'aquí: https://analisi.transparenciacatalunya.cat/Sector-P-blic/Control-de-codis-dels-departaments-ens-i-organisme/abb9-zcju
+* Productor (producerId): --> és un llistat que el traurem d'aquí: https://analisi.transparenciacatalunya.cat/Sector-P-blic/Control-de-codis-dels-departaments-ens-i-organisme/abb9-zcju
 
-* Organisme (agencyId)*: --> és un string,  sota, posarem aquest enllaç d'ajuda: https://espai.administraciodigital.gencat.cat/Eines-A-Z/Aresta/Documents/CodiSAC.pdf
+* Organisme (agencyId): --> és un string,  sota, posarem aquest enllaç d'ajuda: https://espai.administraciodigital.gencat.cat/Eines-A-Z/Aresta/Documents/CodiSAC.pdf
+
+Valor por defecto que el sistema cargará para cada Tipo documental:
 
 * origen predefinit (origin): --> És un llista que pren valors de 1 .- Administració o zero ciutadania. És un enter. 
 * LLengua predefinida (language): --> És un llista que pren valors de 0 .- Català o 2 .- Castellà. És un enter
