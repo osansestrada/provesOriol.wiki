@@ -1,7 +1,2 @@
-# 1.-  Dar permisos de esta manera:
-
-* Un grupo para cada Subfamilia de configuración de CONSULTA...al ser para cada subfamília, la de CONFIGURACIÓN se nos va a hacer pesada a nivel de permisos a no ser que los permisos lo podamos dar a toda la Familia.
-* Un grupo para cada Subfamilia de configuración por cada ámbito. 
-> * El Grup ámbito A tiene para el permiso para el ámbito A el # rol de Tramitació.
-> * El Grup ámbito B tiene para el permiso para el ámbito B el rol de Tramitació.
-	
+<img width="2101" height="1021" alt="image" src="https://github.com/user-attachments/assets/4999f255-bf0b-40b0-b74c-d39fe639bd44" />
+<img width="1438" height="882" alt="image" src="https://github.com/user-attachments/assets/f965cf4d-9b00-4925-b3aa-c0022aa623f6" />
