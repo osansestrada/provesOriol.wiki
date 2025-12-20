@@ -48,5 +48,5 @@ o	El programador de l'extensió només rep un objecte de configuració de permis
 4.	Suport a la variabilitat (Un Rol = Diferents Permisos):
 o	Com que l'Orquestrador és qui genera el token per a cada tasca específica, pot assignar permisos diferents a Rol_P1 depenent de si la tasca és de tipus "FORMS" o de tipus "NOTIF", tal com demanaves al diagrama.
 
-<img width="2101" height="1021" alt="image" src="https://github.com/user-attachments/assets/4999f255-bf0b-40b0-b74c-d39fe639bd44" />
-<img width="1438" height="882" alt="image" src="https://github.com/user-attachments/assets/f965cf4d-9b00-4925-b3aa-c0022aa623f6" />
+<img width="1846" height="399" alt="image" src="https://github.com/user-attachments/assets/89e5aa4a-f098-498c-b173-0febec8b23ec" />
+
