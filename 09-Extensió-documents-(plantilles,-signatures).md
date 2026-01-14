@@ -240,7 +240,7 @@ Queremos simplificar y migrar dicha definición de la siguiente manera:
 * Nace el "documentId" que sigue la forma de los Tipos documentales de ARESTA: TD_XXX_XXX y el documentIDConfig al que añadimos dos dígitos más que nos serviran para definir plantillas y firmas como veremos más adelante.
 * Important, el "documentId" puede ser NULO ya que a veces no está predefinido sinó que es el usuario final quien decide sobre qué document_ID le aplica en el momento de la tramitación cosa que farà que es presenti l'alta del document sense el document de catàleg.
 
-![image](https://github.com/user-attachments/assets/0fd93cc5-8979-42ec-abe9-489c3aff958d)
+<img width="1756" height="1045" alt="image" src="https://github.com/user-attachments/assets/2ff21969-7b08-4f5e-8683-7b88a2673e5f" />
 
 
 
