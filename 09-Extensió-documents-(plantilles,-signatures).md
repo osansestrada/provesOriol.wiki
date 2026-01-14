@@ -136,7 +136,8 @@ La key ha de tenir el format de un tipus documental seguit d'un número i no es 
 
       "plantillesCatalog" [
         {
-        "documentIdConfig": "TDXX-XXX-XXX-y", en el cas de les plantilles hauria de ser únic
+        "documentIdConfig": "TDXX-XXX-XXX", en el cas de les plantilles hauria de ser únic juntament amb la versió {TDXX-XXX-XXX-y això hauria de ser únic}
+        "versio": y
         "name": "Acord d'inici",
         "description": "Acord d'inici",
         "templates": [
@@ -171,16 +172,41 @@ Aquest catàleg és millor implememntar-lo quan es facin les adaptacions de docu
 {   
     "documentsConfig": {
 
-      "signaCatalog": [
-      {
-        "documentIdConfig": "TDXX-XXX-XXX-y", crec que no ha de ser únic ja que la mateixa configuració de tasca aplica signatures diferents per àmbit.
-        "title": "PJSMNBUPDC",   Això és el codi de la signatura PSD
-        "userGroups": [],        Revisar amb MINSAIT Si es fa servir
-        "signatureConfig": "\"Oriol Sans Estrada\" [oriol.sans@gencat.cat] [CTTI]",   Revisar amb Minsait si es fa servir.
-        "ambitGroups": [        Això són els codis d'àmbits a qui aplica la signatura
-          "000000017"
-        ]
-      },
+       "signaDoc": [ //Pestanya Relació signatures amb documents
+       {        
+        "documentIdConfig": "TDXX-XXX-XXX",  // Se debe garantizar que no se repite un documentIdConfig con la misma version
+        "versio": y,
+        "signaAuto" :true/false,
+        "name" : "descripció curta",
+        "ambitGroups": ["Tarragona", "Girona" ], //Surt dels àmbits de la subfamilia
+        "signaCatalogId" : 1,  // llista que surt del definit a sota
+        "signaEtiquetesId" : 1 //llista que surt del definit a sota
+      }
+     ],
+
+      "signaCatalog": [ //Pestanya CONFIGURA la SIGNATURA
+      {        
+        "id" : 1,
+        "codiPSD": "PJSMNBUPDC",
+        "signatureConfig": "\"Oriol Sans Estrada\" [oriol.sans@gencat.cat] [CTTI]", ---> L'he afegit, no està a la Pantalla.
+        "name" : "Signatura Oriol Sans",
+        "description" : "Signatura oriol Sans amb validació interna de Joan, Montse i Pere."
+
+      }
+   ],
+
+     "signaEtiquetes" : [ //Pestanya Configura les etiquetes
+     {        
+        
+        "id" : 1,
+        "vigencia": 10,
+        "assumpte": "Signatura per processos Sancionadors",
+        "missatge" : "Signatura dirigida a Oriol Sans per processos sancionadors",
+        "etiquetes" : ["Sancions","Interior"]
+
+      }
+   ]     
+ 
 }
 ```
 NOTA: validar on posar aquestes dades que ara estan al catàleg de documents però haurien d'estar lligades d'alguna manera a la configuració de la signatura del document. Potser ampliar els camps de signaCatalog.
