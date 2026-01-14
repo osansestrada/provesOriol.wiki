@@ -274,7 +274,8 @@ Al igual que l'anterior, afegim dins del catàleg de signatura els documents de 
 Certament, ens fa crear tantes signatures com documents a signar però ens dona aquesta informació de tots els documents tipus de documemnts que tenen configurada signatura des d'un punt comú sense haver d'anar a revisar les pantalles on tenim definits els documents. Lo normal és que un Tipus documental només tingui una definició de signatura en una pantalla...TD_XXX_XXX_00 per tant la majoria de casos tan sols tindrem la signatura del document _00 però per si de cas, hem afegit la capacitat de definir sobre el mateix document, TD_XXX_XXX altres configuracions de signatura _01, _02. 
 
 
-![image](https://github.com/user-attachments/assets/12436fe7-9f09-4685-a3de-7460f93ad4e1)
+<img width="1165" height="676" alt="image" src="https://github.com/user-attachments/assets/538465e3-c9f2-46c5-849e-f90baafaefa4" />
+
 
 
 
