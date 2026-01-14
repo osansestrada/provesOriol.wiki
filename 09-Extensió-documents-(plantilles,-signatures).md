@@ -10,10 +10,13 @@ Totes les dades de les 4 pantalles formaran aquest atribut dins del DATA de la s
 {   
     "documentsConfig": {
 
-        "gestioDocumental" : {"objeto complejo que ahora veremos"}
-        "myDocuments": {"objeto complejo que ahora veremos"},
-        "plantillesCatalog": {"objeto complejo que ahora veremos"},
-        "signaCatalog": {"objeto complejo que ahora veremos"}
+        "gestioDocumental" : {"objeto complejo que ahora veremos punto 1"}
+        "myDocuments": {"objeto complejo que ahora veremos punto 2"},
+        "plantillesCatalog": {"objeto complejo que ahora veremos punto 3"},
+        "signaDoc": {"objeto complejo que ahora veremos punto 4"}
+        "signaCatalog": {"objeto complejo que ahora veremos punto 4"}
+        "signaEtiquetes": {"objeto complejo que ahora veremos punto 4"}
+
   }
 
 ```
