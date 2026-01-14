@@ -254,7 +254,8 @@ Per exemple, no hauríem de perdre l'atribut actual d'aquesta taula que són el 
 
 https://[analisi.transparenciacatalunya.cat/resource/a2i6-3832.json](https://analisi.transparenciacatalunya.cat/resource/a2i6-3832.json)
 
-![image](https://github.com/user-attachments/assets/e4ea0ef0-92a8-4471-8c46-27938473939e)
+<img width="1150" height="643" alt="image" src="https://github.com/user-attachments/assets/04e835e4-0b00-4a4f-9b91-fdcd219d80b6" />
+
 
 
 
